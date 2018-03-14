@@ -48,7 +48,7 @@ In the **class** field add the full name of the PN Lite Adapter class you will u
 
 Finally, on the **Data** field, you need to specify which PubNative Ad Zone ID corresponds to this Line Item. This is needed so the adapter knows how to get the ad from the PN Lite SDK Ad Cache. Please add the following JSON to the field:
 
-{"pn_zone_id": "AD_ZONE_ID"}
+`{"pn_zone_id": "AD_ZONE_ID"}`
 
 ![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-5.png)
 
@@ -107,3 +107,6 @@ Then the one with 0.02 can do the same up to the 0.029
 For bigger eCPM Line Items it is recommended to have more granularity in the keywords to improve the matching on the waterfall.
 
 ![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-8.png)
+
+***
+**[<- Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PNLite-Setup)**
