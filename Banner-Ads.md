@@ -14,7 +14,7 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 @property (nonatomic, strong) MPAdView *moPubBanner;
 ```
 
-2. Instantiate the property that you have declared, passing in your MoPub Ad Unit ID.
+2. Instantiate the property that you have declared, passing in your **`MoPub Ad Unit ID`**.
 
 **Objective-C:**
 ```objective-c
@@ -62,7 +62,7 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 @property (nonatomic, strong) PNLiteBannerAdRequest *bannerAdRequest;
 ```
 
-3. Instantiate the property that you have declared, passing in your Ad Zone ID also registering your view controller as the `bannerAdRequest`'s delegate (`PNLiteAdRequestDelegate`).
+3. Instantiate the property that you have declared, passing in your **`Ad Zone ID`** also registering your view controller as the `bannerAdRequest`'s delegate (`PNLiteAdRequestDelegate`).
 
 **Objective-C:**
 ```objective-c
@@ -88,7 +88,7 @@ The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper
     NSLog(@"Request loaded with ad: %@",ad);
     
     if (request == self.bannerAdRequest) {
-        [self.moPubBanner setKeywords:[PNLitePrebidUtils createPrebidKeywordsWithAd:ad withZoneID:[PNLiteDemoSettings sharedInstance].zoneID]];
+        [self.moPubBanner setKeywords:[PNLitePrebidUtils createPrebidKeywordsWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>]];
         [self.moPubBanner loadAd];
     }
 }
