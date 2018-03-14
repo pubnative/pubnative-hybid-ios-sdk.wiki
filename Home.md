@@ -1,0 +1,27 @@
+![Logo](https://github.com/pubnative/pubnative-ios-sdk/blob/master/PNLogo.png)
+
+PubNative is an API-based publisher platform dedicated to native advertising which does not require the integration of a Library.
+
+Through PubNative, publishers can request over 20 parameters to enrich their ads and thereby create any number of combinations of unique and truly native ad units.
+
+**(Missing) Overview of the PubNative Lite - (PNLite) Library**
+
+## Supported Versions
+At the moment, this project is supporting the versions down below:
+* **MoPub:** 4.20.0
+* **iOS:** Base SDK supports 8.0 and up. Full-featured SDK supports 9.0 and up.
+
+## Getting started
+
+### Installations & Configurations:
+
+* [Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PNLite-Setup)
+* [Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Setup)
+
+### Displaying ads:
+
+* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Banner-Ads)
+* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MRect-Ads)
+* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Interstitial-Ads)
+***
+**[-> Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PNLite-Configuration)**
