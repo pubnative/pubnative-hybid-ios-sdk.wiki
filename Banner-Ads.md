@@ -61,12 +61,12 @@ Requirements:
 @property (nonatomic, strong) PNLiteBannerAdRequest *bannerAdRequest;
 ```
 
-3. Instantiate the property that you have declared, passing in your Zone ID also registering your view controller as the `bannerAdRequest`'s delegate (`PNLiteAdRequestDelegate`).
+3. Instantiate the property that you have declared, passing in your Ad Zone ID also registering your view controller as the `bannerAdRequest`'s delegate (`PNLiteAdRequestDelegate`).
 
 **Objective-C:**
 ```objective-c
     self.bannerAdRequest = [[PNLiteBannerAdRequest alloc] init];
-    [self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR ZONE ID HERE>;
+    [self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>;
 ```
 
 ## Request Ad from MoPub
