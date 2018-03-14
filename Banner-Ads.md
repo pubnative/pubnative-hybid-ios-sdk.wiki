@@ -1,0 +1,104 @@
+Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerCustomEvent`** adapter.
+
+Requirements:
+* **`Ad Zone ID`** from the PubNative Publisher Dashboard
+* **`MoPub Ad Unit ID`** for the **`Ad Placement`** that you want to request.
+
+## Create MoPub AdView
+
+1. Declare a `MPAdView *moPubBanner` property.
+
+**Objective-C:**
+```objective-c
+@property (nonatomic, strong) MPAdView *moPubBanner;
+```
+
+2. Instantiate the property that you have declared, passing in your Ad Unit ID.
+
+**Objective-C:**
+```objective-c
+    self.moPubBanner = [[MPAdView alloc] initWithAdUnitId:<YOUR AD UNIT ID HERE>
+                                                     size:MOPUB_BANNER_SIZE];
+```
+
+3. Register your view controller as the `moPubBanner`'s delegate (`MPAdViewDelegate`).
+
+**Objective-C:**
+```objective-c
+    self.moPubBanner.delegate = self;
+```
+
+4. Make sure to call `stopAutomaticallyRefreshingContents` method.
+
+**Objective-C:**
+```objective-c
+    [self.moPubBanner stopAutomaticallyRefreshingContents];
+```
+
+5. Implement the -`viewControllerForPresentingModalView` `MPAdViewDelegate` method. Typically your controller can simply return `self`.
+
+**Objective-C:**
+```objective-c
+- (UIViewController *)viewControllerForPresentingModalView
+{
+    return self;
+}
+```
+
+## Create PN Lite Ad Request
+
+1. Import `<PubnativeLite/PubnativeLite.h>` into your class.
+
+**Objective-C:**
+```objective-c
+#import <PubnativeLite/PubnativeLite.h>
+```
+
+2. Declare a `PNLiteBannerAdRequest *bannerAdRequest` property.
+
+**Objective-C:**
+```objective-c
+@property (nonatomic, strong) PNLiteBannerAdRequest *bannerAdRequest;
+```
+
+3. Instantiate the property that you have declared, passing in your Zone ID also registering your view controller as the `bannerAdRequest`'s delegate (`PNLiteAdRequestDelegate`).
+
+**Objective-C:**
+```objective-c
+    self.bannerAdRequest = [[PNLiteBannerAdRequest alloc] init];
+    [self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR ZONE ID HERE>;
+```
+
+## Request Ad from MoPub
+
+After the ad is successfully received from PubNative, the request should be made to MoPub with some parameters that will help the ad be chosen properly in the MoPub waterfall.
+
+The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
+
+**Objective-C:**
+```objective-c
+- (void)requestDidStart:(PNLiteAdRequest *)request
+{
+    NSLog(@"Request %@ started:",request);
+}
+
+- (void)request:(PNLiteAdRequest *)request didLoadWithAd:(PNLiteAd *)ad
+{
+    NSLog(@"Request loaded with ad: %@",ad);
+    
+    if (request == self.bannerAdRequest) {
+        [self.moPubBanner setKeywords:[PNLitePrebidUtils createPrebidKeywordsWithAd:ad withZoneID:[PNLiteDemoSettings sharedInstance].zoneID]];
+        [self.moPubBanner loadAd];
+    }
+}
+
+- (void)request:(PNLiteAdRequest *)request didFailWithError:(NSError *)error
+{
+    NSLog(@"Request %@ failed with error: %@",request,error.localizedDescription);
+}
+```
+
+After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteMoPubBannerCustomEvent`** adapter will be called to render the ad.
+
+***
+**[-> MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MRect-Ads)**
