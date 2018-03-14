@@ -40,6 +40,8 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 
 **Objective-C:**
 ```objective-c
+#pragma mark - <MPAdViewDelegate>
+
 - (UIViewController *)viewControllerForPresentingModalView
 {
     return self;
@@ -78,6 +80,9 @@ The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper
 
 **Objective-C:**
 ```objective-c
+
+#pragma mark - PNLiteAdRequestDelegate
+
 - (void)requestDidStart:(PNLiteAdRequest *)request
 {
     NSLog(@"Request %@ started:",request);
