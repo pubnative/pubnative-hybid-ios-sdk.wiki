@@ -14,11 +14,11 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 @property (nonatomic, strong) MPAdView *moPubBanner;
 ```
 
-2. Instantiate the property that you have declared, passing in your Ad Unit ID.
+2. Instantiate the property that you have declared, passing in your MoPub Ad Unit ID.
 
 **Objective-C:**
 ```objective-c
-    self.moPubBanner = [[MPAdView alloc] initWithAdUnitId:<YOUR AD UNIT ID HERE>
+    self.moPubBanner = [[MPAdView alloc] initWithAdUnitId:<YOUR MOPUB AD UNIT ID HERE>
                                                      size:MOPUB_BANNER_SIZE];
 ```
 
