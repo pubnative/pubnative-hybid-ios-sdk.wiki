@@ -48,6 +48,8 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 }
 ```
 
+For more information about MoPub Banner integration, you can refer to the [MoPub Documentation](https://developers.mopub.com/docs/ios/banner/) as well.
+
 ## Create PN Lite Ad Request
 
 1. Import `<PubnativeLite/PubnativeLite.h>` into your class.
