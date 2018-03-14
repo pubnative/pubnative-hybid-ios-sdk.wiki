@@ -66,7 +66,7 @@ For more information about MoPub MRect integration, you can refer to the [MoPub 
 @property (nonatomic, strong) PNLiteMRectAdRequest *mRectAdRequest;
 ```
 
-3. Instantiate the property that you have declared, passing in your **`Ad Zone ID`** also registering your view controller as the `mRectAdRequest`'s delegate (`PNLiteAdRequestDelegate`).
+3. Instantiate the property that you have declared. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the `mRectAdRequest`'s delegate (`PNLiteAdRequestDelegate`).
 
 **Objective-C:**
 ```objective-c
