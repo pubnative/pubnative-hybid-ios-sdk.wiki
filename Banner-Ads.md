@@ -102,4 +102,4 @@ The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper
 After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteMoPubBannerCustomEvent`** adapter will be called to render the ad.
 
 ***
-**[-> MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MRect-Ads)**
+**[<- Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Setup)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MRect-Ads)**
