@@ -18,7 +18,7 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 
 **Objective-C:**
 ```objective-c
-    self.moPubBanner = [[MPAdView alloc] initWithAdUnitId:<YOUR MOPUB AD UNIT ID HERE>
+    self.moPubBanner = [[MPAdView alloc] initWithAdUnitId:<YOUR MoPUB AD UNIT ID HERE>
                                                      size:MOPUB_BANNER_SIZE];
 ```
 
