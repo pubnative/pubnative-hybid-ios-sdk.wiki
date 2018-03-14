@@ -3,7 +3,7 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 ## Requirements
 
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
-* **`MoPub Ad Unit ID`** for the **`Ad Placement`** that you want to request.
+* **`MoPub Ad Unit ID`** for the **Ad Placement** that you want to request.
 
 ## Create MoPub AdView
 
