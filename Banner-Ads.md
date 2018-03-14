@@ -71,7 +71,7 @@ For more information about MoPub Banner integration, you can refer to the [MoPub
 **Objective-C:**
 ```objective-c
     self.bannerAdRequest = [[PNLiteBannerAdRequest alloc] init];
-    [self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>;
+    [self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
 
 ## Request Ad from MoPub
