@@ -22,7 +22,7 @@ MRect Ads will be rendered using **MPAdView** through the **`PNLiteMoPubMRectCus
                                                     size:MOPUB_MEDIUM_RECT_SIZE];
 ```
 
-3. Register your view controller as the **`moPubMrect`**'s delegate (`MPAdViewDelegate`).
+3. Register your view controller as the **`moPubMrect`**'s delegate (**`MPAdViewDelegate`**).
 
 **Objective-C:**
 ```objective-c
