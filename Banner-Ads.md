@@ -7,7 +7,7 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 
 ## Create MoPub AdView
 
-1. Declare a `MPAdView *moPubBanner` property.
+1. Declare a **`MPAdView *moPubBanner`** property.
 
 **Objective-C:**
 ```objective-c
@@ -22,21 +22,21 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
                                                      size:MOPUB_BANNER_SIZE];
 ```
 
-3. Register your view controller as the `moPubBanner`'s delegate (`MPAdViewDelegate`).
+3. Register your view controller as the **`moPubBanner`**'s delegate (**`MPAdViewDelegate`**).
 
 **Objective-C:**
 ```objective-c
     self.moPubBanner.delegate = self;
 ```
 
-4. Make sure to call `stopAutomaticallyRefreshingContents` method.
+4. Make sure to call **`stopAutomaticallyRefreshingContents`** method.
 
 **Objective-C:**
 ```objective-c
     [self.moPubBanner stopAutomaticallyRefreshingContents];
 ```
 
-5. Implement the -`viewControllerForPresentingModalView` `MPAdViewDelegate` method. Typically your controller can simply return `self`.
+5. Implement the **`MPAdViewDelegate`**'s **`viewControllerForPresentingModalView`** method. Typically your controller can simply return **`self`**.
 
 **Objective-C:**
 ```objective-c
@@ -52,21 +52,21 @@ For more information about MoPub Banner integration, you can refer to the [MoPub
 
 ## Create PN Lite Ad Request
 
-1. Import `<PubnativeLite/PubnativeLite.h>` into your class.
+1. Import **`<PubnativeLite/PubnativeLite.h>`** into your class.
 
 **Objective-C:**
 ```objective-c
 #import <PubnativeLite/PubnativeLite.h>
 ```
 
-2. Declare a `PNLiteBannerAdRequest *bannerAdRequest` property.
+2. Declare a **`PNLiteBannerAdRequest *bannerAdRequest`** property.
 
 **Objective-C:**
 ```objective-c
 @property (nonatomic, strong) PNLiteBannerAdRequest *bannerAdRequest;
 ```
 
-3. Instantiate the property that you have declared. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the `bannerAdRequest`'s delegate (`PNLiteAdRequestDelegate`).
+3. Instantiate the property that you have declared. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`bannerAdRequest`**'s delegate (**`PNLiteAdRequestDelegate`**).
 
 **Objective-C:**
 ```objective-c
