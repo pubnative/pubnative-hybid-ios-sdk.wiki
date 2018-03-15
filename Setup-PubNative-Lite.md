@@ -42,8 +42,10 @@ If you want to improve targeting, first configure the **`PNLiteTargetingModel`**
 ```objective-c
 PNLiteTargetingModel *targeting = [[PNLiteTargetingModel alloc] init];
 targeting.age = <AGE>;
-targeting.education = "<EDUCATION>";
 targeting.interests = <ARRAY_OF_THE_INTERESTS>;
 targeting.gender = "<GENDER>";     // "f" for female, "m" for male
 [PubnativeLite setTargeting:targeting];
 ```
+
+***
+**[<- Home](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-MoPub)**
