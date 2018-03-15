@@ -2,8 +2,8 @@
 
 **Installations & Configurations**
 
-* [Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PNLite-Setup)
-* [Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Setup)
+* [Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite)
+* [Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-MoPub)
 
 **Displaying Ads** 
 
