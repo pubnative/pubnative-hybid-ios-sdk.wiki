@@ -4,7 +4,7 @@ PubNative is an API-based publisher platform dedicated to native advertising whi
 
 Through PubNative, publishers can request over 20 parameters to enrich their ads and thereby create any number of combinations of unique and truly native ad units.
 
-**(Missing) Overview of the PubNative Lite - (PNLite) Library**
+**PubNative Lite** leverages first-look prebid technology to maximize yield for the publishers across their current monetization suit. Access to the unique demand across different formats allows publishers to immediately benefit with additional revenues on top of their current yield. Prebid technology allows getting competitive bid before executing your regular waterfall logic, and then participate at the relevant auctions in the cascade.
 
 ## Supported Versions
 At the moment, this project is supporting the versions down below:
