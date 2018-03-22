@@ -18,10 +18,10 @@ At the moment, this project is supporting the versions down below:
 * [Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite)
 * [Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-MoPub)
 
-### Displaying ads:
+### Displaying ads with MoPub:
 
-* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Interstitial-Ads)
+* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Banner-Ads)
+* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-MRect-Ads)
+* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Interstitial-Ads)
 ***
 **[-> Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite)**
