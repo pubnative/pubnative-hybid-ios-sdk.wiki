@@ -162,4 +162,4 @@ extension ViewController : MPInterstitialAdControllerDelegate
 }
 ```
 ***
-**[<- MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MRect-Ads)**
+**[<- MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-MRect-Ads)**
