@@ -9,6 +9,11 @@ Interstitial Ads will be rendered using **MPInterstitialAdController** through t
 
 1. Declare a **`MPInterstitialAdController *moPubInterstitial`** property.
 
+**Swift:**
+```swift
+var moPubInterstitial = MPInterstitialAdController()
+```
+
 **Objective-C:**
 ```objective-c
 @property (nonatomic, strong) MPInterstitialAdController *moPubInterstitial;
@@ -16,12 +21,22 @@ Interstitial Ads will be rendered using **MPInterstitialAdController** through t
 
 2. Instantiate the property that you have declared, passing in your **`MoPub Ad Unit ID`**.
 
+**Swift:**
+```swift
+self.moPubInterstitial = MPInterstitialAdController.init(forAdUnitId: <YOUR MoPUB AD UNIT ID HERE>)
+```
+
 **Objective-C:**
 ```objective-c
 self.moPubInterstitial = [MPInterstitialAdController interstitialAdControllerForAdUnitId:<YOUR MoPUB AD UNIT ID HERE>];
 ```
 
 3. Register your view controller as the **`moPubInterstitial`**'s delegate (**`MPInterstitialAdControllerDelegate`**).
+
+**Swift:**
+```swift
+self.moPubInterstitial.delegate = self
+```
 
 **Objective-C:**
 ```objective-c
@@ -32,7 +47,12 @@ For more information about MoPub Interstitial integration, you can refer to the 
 
 ## Create PN Lite Ad Request
 
-1. Import **`<PubnativeLite/PubnativeLite.h>`** into your class.
+1. Import **`PubnativeLite`** into your class.
+
+**Swift:**
+```swift
+import PubnativeLite
+```
 
 **Objective-C:**
 ```objective-c
@@ -41,12 +61,22 @@ For more information about MoPub Interstitial integration, you can refer to the 
 
 2. Declare a **`PNLiteInterstitialAdRequest *interstitialAdRequest`** property.
 
+**Swift:**
+```swift
+var interstitialAdRequest =  PNLiteInterstitialAdRequest()
+```
+
 **Objective-C:**
 ```objective-c
 @property (nonatomic, strong) PNLiteInterstitialAdRequest *interstitialAdRequest;
 ```
 
 3. Instantiate the property that you have declared. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`interstitialAdRequest`**'s delegate (**`PNLiteAdRequestDelegate`**).
+
+**Swift:**
+```swift
+self.interstitialAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HERE>)
+```
 
 **Objective-C:**
 ```objective-c
@@ -60,9 +90,31 @@ After the ad is successfully received from PubNative, the request should be made
 
 The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
+**Swift:**
+```swift
+extension ViewController : PNLiteAdRequestDelegate
+{
+    func requestDidStart(_ request: PNLiteAdRequest!)
+    {
+        print("Request\(request) started")   
+    }
+    
+    func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
+    {
+        print("Request loaded with ad: \(ad)")
+        self.moPubInterstitial.keywords = PNLitePrebidUtils.createPrebidKeywords(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+        self.moPubInterstitial.loadAd()
+    }
+    
+    func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
+    {
+        print("Request\(request) failed with error: \(error.localizedDescription)")  
+    }
+}
+```
+
 **Objective-C:**
 ```objective-c
-
 #pragma mark - PNLiteAdRequestDelegate
 
 - (void)requestDidStart:(PNLiteAdRequest *)request
@@ -87,6 +139,17 @@ The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper
 After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteMoPubInterstitialCustomEvent`** adapter will be called to render the ad.
 
 If the ad is ready to be shown, call **`showFromViewController:`** on the interstitial, passing in your view controller.
+
+**Swift:**
+```swift
+extension ViewController : MPInterstitialAdControllerDelegate
+{
+    func interstitialDidLoadAd(_ interstitial: MPInterstitialAdController!)
+    {
+        self.moPubInterstitial.show(from: self)
+    }
+}
+```
 
 **Objective-C:**
 ```objective-c
