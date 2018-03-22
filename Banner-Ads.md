@@ -28,8 +28,8 @@ self.moPubBanner = MPAdView (adUnitId: <YOUR MoPUB AD UNIT ID HERE>, size: MOPUB
 
 **Objective-C:**
 ```objective-c
-    self.moPubBanner = [[MPAdView alloc] initWithAdUnitId:<YOUR MoPUB AD UNIT ID HERE>
-                                                     size:MOPUB_BANNER_SIZE];
+self.moPubBanner = [[MPAdView alloc] initWithAdUnitId:<YOUR MoPUB AD UNIT ID HERE>
+                                                 size:MOPUB_BANNER_SIZE];
 ```
 
 3. Register your view controller as the **`moPubBanner`**'s delegate (**`MPAdViewDelegate`**).
@@ -41,7 +41,7 @@ self.moPubBanner.delegate = self
 
 **Objective-C:**
 ```objective-c
-    self.moPubBanner.delegate = self;
+self.moPubBanner.delegate = self;
 ```
 
 4. Make sure to call **`stopAutomaticallyRefreshingContents`** method.
@@ -53,7 +53,7 @@ self.moPubBanner.stopAutomaticallyRefreshingContents()
 
 **Objective-C:**
 ```objective-c
-    [self.moPubBanner stopAutomaticallyRefreshingContents];
+[self.moPubBanner stopAutomaticallyRefreshingContents];
 ```
 
 5. Implement the **`MPAdViewDelegate`**'s **`viewControllerForPresentingModalView`** method. Typically your controller can simply return **`self`**.
