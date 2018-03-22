@@ -9,12 +9,22 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 
 1. Declare a **`MPAdView *moPubBanner`** property.
 
+**Swift:**
+```swift
+var moPubBanner = MPAdView()
+```
+
 **Objective-C:**
 ```objective-c
 @property (nonatomic, strong) MPAdView *moPubBanner;
 ```
 
 2. Instantiate the property that you have declared, passing in your **`MoPub Ad Unit ID`**.
+
+**Swift:**
+```swift
+self.moPubBanner = MPAdView (adUnitId: <YOUR MoPUB AD UNIT ID HERE>, size: MOPUB_BANNER_SIZE)
+```
 
 **Objective-C:**
 ```objective-c
@@ -24,6 +34,11 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 
 3. Register your view controller as the **`moPubBanner`**'s delegate (**`MPAdViewDelegate`**).
 
+**Swift:**
+```swift
+self.moPubBanner.delegate = self
+```
+
 **Objective-C:**
 ```objective-c
     self.moPubBanner.delegate = self;
@@ -31,12 +46,27 @@ Banner Ads will be rendered using **MPAdView** through the **`PNLiteMoPubBannerC
 
 4. Make sure to call **`stopAutomaticallyRefreshingContents`** method.
 
+**Swift:**
+```swift
+self.moPubBanner.stopAutomaticallyRefreshingContents()
+```
+
 **Objective-C:**
 ```objective-c
     [self.moPubBanner stopAutomaticallyRefreshingContents];
 ```
 
 5. Implement the **`MPAdViewDelegate`**'s **`viewControllerForPresentingModalView`** method. Typically your controller can simply return **`self`**.
+
+**Swift:**
+```swift
+#pragma mark - <MPAdViewDelegate>
+
+func viewControllerForPresentingModalView() -> UIViewController!
+{
+    return self
+}
+```
 
 **Objective-C:**
 ```objective-c
@@ -54,12 +84,22 @@ For more information about MoPub Banner integration, you can refer to the [MoPub
 
 1. Import **`<PubnativeLite/PubnativeLite.h>`** into your class.
 
+**Swift:**
+```swift
+import PubnativeLite
+```
+
 **Objective-C:**
 ```objective-c
 #import <PubnativeLite/PubnativeLite.h>
 ```
 
 2. Declare a **`PNLiteBannerAdRequest *bannerAdRequest`** property.
+
+**Swift:**
+```swift
+var bannerAdRequest =  PNLiteBannerAdRequest()
+```
 
 **Objective-C:**
 ```objective-c
@@ -68,10 +108,15 @@ For more information about MoPub Banner integration, you can refer to the [MoPub
 
 3. Instantiate the property that you have declared. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`bannerAdRequest`**'s delegate (**`PNLiteAdRequestDelegate`**).
 
+**Swift:**
+```swift
+self.bannerAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HERE>)
+```
+
 **Objective-C:**
 ```objective-c
-    self.bannerAdRequest = [[PNLiteBannerAdRequest alloc] init];
-    [self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
+self.bannerAdRequest = [[PNLiteBannerAdRequest alloc] init];
+[self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
 
 ## Request Ad from MoPub
@@ -79,6 +124,29 @@ For more information about MoPub Banner integration, you can refer to the [MoPub
 After the ad is successfully received from PubNative, the request should be made to MoPub with some parameters that will help the ad be chosen properly in the MoPub waterfall.
 
 The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
+
+**Swift:**
+```swift
+#pragma mark - PNLiteAdRequestDelegate
+
+func requestDidStart(_ request: PNLiteAdRequest!)
+{
+    print("Request\(request) started")   
+}
+    
+func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
+{
+    print("Request loaded with ad: \(ad)")
+    self.moPubBanner.keywords = PNLitePrebidUtils.createPrebidKeywords(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+    self.moPubBanner.loadAd()
+}
+    
+func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
+{
+    print("Request\(request) failed with error: \(error.localizedDescription)")  
+}
+```
+
 
 **Objective-C:**
 ```objective-c
