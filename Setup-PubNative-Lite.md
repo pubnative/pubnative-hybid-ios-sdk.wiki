@@ -41,12 +41,22 @@ done
 
 Add the **`PubnativeLite.framework`** to your code.
 
+**Swift:**
+```swift
+import PubnativeLite
+```
+
 **Objective-C:**
 ```objective-c
 #import <PubnativeLite/PubnativeLite.h>
 ```
 
 In order to initialize a request, you must call **`init()`** before requesting for ads.
+
+**Swift:**
+```swift
+PubnativeLite.initWithAppToken("<YOUR_APP_TOKEN_HERE>")
+```
 
 **Objective-C:**
 ```objective-c
@@ -59,6 +69,11 @@ There are certain parameters that should be configured in the SDK before doing a
 
 ### If your app is COPPA compliant:
 
+**Swift:**
+```swift
+PubnativeLite.setCoppa(Bool)
+```
+
 **Objective-C:**
 ```objective-c
 [PubnativeLite setCoppa:BOOL];
@@ -68,6 +83,11 @@ There are certain parameters that should be configured in the SDK before doing a
 
 In development, you should set Test Mode as **`true`** for our SDK and disable it in the release. It allows not to track impressions and tracks on the server side of development application:
 
+**Swift:**
+```swift
+PubnativeLite.setTestMode(Bool)
+```
+
 **Objective-C:**
 ```objective-c
 [PubnativeLite setTestMode:BOOL];
@@ -76,6 +96,15 @@ In development, you should set Test Mode as **`true`** for our SDK and disable i
 ### Targeting
 
 If you want to improve targeting, first configure the **`PNLiteTargetingModel`** object that you want to pass on and then invoke the following method:
+
+**Swift:**
+```swift
+var targeting = PNLiteTargetingModel()
+targeting.age = <AGE>
+targeting.interests = <ARRAY_OF_THE_INTERESTS>
+targeting.gender = "<GENDER>"     // "f" for female, "m" for male
+PubnativeLite.setTargeting(targeting)
+```
 
 **Objective-C:**
 ```objective-c
