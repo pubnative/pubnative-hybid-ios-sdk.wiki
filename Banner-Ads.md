@@ -60,11 +60,12 @@ self.moPubBanner.stopAutomaticallyRefreshingContents()
 
 **Swift:**
 ```swift
-#pragma mark - <MPAdViewDelegate>
-
-func viewControllerForPresentingModalView() -> UIViewController!
+extension ViewController : MPAdViewDelegate
 {
-    return self
+    func viewControllerForPresentingModalView() -> UIViewController!
+    {
+        return self
+    }
 }
 ```
 
@@ -82,7 +83,7 @@ For more information about MoPub Banner integration, you can refer to the [MoPub
 
 ## Create PN Lite Ad Request
 
-1. Import **`<PubnativeLite/PubnativeLite.h>`** into your class.
+1. Import **`PubnativeLite`** into your class.
 
 **Swift:**
 ```swift
@@ -127,23 +128,24 @@ The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper
 
 **Swift:**
 ```swift
-#pragma mark - PNLiteAdRequestDelegate
-
-func requestDidStart(_ request: PNLiteAdRequest!)
+extension ViewController : PNLiteAdRequestDelegate
 {
-    print("Request\(request) started")   
-}
+    func requestDidStart(_ request: PNLiteAdRequest!)
+    {
+        print("Request\(request) started")   
+    }
     
-func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
-{
-    print("Request loaded with ad: \(ad)")
-    self.moPubBanner.keywords = PNLitePrebidUtils.createPrebidKeywords(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
-    self.moPubBanner.loadAd()
-}
+    func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
+    {
+        print("Request loaded with ad: \(ad)")
+        self.moPubBanner.keywords = PNLitePrebidUtils.createPrebidKeywords(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+        self.moPubBanner.loadAd()
+    }
     
-func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
-{
-    print("Request\(request) failed with error: \(error.localizedDescription)")  
+    func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
+    {
+        print("Request\(request) failed with error: \(error.localizedDescription)")  
+    }
 }
 ```
 
