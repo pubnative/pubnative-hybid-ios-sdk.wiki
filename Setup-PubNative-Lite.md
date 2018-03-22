@@ -36,6 +36,13 @@ do
 
 done
 ```
+## Integrate The Adapters
+
+To use the Adapters in your project, simply import **`PubnativeLite/PubnativeLiteDemo/Adapters`** file and all of its contents to your project.
+
+### Swift Integration
+
+To use the Adapters in your Swift project, ensure that you've imported **`PubnativeLite/PubnativeLiteDemo/Adapters/PNLite-Bridging-Header.h`** to your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
 
 ## Initialise SDK
 
