@@ -104,8 +104,6 @@ After the ad is successfully received from PubNative, the request should be made
 
 The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
-After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteDFPBannerCustomEvent`** adapter will be called to render the ad.
-
 **Swift:**
 ```swift
 extension ViewController : PNLiteAdRequestDelegate
@@ -156,6 +154,8 @@ extension ViewController : PNLiteAdRequestDelegate
     NSLog(@"Request %@ failed with error: %@",request,error.localizedDescription);
 }
 ```
+
+After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteDFPBannerCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Setup DFP](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-DFP)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-MRect-Ads)**
