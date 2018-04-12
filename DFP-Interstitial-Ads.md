@@ -5,7 +5,7 @@ Interstitial Ads will be rendered using **DFPInterstitial** through the **`PNLit
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
 * **`DFP Ad Unit ID`** for the **Ad Placement** that you want to request.
 
-## Create a DFPBannerView
+## Create a DFPInterstitial
 
 1. Declare a **`DFPInterstitial *dfpInterstitial`** property.
 
