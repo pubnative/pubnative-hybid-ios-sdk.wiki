@@ -106,5 +106,29 @@ The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper
 
 After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteDFPBannerCustomEvent`** adapter will be called to render the ad.
 
+**Swift:**
+```swift
+extension ViewController : PNLiteAdRequestDelegate
+{
+    func requestDidStart(_ request: PNLiteAdRequest!)
+    {
+        print("Request\(request) started")   
+    }
+    
+    func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
+    {
+        print("Request loaded with ad: \(ad)")
+        let request = DFPRequest()
+        request.customTargeting = PNLitePrebidUtils.createPrebidKeywordsDictionary(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+        self.dfpBannerView.load(request)
+    }
+    
+    func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
+    {
+        print("Request\(request) failed with error: \(error.localizedDescription)")  
+    }
+}
+```
+
 ***
 **[<- Setup DFP](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-DFP)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-MRect-Ads)**
