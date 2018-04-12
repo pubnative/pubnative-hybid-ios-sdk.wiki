@@ -130,5 +130,32 @@ extension ViewController : PNLiteAdRequestDelegate
 }
 ```
 
+**Objective-C:**
+```objective-c
+
+#pragma mark - PNLiteAdRequestDelegate
+
+- (void)requestDidStart:(PNLiteAdRequest *)request
+{
+    NSLog(@"Request %@ started:",request);
+}
+
+- (void)request:(PNLiteAdRequest *)request didLoadWithAd:(PNLiteAd *)ad
+{
+    NSLog(@"Request loaded with ad: %@",ad);
+    
+    if (request == self.bannerAdRequest) {
+        DFPRequest *request = [DFPRequest request];
+        request.customTargeting = [PNLitePrebidUtils createPrebidKeywordsDictionaryWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>];
+        [self.dfpBannerView loadRequest:request];
+    }
+}
+
+- (void)request:(PNLiteAdRequest *)request didFailWithError:(NSError *)error
+{
+    NSLog(@"Request %@ failed with error: %@",request,error.localizedDescription);
+}
+```
+
 ***
 **[<- Setup DFP](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-DFP)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-MRect-Ads)**
