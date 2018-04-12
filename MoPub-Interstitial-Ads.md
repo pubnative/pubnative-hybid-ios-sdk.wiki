@@ -102,7 +102,7 @@ extension ViewController : PNLiteAdRequestDelegate
     func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
     {
         print("Request loaded with ad: \(ad)")
-        self.moPubInterstitial.keywords = PNLitePrebidUtils.createPrebidKeywords(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+        self.moPubInterstitial.keywords = PNLitePrebidUtils.createPrebidKeywordsString(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
         self.moPubInterstitial.loadAd()
     }
     
@@ -126,7 +126,7 @@ extension ViewController : PNLiteAdRequestDelegate
 {
     NSLog(@"Request loaded with ad: %@",ad);
 
-    [self.moPubInterstitial setKeywords:[PNLitePrebidUtils createPrebidKeywordsWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>]];
+    [self.moPubInterstitial setKeywords:[PNLitePrebidUtils createPrebidKeywordsStringWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>]];
     [self.moPubInterstitial loadAd];
 }
 
