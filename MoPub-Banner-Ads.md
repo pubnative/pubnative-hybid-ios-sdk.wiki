@@ -138,7 +138,7 @@ extension ViewController : PNLiteAdRequestDelegate
     func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
     {
         print("Request loaded with ad: \(ad)")
-        self.moPubBanner.keywords = PNLitePrebidUtils.createPrebidKeywords(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+        self.moPubBanner.keywords = PNLitePrebidUtils.createPrebidKeywordsString(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
         self.moPubBanner.loadAd()
     }
     
@@ -164,7 +164,7 @@ extension ViewController : PNLiteAdRequestDelegate
     NSLog(@"Request loaded with ad: %@",ad);
     
     if (request == self.bannerAdRequest) {
-        [self.moPubBanner setKeywords:[PNLitePrebidUtils createPrebidKeywordsWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>]];
+        [self.moPubBanner setKeywords:[PNLitePrebidUtils createPrebidKeywordsStringWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>]];
         [self.moPubBanner loadAd];
     }
 }
