@@ -1,7 +1,7 @@
 ## Install PubNativeLite SDK
 
 * [Download]() **PubnativeLite.framework** and add it to your app. For this: 
-1. Simply drag and drop the ** PubnativeLite.framework** file to **Embedded Binaries** section on project configuration page.
+1. Simply drag and drop the **PubnativeLite.framework** file to **Embedded Binaries** section on project configuration page.
 2. Select your target and navigate to the **Build Phases**. Then, add a **Run Script** step to your build steps.
 
 ![](https://github.com/pubnative/pubnative-ios-sdk/blob/master/wiki-images/Add-Run-Script.png)
