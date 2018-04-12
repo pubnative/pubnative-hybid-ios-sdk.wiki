@@ -142,7 +142,7 @@ extension ViewController : PNLiteAdRequestDelegate
 {
     NSLog(@"Request loaded with ad: %@",ad);
     
-    if (request == self.bannerAdRequest) {
+    if (request == self.mRectAdRequest) {
         DFPRequest *request = [DFPRequest request];
         request.customTargeting = [PNLitePrebidUtils createPrebidKeywordsDictionaryWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>];
         [self.dfpMrect loadRequest:request];
@@ -155,7 +155,7 @@ extension ViewController : PNLiteAdRequestDelegate
 }
 ```
 
-After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteDFPBannerCustomEvent`** adapter will be called to render the ad.
+After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteDFPMRectCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Banner-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Interstitial-Ads)**
