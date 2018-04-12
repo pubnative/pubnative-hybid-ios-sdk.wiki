@@ -9,6 +9,7 @@ Through PubNative, publishers can request over 20 parameters to enrich their ads
 ## Supported Versions
 At the moment, this project is supporting the versions down below:
 * **MoPub:** 4.20.0
+* **DFP:** 7.30.0
 * **iOS:** Base SDK supports 8.0 and up. Full-featured SDK supports 9.0 and up.
 
 ## Getting started
