@@ -7,54 +7,54 @@ Banner Ads will be rendered using **DFPBannerView** through the **`PNLiteDFPBann
 
 ## Create a DFPBannerView
 
-1. Declare a **`DFPBannerView *dfpBannerView`** property.
+1. Declare a **`DFPBannerView *dfpBanner`** property.
 
 **Swift:**
 ```swift
-var dfpBannerView: DFPBannerView!
+var dfpBanner: DFPBannerView!
 ```
 
 **Objective-C:**
 ```objective-c
-@property (nonatomic, strong) DFPBannerView *dfpBannerView;
+@property (nonatomic, strong) DFPBannerView *dfpBanner;
 ```
 
 2. Instantiate the property that you have declared, and also set your **`DFP Ad Unit ID`**.
 
 **Swift:**
 ```swift
-self.dfpBannerView = DFPBannerView(adSize: kGADAdSizeBanner)
-self.dfpBannerView.adUnitID = <YOUR DFP AD UNIT ID HERE>
+self.dfpBanner = DFPBannerView(adSize: kGADAdSizeBanner)
+self.dfpBanner.adUnitID = <YOUR DFP AD UNIT ID HERE>
 ```
 
 **Objective-C:**
 ```objective-c
-self.dfpBannerView = [[DFPBannerView alloc] initWithAdSize:kGADAdSizeBanner];
-self.dfpBannerView.adUnitID = <YOUR DFP AD UNIT ID HERE>;
+self.dfpBanner = [[DFPBannerView alloc] initWithAdSize:kGADAdSizeBanner];
+self.dfpBanner.adUnitID = <YOUR DFP AD UNIT ID HERE>;
 ```
 
-3. Register your view controller as the **`dfpBannerView`**'s delegate (**`GADBannerViewDelegate`**).
+3. Register your view controller as the **`dfpBanner`**'s delegate (**`GADBannerViewDelegate`**).
 
 **Swift:**
 ```swift
-self.dfpBannerView.delegate = self
+self.dfpBanner.delegate = self
 ```
 
 **Objective-C:**
 ```objective-c
-self.dfpBannerView.delegate = self;
+self.dfpBanner.delegate = self;
 ```
 
-4. Register your view controller as the **`dfpBannerView`**'s `rootViewController`.
+4. Register your view controller as the **`dfpBanner`**'s `rootViewController`.
 
 **Swift:**
 ```swift
-self.dfpBannerView.rootViewController = self
+self.dfpBanner.rootViewController = self
 ```
 
 **Objective-C:**
 ```objective-c
-self.dfpBannerView.rootViewController = self;
+self.dfpBanner.rootViewController = self;
 ```
 
 For more information about DFP Banner integration, you can refer to the [DFP Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
@@ -118,7 +118,7 @@ extension ViewController : PNLiteAdRequestDelegate
         print("Request loaded with ad: \(ad)")
         let request = DFPRequest()
         request.customTargeting = PNLitePrebidUtils.createPrebidKeywordsDictionary(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
-        self.dfpBannerView.load(request)
+        self.dfpBanner.load(request)
     }
     
     func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
@@ -145,7 +145,7 @@ extension ViewController : PNLiteAdRequestDelegate
     if (request == self.bannerAdRequest) {
         DFPRequest *request = [DFPRequest request];
         request.customTargeting = [PNLitePrebidUtils createPrebidKeywordsDictionaryWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>];
-        [self.dfpBannerView loadRequest:request];
+        [self.dfpBanner loadRequest:request];
     }
 }
 
