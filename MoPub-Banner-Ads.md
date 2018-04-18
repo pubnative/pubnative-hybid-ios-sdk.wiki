@@ -138,8 +138,11 @@ extension ViewController : PNLiteAdRequestDelegate
     func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
     {
         print("Request loaded with ad: \(ad)")
+
+    if (request == self.bannerAdRequest) {
         self.moPubBanner.keywords = PNLitePrebidUtils.createPrebidKeywordsString(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
         self.moPubBanner.loadAd()
+    }
     }
     
     func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
