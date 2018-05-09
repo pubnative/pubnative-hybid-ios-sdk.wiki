@@ -1,6 +1,6 @@
 ## Install PubNativeLite SDK
 
-* [Download]() **PubnativeLite.framework** and add it to your app. For this: 
+* [Download](https://drive.google.com/open?id=1RpxbBZ1YjY9VBtkYsng9lDP4FB5p2qbV) **PubnativeLite.framework** and add it to your app. For this: 
 1. Simply drag and drop the **PubnativeLite.framework** file to **Embedded Binaries** section on project configuration page.
 2. Select your target and navigate to the **Build Phases**. Then, add a **Run Script** step to your build steps.
 
