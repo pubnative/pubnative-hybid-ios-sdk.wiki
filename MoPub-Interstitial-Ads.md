@@ -110,7 +110,8 @@ extension ViewController : PNLiteAdRequestDelegate
     
     func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
     {
-        print("Request\(request) failed with error: \(error.localizedDescription)")  
+        print("Request\(request) failed with error: \(error.localizedDescription)")
+        self.moPubInterstitial.loadAd()  
     }
 }
 ```
@@ -137,6 +138,7 @@ extension ViewController : PNLiteAdRequestDelegate
 - (void)request:(PNLiteAdRequest *)request didFailWithError:(NSError *)error
 {
     NSLog(@"Request %@ failed with error: %@",request,error.localizedDescription);
+    [self.moPubInterstitial loadAd];
 }
 ```
 
