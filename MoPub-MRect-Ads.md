@@ -174,7 +174,7 @@ extension ViewController : PNLiteAdRequestDelegate
 - (void)request:(PNLiteAdRequest *)request didFailWithError:(NSError *)error
 {
     NSLog(@"Request %@ failed with error: %@",request,error.localizedDescription);
-   [self.moPubMrect loadAd];
+    [self.moPubMrect loadAd];
 }
 ```
 
