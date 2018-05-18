@@ -32,7 +32,7 @@ At the moment, this project is supporting the versions down below:
 * [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Interstitial-Ads)
 
-### Displaying Ads with PubNative
+### Displaying Ads with PubNative:
 
 * [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PubNative-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PubNative-MRect-Ads)
