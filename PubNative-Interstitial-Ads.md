@@ -190,3 +190,116 @@ extension ViewController : PNLiteInterstitialPresenterDelegate
     NSLog(@"Interstitial Presenter %@ failed with error: %@",interstitialPresenter,error.localizedDescription);
 }
 ```
+
+# Using PNLiteInterstitialAd
+
+## Create and initialize a PNLiteInterstitialAd
+
+1. Import **`PubnativeLite`** into your class.
+
+**Swift:**
+```swift
+import PubnativeLite
+```
+
+**Objective-C:**
+```objective-c
+#import <PubnativeLite/PubnativeLite.h>
+```
+
+2. Create a **`PNLiteInterstitialAd`** property and initialize it by passing your **`Ad Zone ID`** and also your registered view controller as the **`interstitialAd`**'s delegate (**`PNLiteInterstitialAdDelegate`**).
+
+**Swift:**
+```swift
+var interstitialAd : PNLiteInterstitialAd!
+self.interstitialAd = PNLiteInterstitialAd(zoneID: <YOUR AD ZONE ID HERE>, andWith: self)
+```
+
+**Objective-C:**
+```objective-c
+@property (nonatomic, strong) PNLiteInterstitialAd *interstitialAd;
+self.interstitialAd = [[PNLiteInterstitialAd alloc] initWithZoneID:<YOUR AD ZONE ID HERE> andWithDelegate:self];
+```
+
+## Requesting and displaying the ad
+
+1. Use the **`load`** method to request an Ad.
+
+**Swift:**
+```swift
+self.interstitialAd.load()
+```
+
+**Objective-C:**
+```objective-c
+[self.interstitialAd load];
+```
+
+**Swift:**
+```swift
+extension ViewController : PNLiteInterstitialAdDelegate
+{
+    func interstitialDidLoad()
+    {
+        print("Interstitial did load:")
+        self.interstitialAd.show()
+    }
+
+    func interstitialDidFailWithError(_ error: Error!)
+    {
+        print("Interstitial did fail with error: \(error.localizedDescription)")
+    }
+    
+    func interstitialDidTrackClick()
+    {
+        print("Interstitial did track click:")
+    }
+    
+    func interstitialDidTrackImpression()
+    {
+        print("Interstitial did track impression:")
+    }
+    
+    func interstitialDidDismiss()
+    {
+        print("Interstitial did dismiss:")
+    }
+}
+```
+
+**Objective-C:**
+```objective-c
+#pragma mark - PNLiteInterstitialAdDelegate
+
+- (void)interstitialDidLoad
+{
+    NSLog(@"Interstitial did load");
+    [self.interstitialAd show];
+}
+
+- (void)interstitialDidFailWithError:(NSError *)error
+{
+    NSLog(@"Interstitial did fail with error: %@",error.localizedDescription);
+}
+
+- (void)interstitialDidTrackClick
+{
+    NSLog(@"Interstitial did track click");
+}
+
+- (void)interstitialDidTrackImpression
+{
+    NSLog(@"Interstitial did track impression");
+}
+
+- (void)interstitialDidDismiss
+{
+    NSLog(@"Interstitial did dismiss");
+}
+```
+
+> _If you don't want to show the ad right away after being loaded, you can use the **`isReady`** property that returns a `BOOL` stating if the ad has been loaded and is ready to be displayed._
+
+Once the ad is loaded successfully from the server, the **`PNLiteInterstitialAd`** will render it and notify when it's ready via the **`interstitialDidLoad`** callback. Any error during fetch or rendering will be received via the **`interstitialDidFailWithError`** callback.
+
+**`interstitialDidTrackClick`**, **`interstitialDidTrackImpression`** **`interstitialDidDismiss`** and just notify of clicks, impressions and dismissal of the Interstitial. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
