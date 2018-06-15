@@ -184,5 +184,103 @@ extension ViewController : PNLiteBannerPresenterDelegate
     NSLog(@"Banner Presenter %@ did click:",bannerPresenter);
 }
 ```
+
+# Using PNLiteBannerAdView
+
+## Create a PNLiteBannerAdView
+
+1. Import **`PubnativeLite`** into your class.
+
+**Swift:**
+```swift
+import PubnativeLite
+```
+
+**Objective-C:**
+```objective-c
+#import <PubnativeLite/PubnativeLite.h>
+```
+
+2. Create a **`PNLiteBannerAdView`** property and initialize it. _(For the sake of simplicity, we use Interface Builder. You can also create the **`PNLiteBannerAdView`** property programmatically.)_
+
+**Swift:**
+```swift
+@IBOutlet weak var bannerAdView: PNLiteBannerAdView!
+```
+
+**Objective-C:**
+```objective-c
+@property (weak, nonatomic) IBOutlet PNLiteBannerAdView *bannerAdView;
+```
+
+## Requesting and displaying the ad
+
+Use the **`load`** method to request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`bannerAdView`**'s delegate (**`PNLiteAdViewDelegate`**).
+
+**Swift:**
+```swift
+self.bannerAdView.load(withZoneID: <YOUR AD ZONE ID HERE>, andWith: self)
+```
+
+**Objective-C:**
+```objective-c
+[self.bannerAdView loadWithZoneID:<YOUR AD ZONE ID HERE> andWithDelegate:self];
+```
+
+**Swift:**
+```swift
+extension ViewController : PNLiteAdViewDelegate
+{
+    func adViewDidLoad()
+    {
+        print("Banner Ad View did load:")
+    }
+    
+    func adViewDidFailWithError(_ error: Error!)
+    {
+        print("Banner Ad View did fail with error: \(error.localizedDescription)")
+    }
+    
+    func adViewDidTrackClick()
+    {
+        print("Banner Ad View did track click:")
+    }
+    
+    func adViewDidTrackImpression() 
+    {
+        print("Banner Ad View did load:")
+    }
+}
+```
+
+**Objective-C:**
+```objective-c
+#pragma mark - PNLiteAdViewDelegate
+
+-(void)adViewDidLoad
+{
+    NSLog(@"Banner Ad View did load:");
+}
+
+- (void)adViewDidFailWithError:(NSError *)error
+{
+    NSLog(@"Banner Ad View did fail with error: %@",error.localizedDescription);
+}
+
+- (void)adViewDidTrackClick
+{
+    NSLog(@"Banner Ad View did track click:");
+}
+
+- (void)adViewDidTrackImpression
+{
+    NSLog(@"Banner Ad View did track impression:");
+}
+```
+
+Once the ad is loaded successfully from the server, the **`PNLiteBannerAdView`** will render it and notify when it's ready via the **`adViewDidLoad`** callback. Any error during fetch or rendering will be received via the **`adViewDidFailWithError`** callback.
+
+**`adViewDidTrackImpression`** and **`adViewDidTrackClick`** just notify of clicks and impressions. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
+
 ***
 **[-> MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PubNative-MRect-Ads)**
