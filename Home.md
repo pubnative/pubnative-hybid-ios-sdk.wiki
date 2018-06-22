@@ -37,5 +37,9 @@ At the moment, this project is supporting the versions down below:
 * [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PubNative-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PubNative-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/PubNative-Interstitial-Ads)
+
+### Mediation:
+
+* [MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Mediation)
 ***
 **[-> Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite)**
