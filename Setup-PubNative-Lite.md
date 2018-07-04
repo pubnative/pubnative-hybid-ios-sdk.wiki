@@ -60,6 +60,8 @@ import PubnativeLite
 
 In order to initialize a request, you must call **`init()`** before requesting for ads.
 
+### If you are using a version that's **not GDPR compliant**.
+
 **Swift:**
 ```swift
 PubnativeLite.initWithAppToken("<YOUR_APP_TOKEN_HERE>")
@@ -68,6 +70,24 @@ PubnativeLite.initWithAppToken("<YOUR_APP_TOKEN_HERE>")
 **Objective-C:**
 ```objective-c
 [PubnativeLite initWithAppToken:@"<YOUR_APP_TOKEN_HERE>"];
+```
+
+### If you are using a version that's **GDPR compliant**.
+
+**Swift:**
+```swift
+PubnativeLite.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (sucess) in
+            print("PubnativeLite initialisation completed")
+        }
+```
+
+**Objective-C:**
+```objective-c
+ [PubnativeLite initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
+        if (success) {
+            NSLog(@"PubnativeLite initialisation completed");
+        }
+    }];
 ```
 
 ## Advanced Configurations
