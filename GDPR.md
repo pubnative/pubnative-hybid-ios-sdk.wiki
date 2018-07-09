@@ -82,7 +82,7 @@ PNLiteUserDataManager.sharedInstance().privacyPolicyLink()
 // Call this to let PubNative know the user has granted consent
 PNLiteUserDataManager.sharedInstance().grantConsent()
 
-// Call this to let PubNative know the user has revoked consent.
+// Call this to let PubNative know the user has revoked consent
 PNLiteUserDataManager.sharedInstance().denyConsent()
 ```
 
@@ -91,6 +91,6 @@ PNLiteUserDataManager.sharedInstance().denyConsent()
 // Call this to let PubNative know the user has granted consent
 [[PNLiteUserDataManager sharedInstance] grantConsent];
 
-// Call this to let PubNative know the user has revoked consent.
+// Call this to let PubNative know the user has revoked consent
 [[PNLiteUserDataManager sharedInstance] denyConsent];
 ```
