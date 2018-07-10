@@ -1,4 +1,4 @@
-The consent dialog will not show if you attempt to call it for a user that PubNative has determined is outside of the European Economic Area, the United Kingdom, or Switzerland. Please keep this in mind when testing outside of those regions. You have 2 options for getting the consent from your users: **PubNative-Owned** and **Publisher-Owned**.
+The consent dialog will not show if you attempt to call it for a user that PubNative has determined is outside of the European Economic Area, the United Kingdom, or Switzerland. Please keep this in mind when testing outside of those regions. You have 2 options for getting the consent from your users: **PubNative Owned** and **Publisher Owned**.
 
 For both of the options, do not forget to import **`PubnativeLite`** into your class.
 
@@ -12,7 +12,7 @@ import PubnativeLite
 #import <PubnativeLite/PubnativeLite.h>
 ```
 
-## PubNative-Owned Consent
+## PubNative Owned Consent
 
 1. Check if you should show the consent dialog:
 
@@ -37,7 +37,7 @@ PNLiteUserDataManager.sharedInstance().showConsentRequestScreen()
 ```objective-c
 [[PNLiteUserDataManager sharedInstance] showConsentRequestScreen];
 ```
-## Publisher-Owned Consent
+## Publisher Owned Consent
 
 1. Check if you should show the consent dialog:
 
