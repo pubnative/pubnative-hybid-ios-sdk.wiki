@@ -149,7 +149,7 @@ If the ad is ready to be shown, call **`presentFromRootViewController:`** on the
 ```swift
 extension ViewController : GADInterstitialDelegate
 {
-    func interstitialDidReceiveAd(_ interstitial: MPInterstitialAdController!)
+    func interstitialDidReceiveAd(_ ad: GADInterstitial)
     {
        if (self.dfpInterstitial.isReady) {
             self.dfpInterstitial.present(fromRootViewController: self)
