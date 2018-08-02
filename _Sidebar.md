@@ -28,11 +28,6 @@
 
 * [MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Mediation)
 
-**Advanced**
-
-* [GDPR](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/GDPR-(Not-Public))
-
-
 **Misc**
 
 * [License](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/License)
