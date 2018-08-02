@@ -30,7 +30,7 @@
 
 **Advanced**
 
-* [GDPR](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/GDPR)
+* [GDPR](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/GDPR-(Not-Public))
 
 
 **Misc**
