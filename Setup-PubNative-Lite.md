@@ -70,9 +70,7 @@ PubnativeLite.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (sucess) in
 **Objective-C:**
 ```objective-c
  [PubnativeLite initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
-        if (success) {
             NSLog(@"PubnativeLite initialisation completed");
-        }
     }];
 ```
 
