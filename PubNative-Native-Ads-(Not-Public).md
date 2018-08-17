@@ -215,7 +215,7 @@ extension ViewController : PNLiteNativeAdFetchDelegate
 
 It is **very important** that the view (i.e: **`nativeAdContainer`**) which is passed as a parameter on the **`startTrackingView()`** method is a view that contains all the native ad elements. Otherwise, the impression and click tracking will not work properly and some parts of the ad will not be clickable.
 
-**`nativeAd:impressionConfirmed`** and **`nativeAdDidClick`** delegate methods notify the impressions and clicks. Use those delegate methods in case you want to hide the ad after click or some similar use case.
+**`PNLiteNativeAdDelegate`**'s **`nativeAd:impressionConfirmed`** and **`nativeAdDidClick`** methods notify the impressions and clicks. Use those delegate methods in case you want to hide the ad after click or some similar use case.
 
 **Swift:**
 ```swift
