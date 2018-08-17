@@ -9,14 +9,14 @@ Create all the UI elements in your user interface that will hold the native ad e
 
 **Swift:**
 ```swift
-    @IBOutlet weak var nativeAdContainer: UIView!
-    @IBOutlet weak var nativeAdContentInfo: UIView!
-    @IBOutlet weak var nativeAdIcon: UIImageView!
-    @IBOutlet weak var nativeAdTitle: UILabel!
-    @IBOutlet weak var nativeAdRating: PNLiteStarRatingView!
-    @IBOutlet weak var nativeAdBanner: UIView!
-    @IBOutlet weak var nativeAdBody: UILabel!
-    @IBOutlet weak var nativeAdCallToAction: UIButton!
+@IBOutlet weak var nativeAdContainer: UIView!
+@IBOutlet weak var nativeAdContentInfo: UIView!
+@IBOutlet weak var nativeAdIcon: UIImageView!
+@IBOutlet weak var nativeAdTitle: UILabel!
+@IBOutlet weak var nativeAdRating: PNLiteStarRatingView!
+@IBOutlet weak var nativeAdBanner: UIView!
+@IBOutlet weak var nativeAdBody: UILabel!
+@IBOutlet weak var nativeAdCallToAction: UIButton!
 ```
 
 **Objective-C:**
@@ -53,7 +53,7 @@ import PubnativeLite
 
 **Swift:**
 ```swift
-    var nativeAdLoader = PNLiteNativeAdLoader()
+var nativeAdLoader = PNLiteNativeAdLoader()
 ```
 
 **Objective-C:**
@@ -90,7 +90,7 @@ var nativeAd = PNLiteNativeAd()
 @property (nonatomic, strong) PNLiteNativeAd *nativeAd;
 ```
 
-2. Use the **`nativeAd`**s **`fetchAssets()`** method to fetch the native ad elements once they're received by passing your registered view controller as the **`nativeAd`**'s delegate (**`PNLiteNativeAdFetchDelegate`**)..
+2. Use the **`nativeAd`**'s **`fetchAssets()`** method to fetch the native ad elements once they're received by passing your registered view controller as the **`nativeAd`**'s delegate (**`PNLiteNativeAdFetchDelegate`**).
 
 **Swift:**
 ```swift
@@ -129,7 +129,7 @@ extension ViewController : PNLiteNativeAdLoaderDelegate
 
 After the Native Ad elements are successfully fetched, the ad now should be rendered using a **`PNLiteNativeAdRenderer`**.
 
-To display Native Ads, you need to create a *`PNLiteNativeAdRenderer`** **`renderer`** instance, and bind all your view elements into it and then pass this instance to **`PNLiteNativeAd`**'s `renderAd()` method:
+To display Native Ads, you need to create a **`PNLiteNativeAdRenderer *renderder`** instance, and bind all your view elements into it and then pass this instance to **`PNLiteNativeAd`**'s `renderAd()` method:
 
 **Swift:**
 ```swift
@@ -185,9 +185,37 @@ extension ViewController : PNLiteNativeAdFetchDelegate
 ```
 After setting all the elements in the corresponding UI, the ad needs to be tracked. This will trigger the impression and click notifications to the PubNative servers once any of these events happen.
 
-It is **very important** that the view which is passed as a parameter on the **startTrackingView** method is a view that contains all the native ad elements. Otherwise, the impression and click tracking will not work properly and some parts of the ad will not be clickable.
+**Swift:**
+```swift
+extension ViewController : PNLiteNativeAdFetchDelegate
+{
+    func nativeAdDidFinishFetching(_ nativeAd: PNLiteNativeAd!)
+    {
+         //....
+         //Rendering code
+         //....
+        self.nativeAd.startTrackingView(self.nativeAdContainer, with: self) 
+    }
+}
+```
 
-**`nativeAd:impressionConfirmedWith`** and **`nativeAdDidClick`** delegate methods notify the impressions and clicks. Use those delegate methods in case you want to hide the ad after click or some similar use case.
+**Objective-C:**
+```objective-c
+#pragma mark - PNLiteNativeAdFetchDelegate
+
+- (void)nativeAdDidFinishFetching:(PNLiteNativeAd *)nativeAd
+{
+    //....
+    //Rendering code
+    //....
+    [self.nativeAd startTrackingView:self.nativeAdContainer withDelegate:self];
+}
+
+```
+
+It is **very important** that the view (i.e: **`nativeAdContainer`**) which is passed as a parameter on the **`startTrackingView()`** method is a view that contains all the native ad elements. Otherwise, the impression and click tracking will not work properly and some parts of the ad will not be clickable.
+
+**`nativeAd:impressionConfirmed`** and **`nativeAdDidClick`** delegate methods notify the impressions and clicks. Use those delegate methods in case you want to hide the ad after click or some similar use case.
 
 **Swift:**
 ```swift
