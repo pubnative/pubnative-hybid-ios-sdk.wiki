@@ -49,7 +49,7 @@ import PubnativeLite
 #import <PubnativeLite/PubnativeLite.h>
 ```
 
-2. Create a **`PNLiteNativeAdLoader`** property:
+2. Create a **`PNLiteNativeAdLoader *nativeAdLoader`** property:
 
 **Swift:**
 ```swift
