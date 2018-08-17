@@ -7,7 +7,7 @@ Requirements:
 
 Create all the UI elements in your user interface that will hold the native ad elements. _(For the sake of simplicity, we use Interface Builder & `IBOutlet`s to create our UI elements. You can also create them programmatically.)_
 
-_Swift:_
+**Swift:**
 ```swift
     @IBOutlet weak var nativeAdContainer: UIView!
     @IBOutlet weak var nativeAdContentInfo: UIView!
@@ -19,7 +19,7 @@ _Swift:_
     @IBOutlet weak var nativeAdCallToAction: UIButton!
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 @property (weak, nonatomic) IBOutlet UIView *nativeAdContainer;
 @property (weak, nonatomic) IBOutlet UIView *nativeAdContentInfo;
