@@ -51,12 +51,12 @@ import PubnativeLite
 
 2. Create a **`PNLiteNativeAdLoader`** property:
 
-_Swift:_
+**Swift:**
 ```swift
     var nativeAdLoader = PNLiteNativeAdLoader()
 ```
 
-_Objective-C:_
+**Objective-C:**
 ```objective-c
 @property (nonatomic, strong) PNLiteNativeAdLoader *nativeAdLoader;
 ```
