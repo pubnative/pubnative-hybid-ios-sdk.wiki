@@ -154,7 +154,6 @@ extension ViewController : PNLiteNativeAdFetchDelegate
     func nativeAd(_ nativeAd: PNLiteNativeAd!, didFailFetchingWithError error: Error!)
     {
         print("Native Ad did fail fetching with error:\(error.localizedDescription)")
-
     }
 }
 ```
