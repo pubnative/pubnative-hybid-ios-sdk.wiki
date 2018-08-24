@@ -74,9 +74,10 @@ On the **App and Ad Unit setup** section of the network creation dialog, navigat
 
 Insert for each format the following custom event names and params:
 
-* Custom event for Banner: `PNLiteMoPubMediationBannerCustomEvent`
-* Custom event for MRect: `PNLiteMoPubMediationMRectCustomEvent`
-* Custom event for Interstitial: `PNLiteMoPubMediationInterstitialCustomEvent`
+* **Custom event for Banner:** `PNLiteMoPubMediationBannerCustomEvent`
+* **Custom event for MRect:** `PNLiteMoPubMediationMRectCustomEvent`
+* **Custom event for Interstitial:** `PNLiteMoPubMediationInterstitialCustomEvent`
+* **Custom event for Native:** `PNLiteMoPubMediationNativeAdCustomEvent`
 
 Parameters to set up:
 
