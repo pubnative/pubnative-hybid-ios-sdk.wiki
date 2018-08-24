@@ -1,7 +1,5 @@
 To use **PubNativeLite SDK** directly in MoPub Mediation you will need to integrate the MoPub SDK and the PubNativeLite SDK into your app.
 
-Please note that the adapters currently only support standard formats (Banner, Medium, Interstitial). No native support has been added yet.
-
 ## Integrate MoPub SDK
 
 [Download](https://github.com/mopub/mopub-ios-sdk) and install the MoPub iOS SDK as described in the [MoPub Wiki](https://github.com/mopub/mopub-ios-sdk/wiki#download-the-mopub-ios-sdk).
