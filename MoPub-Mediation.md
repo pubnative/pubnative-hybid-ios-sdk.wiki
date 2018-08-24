@@ -60,6 +60,16 @@ After this step, you will obtain an **Ad Unit Id**. Use this to request ads for 
 
 ![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Mediation-Image-7.png)
 
+### Create Native Ad Unit
+
+Create a new ad unit and set up the format as **Native**
+
+![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Mediation-Image-14.png)
+
+After this step, you will obtain an **Ad Unit Id**. Use this to request ads for this placement.
+
+![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Mediation-Image-15.png)
+
 ### Create PubNative Mediation Network
 
 Go to the **Networks** tab on the MoPub Dashboard. Select the option to add a new network. Select **Custom SDK Network**.
