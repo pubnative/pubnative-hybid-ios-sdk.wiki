@@ -96,7 +96,7 @@ Well... That's it! After that step, just try to build your project and Xcode wil
 
 **We highly encourage you to take those warnings into consideration and update any class/protocol names.**
 
-The following part can guide you if you set up an advanced configuration.
+The following part can guide you if you set up an advanced configuration with the SDK.
 
 ## Changes in the Advanced Configurations (Optional)
 
