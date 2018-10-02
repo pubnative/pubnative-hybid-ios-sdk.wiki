@@ -1,4 +1,4 @@
-As you might have noticed, we changed our product name from **PubNativeLite** to **HyBid**. We tried so hard to minimize the work for the migration process but still, there are some steps that you need to do in your app so that **`HyBid.framework`** works properly. This article aims to help you in that manner. Ready...? Let's go then.
+As you might have noticed, we changed our product name from **PubNativeLite** to **HyBid**. We tried so hard to minimize the work for the migration process but still, there are some steps that you need to do in your app so that **`HyBid.framework`** works properly. This article aims to help you in that manner. Ready...? Let's start.
 
 ## Required Steps
 
@@ -90,7 +90,7 @@ to
     }];
 ```
 
-Well... That's it! After that step, just try to build your project and Xcode will inform you where the code needs to be updated. _(In order to help you, we have even added some warnings to **`HyBid.framework`** to show you those classes and/or protocols etc.)_
+Well... That's it! After this step, just try to build your project and Xcode will inform you where the code needs to be updated. _(In order to help you, we have even added some warnings to **`HyBid.framework`** to show you those classes and/or protocols etc.)_
 
 ![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/Framework_Deprecation_Warnings.png)
 
