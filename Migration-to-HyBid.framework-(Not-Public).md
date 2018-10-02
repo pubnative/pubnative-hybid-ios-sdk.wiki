@@ -1,6 +1,12 @@
 As you might have noticed, we changed our product name from **PubNativeLite** to **HyBid**. We tried so hard to minimize the work for the migration process but still, there are some steps that you need to do in your app so that **`HyBid.framework`** works properly. This article aims to help you in that manner. Ready...? Let's go then.
 
-1. Locate the **`PubnativeLite.framework`** in your Project Navigator and delete it. _(Choose **`Move to Trash`** when Xcode shows you the prompt screen.)_
+1. Locate the **`PubnativeLite.framework`** in your Project Navigator and delete it.
+
+![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/Framework_Project_Navigator.png)
+
+_(Choose **`Move to Trash`** when Xcode shows you the prompt screen.)_
+
+![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/Framework_Deletion_Prompt.png)
 
 2. [**Download**](https://github.com/pubnative/pubnative-lite-ios-sdk/releases) the latest release of **`HyBid.framework`** and simply drag and drop it to **Embedded Binaries** section on project configuration page.
 
@@ -83,6 +89,12 @@ to
 ```
 
 Well... That's it! After that step, just try to build your project and Xcode will inform you where the code needs to be updated. _(In order to help you, we have even added some warnings to **`HyBid.framework`** to show you those classes and/or protocols etc.)_
+
+![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/Framework_Deprecation_Warnings.png)
+
+We highly encourage you to take those warnings into consideration and update any class/protocols.
+
+The following part can guide you if you set up an advanced configuration.
 
 ## Changes in the Advanced Configurations
 
