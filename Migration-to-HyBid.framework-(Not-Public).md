@@ -176,9 +176,11 @@ targeting.gender = "<GENDER>";     // "f" for female, "m" for male
 [HyBid setTargeting:targeting];
 ```
 
+If you are using the adapters, the following part can guide you in your migration.
+
 ## Integrate The Adapters (Optional)
 
-If you are using the Adapters in your project, ensure that you've imported the updated **`PubnativeLite/PubnativeLiteDemo/Adapters`** folder and all of its contents to your project.
+Ensure that you've imported the updated **`PubnativeLite/PubnativeLiteDemo/Adapters`** folder and all of its contents to your project.
 
 ### Swift Integration
 
