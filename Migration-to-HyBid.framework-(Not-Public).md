@@ -62,7 +62,7 @@ to
 #import <HyBid/HyBid.h>
 ```
 
-5. Update the **`init()`** method .
+5. Update the **`init()`** method.
 
 **Swift:**
 ```swift
