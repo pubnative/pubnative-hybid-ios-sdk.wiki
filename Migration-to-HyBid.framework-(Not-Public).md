@@ -100,7 +100,7 @@ The following part can guide you if you set up an advanced configuration with th
 
 ## Changes in the Advanced Configurations (Optional)
 
-### If your app is COPPA compliant:
+### If your app is COPPA compliant
 
 **Swift:**
 ```swift
