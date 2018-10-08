@@ -170,9 +170,9 @@ After selection **Custom Event**, on the **Parameter** field you need to specify
 
 In the **Class Name** field add the full name of the HyBid Adapter class you will use. There's one for each format. In this sample, we'll use the one for 320x50 Banner.
 
-HyBidDFPBannerCustomEvent (320x50 Banner)
-HyBidDFPMRectCustomEvent (300x250 Banner)
-HyBidDFPInterstitialCustomEvent (Interstitial)
+* HyBidDFPBannerCustomEvent (320x50 Banner)
+* HyBidDFPMRectCustomEvent (300x250 Banner)
+* HyBidDFPInterstitialCustomEvent (Interstitial)
 
 ![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_21.png)
 
