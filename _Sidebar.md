@@ -2,7 +2,7 @@
 
 **Installations & Configurations**
 
-* [Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite)
+* [Setup HyBid](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-HyBid)
 * [Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-MoPub)
 * [Setup DFP](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-DFP)
 
