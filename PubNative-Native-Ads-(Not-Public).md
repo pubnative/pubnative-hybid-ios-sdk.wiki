@@ -200,7 +200,7 @@ extension ViewController : HyBidNativeAdFetchDelegate
 
 **Objective-C:**
 ```objective-c
-#pragma mark - PNLiteNativeAdFetchDelegate
+#pragma mark - HyBidNativeAdFetchDelegate
 
 - (void)nativeAdDidFinishFetching:(HyBidNativeAd *)nativeAd
 {
