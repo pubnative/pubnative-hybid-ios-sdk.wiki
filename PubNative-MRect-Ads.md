@@ -1,4 +1,4 @@
-MRect Ads will be rendered using the **HyBid Lite SDK**.
+MRect Ads will be rendered using the **HyBid SDK**.
 
 ## Requirements
 
