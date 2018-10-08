@@ -1,4 +1,4 @@
-Banner Ads will be rendered using **DFPBannerView** through the **`PNLiteDFPBannerCustomEvent`** adapter.
+Banner Ads will be rendered using **DFPBannerView** through the **`HyBidDFPBannerCustomEvent`** adapter.
 
 ## Requirements
 
@@ -59,33 +59,33 @@ self.dfpBanner.rootViewController = self;
 
 For more information about DFP Banner integration, you can refer to the [DFP Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
 
-## Create PN Lite Ad Request
+## Create HyBid Ad Request
 
-1. Import **`PubnativeLite`** into your class.
+1. Import **`HyBid`** into your class.
 
 **Swift:**
 ```swift
-import PubnativeLite
+import HyBid
 ```
 
 **Objective-C:**
 ```objective-c
-#import <PubnativeLite/PubnativeLite.h>
+#import <HyBid/HyBid.h>
 ```
 
-2. Declare a **`PNLiteBannerAdRequest *bannerAdRequest`** property.
+2. Declare a **`HyBidBannerAdRequest *bannerAdRequest`** property.
 
 **Swift:**
 ```swift
-var bannerAdRequest =  PNLiteBannerAdRequest()
+var bannerAdRequest =  HyBidBannerAdRequest()
 ```
 
 **Objective-C:**
 ```objective-c
-@property (nonatomic, strong) PNLiteBannerAdRequest *bannerAdRequest;
+@property (nonatomic, strong) HyBidBannerAdRequest *bannerAdRequest;
 ```
 
-3. Instantiate the property that you have declared. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`bannerAdRequest`**'s delegate (**`PNLiteAdRequestDelegate`**).
+3. Instantiate the property that you have declared. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`bannerAdRequest`**'s delegate (**`HyBidAdRequestDelegate`**).
 
 **Swift:**
 ```swift
@@ -94,7 +94,7 @@ self.bannerAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HERE>)
 
 **Objective-C:**
 ```objective-c
-self.bannerAdRequest = [[PNLiteBannerAdRequest alloc] init];
+self.bannerAdRequest = [[HyBidBannerAdRequest alloc] init];
 [self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
 
@@ -102,26 +102,26 @@ self.bannerAdRequest = [[PNLiteBannerAdRequest alloc] init];
 
 After the ad is successfully received from PubNative, the request should be made to DFP with some parameters that will help the ad be chosen properly in the DFP waterfall.
 
-The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
+The **`HyBidPrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
 **Swift:**
 ```swift
-extension ViewController : PNLiteAdRequestDelegate
+extension ViewController : HyBidAdRequestDelegate
 {
-    func requestDidStart(_ request: PNLiteAdRequest!)
+    func requestDidStart(_ request: HyBidAdRequest!)
     {
         print("Request\(request) started")   
     }
     
-    func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
+    func request(_ request: HyBidAdRequest!, didLoadWith ad: HyBidAd!)
     {
         print("Request loaded with ad: \(ad)")
         let request = DFPRequest()
-        request.customTargeting = PNLitePrebidUtils.createPrebidKeywordsDictionary(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+        request.customTargeting = HyBidPrebidUtils.createPrebidKeywordsDictionary(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
         self.dfpBanner.load(request)
     }
     
-    func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
+    func request(_ request: HyBidAdRequest!, didFailWithError error: Error!)
     {
         print("Request\(request) failed with error: \(error.localizedDescription)")  
     }
@@ -131,31 +131,31 @@ extension ViewController : PNLiteAdRequestDelegate
 **Objective-C:**
 ```objective-c
 
-#pragma mark - PNLiteAdRequestDelegate
+#pragma mark - HyBidAdRequestDelegate
 
-- (void)requestDidStart:(PNLiteAdRequest *)request
+- (void)requestDidStart:(HyBidAdRequest *)request
 {
     NSLog(@"Request %@ started:",request);
 }
 
-- (void)request:(PNLiteAdRequest *)request didLoadWithAd:(PNLiteAd *)ad
+- (void)request:(HyBidAdRequest *)request didLoadWithAd:(HyBidAd *)ad
 {
     NSLog(@"Request loaded with ad: %@",ad);
     
     if (request == self.bannerAdRequest) {
         DFPRequest *request = [DFPRequest request];
-        request.customTargeting = [PNLitePrebidUtils createPrebidKeywordsDictionaryWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>];
+        request.customTargeting = [HyBidPrebidUtils createPrebidKeywordsDictionaryWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>];
         [self.dfpBanner loadRequest:request];
     }
 }
 
-- (void)request:(PNLiteAdRequest *)request didFailWithError:(NSError *)error
+- (void)request:(HyBidAdRequest *)request didFailWithError:(NSError *)error
 {
     NSLog(@"Request %@ failed with error: %@",request,error.localizedDescription);
 }
 ```
 
-After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteDFPBannerCustomEvent`** adapter will be called to render the ad.
+After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidDFPBannerCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Setup DFP](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-DFP)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-MRect-Ads)**
