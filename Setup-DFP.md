@@ -170,9 +170,9 @@ After selection **Custom Event**, on the **Parameter** field you need to specify
 
 In the **Class Name** field add the full name of the HyBid Adapter class you will use. There's one for each format. In this sample, we'll use the one for 320x50 Banner.
 
-PNLiteDFPBannerCustomEvent (320x50 Banner)
-PNLiteDFPMRectCustomEvent (300x250 Banner)
-PNLiteDFPInterstitialCustomEvent (Interstitial)
+HyBidDFPBannerCustomEvent (320x50 Banner)
+HyBidDFPMRectCustomEvent (300x250 Banner)
+HyBidDFPInterstitialCustomEvent (Interstitial)
 
 ![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_21.png)
 
@@ -253,4 +253,4 @@ After linking all the **Line items**, the **Associations** tab should look somet
 Repeat this process for all **creatives** that will serve ads through the **HyBid Adapter**.
 
 ***
-**[<- Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Banner-Ads)**
+**[<- Setup HyBid](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-HyBid)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Banner-Ads)**
