@@ -1,12 +1,12 @@
-To use **PubNativeLite SDK** directly in MoPub Mediation you will need to integrate the MoPub SDK and the PubNativeLite SDK into your app.
+To use **HyBid SDK** directly in MoPub Mediation you will need to integrate the MoPub SDK and the HyBid SDK into your app.
 
 ## Integrate MoPub SDK
 
 [Download](https://github.com/mopub/mopub-ios-sdk) and install the MoPub iOS SDK as described in the [MoPub Wiki](https://github.com/mopub/mopub-ios-sdk/wiki#download-the-mopub-ios-sdk).
 
-## Integrate PubNativeLite SDK
+## Integrate HyBid SDK
 
-To integrate the PubNativeLite SDK follow the instruction in the [integration](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite) page.
+To integrate the HyBid SDK follow the instruction in the [integration](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite) page.
 
 ## Integrate The MoPub Adapter
 
@@ -14,11 +14,11 @@ To use the MoPub Adapter in your project, simply import **`PubnativeLite/Pubnati
 
 ### Swift Integration
 
-To use the MoPub Adapter in your Swift project, ensure that you've imported **`PubnativeLite/PubnativeLiteDemo/Adapters/PNLite-Bridging-Header.h`** to your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
+To use the MoPub Adapter in your Swift project, ensure that you've imported **`PubnativeLite/PubnativeLiteDemo/Adapters/HyBid-Bridging-Header.h`** to your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
 
 ## Set Up Network on MoPub Dashboard
 
-To set up the PubNativeLite Adapters in the MoPub mediation you need to follow a few steps. 
+To set up the HyBid Adapters in the MoPub mediation you need to follow a few steps. 
 
 If you already have an app and ad units created then you can skip those parts.
 
@@ -78,14 +78,14 @@ Go to the **Networks** tab on the MoPub Dashboard. Select the option to add a ne
 
 ![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Mediation-Image-10.png)
 
-On the **App and Ad Unit setup** section of the network creation dialog, navigate the list of app all the way to the app and ad units where you want to set up **PubNativeLite** adapters.
+On the **App and Ad Unit setup** section of the network creation dialog, navigate the list of app all the way to the app and ad units where you want to set up **HyBid** adapters.
 
 Insert for each format the following custom event names and params:
 
-* **Custom event for Banner:** `PNLiteMoPubMediationBannerCustomEvent`
-* **Custom event for MRect:** `PNLiteMoPubMediationMRectCustomEvent`
-* **Custom event for Interstitial:** `PNLiteMoPubMediationInterstitialCustomEvent`
-* **Custom event for Native:** `PNLiteMoPubMediationNativeAdCustomEvent`
+* **Custom event for Banner:** `HyBidMoPubMediationBannerCustomEvent`
+* **Custom event for MRect:** `HyBidMoPubMediationMRectCustomEvent`
+* **Custom event for Interstitial:** `HyBidMoPubMediationInterstitialCustomEvent`
+* **Custom event for Native:** `HyBidMoPubMediationNativeAdCustomEvent`
 
 Parameters to set up:
 
