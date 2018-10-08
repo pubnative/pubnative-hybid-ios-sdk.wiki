@@ -4,7 +4,7 @@ PubNative is an API-based publisher platform dedicated to native advertising whi
 
 Through PubNative, publishers can request over 20 parameters to enrich their ads and thereby create any number of combinations of unique and truly native ad units.
 
-**PubNative Lite** leverages first-look prebid technology to maximize yield for the publishers across their current monetization suit. Access to the unique demand across different formats allows publishers to immediately benefit with additional revenues on top of their current yield. Prebid technology allows getting competitive bid before executing your regular waterfall logic, and then participate in the relevant auctions in the cascade.
+**HyBid** leverages first-look prebid technology to maximize yield for the publishers across their current monetization suit. Access to the unique demand across different formats allows publishers to immediately benefit with additional revenues on top of their current yield. Prebid technology allows getting a competitive bid before executing your regular waterfall logic, and then participate in the relevant auctions in the cascade.
 
 ## Supported Versions
 At the moment, this project is supporting the versions down below:
@@ -42,4 +42,4 @@ At the moment, this project is supporting the versions down below:
 
 * [MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Mediation)
 ***
-**[-> Setup PubNative Lite](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite)**
+**[-> Setup HyBid](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-HyBid)**
