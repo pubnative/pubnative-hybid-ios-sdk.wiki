@@ -20,6 +20,12 @@ At the moment, this project is supporting the versions down below:
 * [Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-MoPub)
 * [Setup DFP](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-DFP)
 
+### Displaying Ads with HyBid:
+
+* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-Banner-Ads)
+* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-MRect-Ads)
+* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-Interstitial-Ads)
+
 ### Displaying ads with MoPub:
 
 * [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Banner-Ads)
@@ -31,12 +37,6 @@ At the moment, this project is supporting the versions down below:
 * [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Interstitial-Ads)
-
-### Displaying Ads with HyBid:
-
-* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-Interstitial-Ads)
 
 ### Mediation:
 
