@@ -1,7 +1,7 @@
-## Install PubNativeLite SDK
+## Install HyBid SDK
 
-* [Download](https://github.com/pubnative/pubnative-lite-ios-sdk/releases) **PubnativeLite.framework** and add it to your app. For this: 
-1. Simply drag and drop the **PubnativeLite.framework** file to **Embedded Binaries** section on project configuration page.
+* [Download](https://github.com/pubnative/pubnative-lite-ios-sdk/releases) **HyBid.framework** and add it to your app. For this: 
+1. Simply drag and drop the **HyBid.framework** file to **Embedded Binaries** section on project configuration page.
 2. Select your target and navigate to the **Build Phases**. Then, add a **Run Script** step to your build steps.
 
 ![](https://github.com/pubnative/pubnative-ios-sdk/blob/master/wiki-images/Add-Run-Script.png)
@@ -11,7 +11,7 @@
 ```shell
 APP_PATH="${TARGET_BUILD_DIR}/${WRAPPER_NAME}"
 
-find "$APP_PATH" -name 'PubnativeLite.framework' -type d | while read -r FRAMEWORK
+find "$APP_PATH" -name 'HyBid.framework' -type d | while read -r FRAMEWORK
 do
     FRAMEWORK_EXECUTABLE_NAME=$(defaults read "$FRAMEWORK/Info.plist" CFBundleExecutable)
     FRAMEWORK_EXECUTABLE_PATH="$FRAMEWORK/$FRAMEWORK_EXECUTABLE_NAME"
@@ -42,35 +42,35 @@ To use the Adapters in your project, simply import **`PubnativeLite/PubnativeLit
 
 ### Swift Integration
 
-To use the Adapters in your Swift project, ensure that you've imported **`PubnativeLite/PubnativeLiteDemo/Adapters/PNLite-Bridging-Header.h`** to your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
+To use the Adapters in your Swift project, ensure that you've imported **`PubnativeLite/PubnativeLiteDemo/Adapters/HyBid-Bridging-Header.h`** to your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
 
 ## Initialise SDK
 
-Add the **`PubnativeLite.framework`** to your code.
+Add the **`HyBid.framework`** to your code.
 
 **Swift:**
 ```swift
-import PubnativeLite
+import HyBid
 ```
 
 **Objective-C:**
 ```objective-c
-#import <PubnativeLite/PubnativeLite.h>
+#import <HyBid/HyBid.h>
 ```
 
 In order to initialize a request, you must call **`init()`** before requesting for ads.
 
 **Swift:**
 ```swift
-PubnativeLite.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (sucess) in
-            print("PubnativeLite initialisation completed")
+HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (sucess) in
+            print("HyBid initialisation completed")
         }
 ```
 
 **Objective-C:**
 ```objective-c
- [PubnativeLite initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
-            NSLog(@"PubnativeLite initialisation completed");
+ [HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
+            NSLog(@"HyBid initialisation completed");
     }];
 ```
 
@@ -82,12 +82,12 @@ There are certain parameters that should be configured in the SDK before doing a
 
 **Swift:**
 ```swift
-PubnativeLite.setCoppa(Bool)
+HyBid.setCoppa(Bool)
 ```
 
 **Objective-C:**
 ```objective-c
-[PubnativeLite setCoppa:BOOL];
+[HyBid setCoppa:BOOL];
 ```
 
 ### Test Mode
@@ -96,34 +96,34 @@ In development, you should set Test Mode as **`true`** for our SDK and disable i
 
 **Swift:**
 ```swift
-PubnativeLite.setTestMode(Bool)
+HyBid.setTestMode(Bool)
 ```
 
 **Objective-C:**
 ```objective-c
-[PubnativeLite setTestMode:BOOL];
+[HyBid setTestMode:BOOL];
 ```
 
 ### Targeting
 
-If you want to improve targeting, first configure the **`PNLiteTargetingModel`** object that you want to pass on and then invoke the following method:
+If you want to improve targeting, first configure the **`HyBidTargetingModel`** object that you want to pass on and then invoke the following method:
 
 **Swift:**
 ```swift
-var targeting = PNLiteTargetingModel()
+var targeting = HyBidTargetingModel()
 targeting.age = <AGE>
 targeting.interests = <ARRAY_OF_THE_INTERESTS>
 targeting.gender = "<GENDER>"     // "f" for female, "m" for male
-PubnativeLite.setTargeting(targeting)
+HyBid.setTargeting(targeting)
 ```
 
 **Objective-C:**
 ```objective-c
-PNLiteTargetingModel *targeting = [[PNLiteTargetingModel alloc] init];
+HyBidTargetingModel *targeting = [[HyBidTargetingModel alloc] init];
 targeting.age = <AGE>;
 targeting.interests = <ARRAY_OF_THE_INTERESTS>;
 targeting.gender = "<GENDER>";     // "f" for female, "m" for male
-[PubnativeLite setTargeting:targeting];
+[HyBid setTargeting:targeting];
 ```
 
 ***
