@@ -12,7 +12,7 @@ Create a new iOS app on the MoPub Dashboard.
 
 ## Create placements in MoPub Dashboard
 
-Create a new Ad Unit on the MoPub Dashboard. Select the ad format you want to display. For this example, we will select a 320x50 Banner Ad but PN Lite also supports 300x250 MRect Ads and Interstitial Ads.
+Create a new Ad Unit on the MoPub Dashboard. Select the ad format you want to display. For this example, we will select a 320x50 Banner Ad but HyBid also supports 300x250 MRect Ads and Interstitial Ads.
 
 ![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-2.png)
 
@@ -40,7 +40,7 @@ Here you can see an example:
 
 In the **network** type choose **Custom Native Network**
 
-In the **class** field add the full name of the PN Lite Adapter class you will use. There's one for each format. In this sample, we'll use the one for 320x50 Banner.
+In the **class** field add the full name of the HyBid Adapter class you will use. There's one for each format. In this sample, we'll use the one for 320x50 Banner.
 
 * `HyBidMoPubBannerCustomEvent` (320x50 Banner)
 * `HyBidMoPubMRectCustomEvent` (300x250 MRect)
