@@ -1,4 +1,4 @@
-MRect Ads will be rendered using **MPAdView** through the **`PNLiteMoPubMRectCustomEvent`** adapter.
+MRect Ads will be rendered using **MPAdView** through the **`HyBidMoPubMRectCustomEvent`** adapter.
 
 ## Requirements
 
@@ -80,33 +80,33 @@ extension ViewController : MPAdViewDelegate
 
 For more information about MoPub MRect integration, you can refer to the [MoPub Documentation](https://developers.mopub.com/docs/ios/banner/) as well.
 
-## Create PN Lite Ad Request
+## Create HyBid Ad Request
 
-1. Import **`PubnativeLite`** into your class.
+1. Import **`HyBid`** into your class.
 
 **Swift:**
 ```swift
-import PubnativeLite
+import HyBid
 ```
 
 **Objective-C:**
 ```objective-c
-#import <PubnativeLite/PubnativeLite.h>
+#import <HyBid/HyBid.h>
 ```
 
-2. Declare a **`PNLiteMRectAdRequest *mRectAdRequest`** property.
+2. Declare a **`HyBidMRectAdRequest *mRectAdRequest`** property.
 
 **Swift:**
 ```swift
-var mRectAdRequest =  PNLiteMRectAdRequest()
+var mRectAdRequest =  HyBidMRectAdRequest()
 ```
 
 **Objective-C:**
 ```objective-c
-@property (nonatomic, strong) PNLiteMRectAdRequest *mRectAdRequest;
+@property (nonatomic, strong) HyBidMRectAdRequest *mRectAdRequest;
 ```
 
-3. Instantiate the property that you have declared. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`mRectAdRequest`**'s delegate (**`PNLiteAdRequestDelegate`**).
+3. Instantiate the property that you have declared. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`mRectAdRequest`**'s delegate (**`HyBidAdRequestDelegate`**).
 
 **Swift:**
 ```swift
@@ -115,7 +115,7 @@ self.mRectAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HERE>)
 
 **Objective-C:**
 ```objective-c
-self.mRectAdRequest = [[PNLiteMRectAdRequest alloc] init];
+self.mRectAdRequest = [[HyBidMRectAdRequest alloc] init];
 [self.mRectAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
 
@@ -123,27 +123,27 @@ self.mRectAdRequest = [[PNLiteMRectAdRequest alloc] init];
 
 After the ad is successfully received from PubNative, the request should be made to MoPub with some parameters that will help the ad be chosen properly in the MoPub waterfall.
 
-The **`PNLitePrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
+The **`HyBidPrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
 **Swift:**
 ```swift
-extension ViewController : PNLiteAdRequestDelegate
+extension ViewController : HyBidAdRequestDelegate
 {
-    func requestDidStart(_ request: PNLiteAdRequest!)
+    func requestDidStart(_ request: HyBidAdRequest!)
     {
         print("Request\(request) started")   
     }
     
-    func request(_ request: PNLiteAdRequest!, didLoadWith ad: PNLiteAd!)
+    func request(_ request: HyBidAdRequest!, didLoadWith ad: HyBidAd!)
     {
         print("Request loaded with ad: \(ad)")
         if (request == mRectAdRequest) {
-        self.moPubMrect.keywords = PNLitePrebidUtils.createPrebidKeywordsString(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+        self.moPubMrect.keywords = HyBidPrebidUtils.createPrebidKeywordsString(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
         self.moPubMrect.loadAd()
         }
     }
     
-    func request(_ request: PNLiteAdRequest!, didFailWithError error: Error!)
+    func request(_ request: HyBidAdRequest!, didFailWithError error: Error!)
     {
         print("Request\(request) failed with error: \(error.localizedDescription)")
         self.moPubMrect.loadAd()  
@@ -154,31 +154,31 @@ extension ViewController : PNLiteAdRequestDelegate
 **Objective-C:**
 ```objective-c
 
-#pragma mark - PNLiteAdRequestDelegate
+#pragma mark - HyBidAdRequestDelegate
 
-- (void)requestDidStart:(PNLiteAdRequest *)request
+- (void)requestDidStart:(HyBidAdRequest *)request
 {
     NSLog(@"Request %@ started:",request);
 }
 
-- (void)request:(PNLiteAdRequest *)request didLoadWithAd:(PNLiteAd *)ad
+- (void)request:(HyBidAdRequest *)request didLoadWithAd:(HyBidAd *)ad
 {
     NSLog(@"Request loaded with ad: %@",ad);
     
     if (request == self.mRectAdRequest) {
-        [self.moPubMrect setKeywords:[PNLitePrebidUtils createPrebidKeywordsStringWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>]];
+        [self.moPubMrect setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>]];
         [self.moPubMrect loadAd];
     }
 }
 
-- (void)request:(PNLiteAdRequest *)request didFailWithError:(NSError *)error
+- (void)request:(HyBidAdRequest *)request didFailWithError:(NSError *)error
 {
     NSLog(@"Request %@ failed with error: %@",request,error.localizedDescription);
     [self.moPubMrect loadAd];
 }
 ```
 
-After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`PNLiteMoPubMRectCustomEvent`** adapter will be called to render the ad.
+After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidMoPubMRectCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Banner-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Interstitial-Ads)**
