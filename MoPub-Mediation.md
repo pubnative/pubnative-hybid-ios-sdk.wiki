@@ -6,7 +6,7 @@ To use **HyBid SDK** directly in MoPub Mediation you will need to integrate the 
 
 ## Integrate HyBid SDK
 
-To integrate the HyBid SDK follow the instruction in the [integration](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-PubNative-Lite) page.
+To integrate the HyBid SDK follow the instruction in the [integration](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-HyBid) page.
 
 ## Integrate The MoPub Adapter
 
