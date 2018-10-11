@@ -62,7 +62,7 @@ In order to initialize a request, you must call **`init()`** before requesting f
 
 **Swift:**
 ```swift
-HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (sucess) in
+HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (success) in
             print("HyBid initialisation completed")
         }
 ```
