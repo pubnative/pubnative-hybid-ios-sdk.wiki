@@ -8,17 +8,17 @@ Download and install the Google Mobile Ads iOS SDK as described in the [Integrat
 
 Create a new iOS app on the DFP Dashboard.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_1.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_1.png)
 
 Keep in mind the app needs to be published in the Apple iTunes Store so DFP can find it. Unpublished apps cannot be used.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_2.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_2.png)
 
 ## Create Key-Values
 
 Create the Key-Value pairs that will later be used for targeting the **line items** according to the eCPM obtained in the pre-bid.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_3.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_3.png)
 
 For the **Display Name** you can use whatever you prefer to identify the item, but it is recommended to use the same name for both fields.
 
@@ -30,7 +30,7 @@ Here you can see an example of​ an eCPM of 0.01 USD:
 
 **pn_bid:0.010** 
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_4.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_4.png)
 
 After naming the Key - Value pairs item, you should add the actual values that will be targeted.
 
@@ -80,17 +80,17 @@ For bigger eCPM items it is recommended to have more granularity in the keywords
 
 Click on the **Add values** button and start adding the targeting values.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_5.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_5.png)
 
 ## Create Ad Units
 
 You need to create **Ad units** that represent the locations in your app that contain ads. In the Ad units section click the **New ad unit** button.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_6.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_6.png)
 
 Choose **Current level** in the drop-down​ menu that comes from the button. Take into account that this is a sample configuration. You can choose to organize your ad units in any way.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_7.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_7.png)
 
 In the **code** field add the name that will be used to identify the ad unit in your iOS code.
 
@@ -100,11 +100,11 @@ On the **Sizes** section choose **Fixed size** and check only the exact size of 
   * Medium rectangle (300x250)
   * Interstitials (Fullscreen) 
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_8.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_8.png)
 
 Finally, save the ad unit.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_9.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_9.png)
 
 Keep in mind that one ad unit must be created at least per different ad sizes (320x50, 300x250, Fullscreen). These will be used to decide which creative will be served during the ad request.
 
@@ -112,29 +112,29 @@ Keep in mind that one ad unit must be created at least per different ad sizes (3
 
 The next step is to create the targeting presets that later will be used in the line items to match the proper eCPMs with the creatives and the ad units.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_10.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_10.png)
 
 Any name can be used but the recommended format is:
 
 **ECPM OS FORMAT APP_NAME**
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_11.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_11.png)
 
 In the **Key - Values** section start writing the name of the previously created Key-Value pairs and choose the one that corresponds with the **Targeting Preset** you are creating.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_12.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_12.png)
 
 ​Once added, click on the values field and choose **Select all** to include all the targeting values in the preset.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_13.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_13.png)
 
 Next move to the **Inventory** section. Here you should choose the **Ad units** group.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_14.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_14.png)
 
 From the ad unit groups include the one that corresponds to the **Targeting Preset** you are creating. In this sample since the size is **320x50**, we will use the **EasyForecast_Banner** ad unit.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_15.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_15.png)
 
 A **Targeting Preset** must be created for every **Ad unit** matching every *Key-Value** pairs you want to target from that unit.
 
@@ -142,15 +142,15 @@ A **Targeting Preset** must be created for every **Ad unit** matching every *Key
 
 The **Creatives** will be the items that define which adapter to use in the DFP mediation to serve ads through **HyBid**. In the **Delivery** section of the si​de menu go to the Creatives section.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_16.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_16.png)
 
 Create a new item. First,​ you must choose the advertiser. It must be from a known network. Choose PubNative from the expanded list.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_17.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_17.png)
 
 When choosing the creative type. Go to the **Mobile App** tab and choose **SDK mediation** 
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_18.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_18.png)
 
 Choose a name for the creative. The recommended format is:
 
@@ -158,11 +158,11 @@ Choose a name for the creative. The recommended format is:
 
 Choose the size of the ad you want to show (320x50, 300x250 or Fullscreen) and activate the location data.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_19.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_19.png)
 
 On the **Network** section, select **Custom Event** as network.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_20.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_20.png)
 
 After selection **Custom Event**, on the **Parameter** field you need to specify which PubNative Ad Zone ID corresponds to this Creative. This is needed so the adapter knows how to get the ad from the HyBid SDK Ad Cache. Please add the following JSON into the field:
 
@@ -174,21 +174,21 @@ In the **Class Name** field add the full name of the HyBid Adapter class you wil
 * HyBidDFPMRectCustomEvent (300x250 Banner)
 * HyBidDFPInterstitialCustomEvent (Interstitial)
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_21.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_21.png)
 
 After the steps, you should be able to see the creatives on the list
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_22.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_22.png)
 
 ## Create Orders and Line Items
 
 Next head to the **Orders** section to begin setting up the line items.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_23.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_23.png)
 
 Use any name you prefer for the **Order**, use PubNative as **Advertiser** and give the email of the person responsible for​ the ad config management.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_24.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_24.png)
 
 Set up an initial **Line Item**. There should be one line item per ad size - eCPM pairs. The recommended format for the naming is:
 
@@ -196,33 +196,33 @@ Set up an initial **Line Item**. There should be one line item per ad size - eCP
 
 Choose the size of the ad that will be served by this line item. In the sample,​ it's **320x50** 
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_25.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_25.png)
 
 In the Settings section change from **Standard** to **Network**.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_26.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_26.png)
 
 Set the starting time as **Immediately** and the end time as **Unlimited**.
 
 Set the eCPM of the line item. It must match the values that will be used in for targeting later.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_27.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_27.png)
 
 In the **Adjust delivery** section choose **Evenly** as a value in **Rotate creatives** 
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_28.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_28.png)
 
 On the **Ad targeting** section, start by choosing the **Targeting preset** that matches with the line item you are setting up. There were created in earlier steps. In this sample,​ we choose the **0.01 iOS 320x50 EasyForecast** one since it matches the line item and the eCPM we are setting.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_29.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_29.png)
 
 After choosing the **Targeting preset**, the values will be automatically added to the targeting criteria section.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_30.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_30.png)
 
 As the​ last step, go to the **Mobile application** section in the targeting setup box and choose the app or apps to which this line item will serve ads.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_31.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_31.png)
 
 **It is very important to remember that there must be a line item per ad size and eCPM pairs in the order. It is the only way to properly target the line items according to the eCPM obtained in the Pre-Bid.** 
 
@@ -232,25 +232,25 @@ The last step to make the mediation work is to link the **Creatives** to the pre
 
 In the **Creatives** section choose one of the ones created to serve ads through the **HyBid Adapter** 
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_32.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_32.png)
 
 When the creative details open, head to the **Associations** tab. There you should click the **Add line items** button to start linking the items with the creative.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_33.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_33.png)
 
 Choose the **Line Items** section to start adding associations
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_34.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_34.png)
 
 Only the line items that match the size of the creative will be displayed on the list. Include all the items you created in previous steps for this ad size.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_35.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_35.png)
 
 After linking all the **Line items**, the **Associations** tab should look something like this.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/DFP_36.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_36.png)
 
 Repeat this process for all **creatives** that will serve ads through the **HyBid Adapter**.
 
 ***
-**[<- Setup HyBid](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-HyBid)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Banner-Ads)**
+**[<- Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)**
