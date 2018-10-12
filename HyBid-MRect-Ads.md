@@ -100,4 +100,4 @@ Once the ad is loaded successfully from the server, the **`HyBidMRectAdView`** w
 **`adViewDidTrackImpression`** and **`adViewDidTrackClick`** just notify of clicks and impressions. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
 
 ***
-**[-> Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-Interstitial-Ads)**
+**[-> Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)**
