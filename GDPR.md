@@ -112,3 +112,5 @@ HyBidUserDataManager.sharedInstance().denyConsent()
 // Call this to let PubNative know the user has revoked consent
 [[HyBidUserDataManager sharedInstance] denyConsent];
 ```
+
+> Keep in mind that for the two mechanisms (PubNative Owned & Publisher Owned consents), the user consent is based on their Advertising ID. If the user chooses to reset their IDFA on their phone, then the HyBid SDK will consider it as a new data subject and will need to require consent again.
