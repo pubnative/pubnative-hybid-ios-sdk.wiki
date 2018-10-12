@@ -158,4 +158,4 @@ extension ViewController : HyBidAdRequestDelegate
 After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidDFPBannerCustomEvent`** adapter will be called to render the ad.
 
 ***
-**[<- Setup DFP](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-DFP)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-MRect-Ads)**
+**[<- Setup DFP](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-MRect-Ads)**
