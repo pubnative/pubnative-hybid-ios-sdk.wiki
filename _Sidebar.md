@@ -30,7 +30,10 @@
 
 * [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
 
-**Misc**
+**Advanced Setup**
 
 * [GDPR](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GDPR)
+
+**Misc**
+
 * [License](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/License)
