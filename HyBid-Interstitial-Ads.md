@@ -116,4 +116,4 @@ Once the ad is loaded successfully from the server, the **`HyBidInterstitialAd`*
 **`interstitialDidTrackClick`**, **`interstitialDidTrackImpression`** **`interstitialDidDismiss`** and just notify of clicks, impressions and dismissal of the Interstitial. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
 
 ***
-**[<- MRect Ads(https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-MRect-Ads)**
+**[<- MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-MRect-Ads)**
