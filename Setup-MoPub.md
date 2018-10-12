@@ -8,17 +8,17 @@
 
 Create a new iOS app on the MoPub Dashboard.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-1.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-1.png)
 
 ## Create placements in MoPub Dashboard
 
 Create a new Ad Unit on the MoPub Dashboard. Select the ad format you want to display. For this example, we will select a 320x50 Banner Ad but HyBid also supports 300x250 MRect Ads and Interstitial Ads.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-2.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-2.png)
 
 Once it's created you'll get a confirmation that looks like the image below. Copy the Ad Unit ID they provide since you'll need it later to make ad requests.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-3.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-3.png)
 
 ## Create Order and Line Items in MoPub Dashboard
 
@@ -26,7 +26,7 @@ The next step is creating an **Order** to set up the **Line items**
 
 Create a new Order and use the name of the app as the Order name and Advertiser as well. This is not mandatory, just a good practice to avoid confusion.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-4.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-4.png)
 
 After inserting the Order info, you need to create an initial **Line Item**.  Set the type to Network and Priority to 12. This means the Line Item will compete with other ad networks and MoPub Marketplace. 
 
@@ -50,15 +50,15 @@ Finally, on the **Data** field, you need to specify which PubNative Ad Zone ID c
 
 `{"pn_zone_id": "AD_ZONE_ID"}`
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-5.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-5.png)
 
 After this step, please define the eCPM of this line item:
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-6.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-6.png)
 
 After adding the eCPM, you need to assign the line item to an Ad unit. This will guarantee that this line item will compete in the waterfall when a request for this Ad unit is made:
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-7.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-7.png)
 
 **Finally here comes the most important part:**
 
@@ -106,7 +106,7 @@ Then the one with 0.02 can do the same up to the 0.029
 
 For bigger eCPM Line Items it is recommended to have more granularity in the keywords to improve the matching on the waterfall.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/MoPub-Image-8.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-8.png)
 
 ***
-**[<- Setup HyBid](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-HyBid)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Banner-Ads)**
+**[<- Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)**
