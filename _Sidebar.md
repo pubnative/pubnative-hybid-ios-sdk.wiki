@@ -1,33 +1,35 @@
-[Home](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Home)
+[Home](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Home)
 
 **Installations & Configurations**
 
-* [Setup HyBid](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-HyBid)
-* [Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-MoPub)
-* [Setup DFP](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-DFP)
+* [Migration to HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework)
+* [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
+* [Setup MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
+* [Setup DFP](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
 
 **Displaying Ads with HyBid** 
 
-* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-Interstitial-Ads)
+* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)
+* [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-MRect-Ads)
+* [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)
 
 **Displaying Ads with MoPub** 
 
-* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Interstitial-Ads)
+* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)
+* [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-MRect-Ads)
+* [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)
 
 **Displaying Ads with DFP** 
 
-* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Interstitial-Ads)
+* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)
+* [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-MRect-Ads)
+* [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Interstitial-Ads)
 
 **Mediation**
 
-* [MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Mediation)
+* [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
 
 **Misc**
 
-* [License](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/License)
+* [GDPR](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GDPR)
+* [License](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/License)
