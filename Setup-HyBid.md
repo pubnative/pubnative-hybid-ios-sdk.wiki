@@ -1,3 +1,7 @@
+## Migration from the PubNativeLite SDK to the HyBid SDK
+
+As you might have noticed, we changed our product name from **PubNativeLite** to **HyBid**. What that means is that if your project uses the old PubNativeLite SDK, we encourage you to check out the **Migration to HyBid.framework** document [here](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework) for a smooth migration.
+
 ## Install HyBid SDK
 
 * [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) **HyBid.framework** and add it to your app. For this: 
