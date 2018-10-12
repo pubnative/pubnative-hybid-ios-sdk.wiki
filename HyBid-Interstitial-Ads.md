@@ -114,3 +114,6 @@ extension ViewController : HyBidInterstitialAdDelegate
 Once the ad is loaded successfully from the server, the **`HyBidInterstitialAd`** will render it and notify when it's ready via the **`interstitialDidLoad`** callback. Any error during fetch or rendering will be received via the **`interstitialDidFailWithError`** callback.
 
 **`interstitialDidTrackClick`**, **`interstitialDidTrackImpression`** **`interstitialDidDismiss`** and just notify of clicks, impressions and dismissal of the Interstitial. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
+
+***
+**[<- MRect Ads(https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-MRect-Ads)**
