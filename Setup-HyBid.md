@@ -1,6 +1,6 @@
 ## Install HyBid SDK
 
-* [Download](https://github.com/pubnative/pubnative-lite-ios-sdk/releases) **HyBid.framework** and add it to your app. For this: 
+* [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) **HyBid.framework** and add it to your app. For this: 
 1. Simply drag and drop the **HyBid.framework** file to **Embedded Binaries** section on project configuration page.
 2. Select your target and navigate to the **Build Phases**. Then, add a **Run Script** step to your build steps.
 
@@ -127,4 +127,4 @@ targeting.gender = "<GENDER>";     // "f" for female, "m" for male
 ```
 
 ***
-**[<- Home](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-MoPub)**
+**[<- Home](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Setup MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)**
