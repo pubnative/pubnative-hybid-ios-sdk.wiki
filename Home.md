@@ -47,5 +47,9 @@ At the moment, this project is supporting the versions down below:
 ### Mediation:
 
 * [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
+
+### Misc:
+
+* [GDPR](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GDPR)
 ***
 **[-> Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)**
