@@ -6,7 +6,7 @@ Through PubNative, publishers can request over 20 parameters to enrich their ads
 
 **HyBid** leverages first-look prebid technology to maximize yield for the publishers across their current monetization suit. Access to the unique demand across different formats allows publishers to immediately benefit with additional revenues on top of their current yield. Prebid technology allows getting a competitive bid before executing your regular waterfall logic, and then participate in the relevant auctions in the cascade.
 
-![](https://github.com/pubnative/pubnative-lite-ios-sdk/blob/development/wiki-images/HyBid-Overview.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/HyBid-Overview.png)
 
 Get access to ***the exchange bidding*** in ***the multimedia super auction*** or leverage ***a first-look prebid technology*** with a few clicks and lines of code.
 
@@ -20,30 +20,30 @@ At the moment, this project is supporting the versions down below:
 
 ### Installations & Configurations:
 
-* [Setup HyBid](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-HyBid)
-* [Setup MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-MoPub)
-* [Setup DFP](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-DFP)
+* [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
+* [Setup MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
+* [Setup DFP](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
 
 ### Displaying Ads with HyBid:
 
-* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/HyBid-Interstitial-Ads)
+* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)
+* [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-MRect-Ads)
+* [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)
 
 ### Displaying ads with MoPub:
 
-* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Interstitial-Ads)
+* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)
+* [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-MRect-Ads)
+* [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)
 
 ### Displaying Ads with DFP: 
 
-* [Banner Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/DFP-Interstitial-Ads)
+* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)
+* [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-MRect-Ads)
+* [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Interstitial-Ads)
 
 ### Mediation:
 
-* [MoPub](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/MoPub-Mediation)
+* [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
 ***
-**[-> Setup HyBid](https://github.com/pubnative/pubnative-lite-ios-sdk/wiki/Setup-HyBid)**
+**[-> Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)**
