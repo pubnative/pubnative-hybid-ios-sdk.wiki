@@ -103,7 +103,7 @@ extension ViewController : HyBidAdRequestDelegate
     {
         print("Request loaded with ad: \(ad)")
         let request = DFPRequest()
-        request.customTargeting = HyBidPrebidUtils.createPrebidKeywordsDictionary(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+        request.customTargeting = HyBidPrebidUtils.createPrebidKeywordsDictionary(with: ad, with: THREE_DECIMAL_PLACES)
         self.dfpInterstitial.load(request)
     }
     
@@ -130,7 +130,7 @@ extension ViewController : HyBidAdRequestDelegate
     
     if (request == self.interstitialAdRequest) {
         DFPRequest *request = [DFPRequest request];
-        request.customTargeting = [HyBidPrebidUtils createPrebidKeywordsDictionaryWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>];
+        request.customTargeting = [HyBidPrebidUtils createPrebidKeywordsDictionaryWithAd:ad withKeywordMode:THREE_DECIMAL_PLACES];
         [self.dfpInterstitial loadRequest:request];
     }
 }
