@@ -112,5 +112,20 @@ HyBidUserDataManager.sharedInstance().denyConsent()
 // Call this to let PubNative know the user has revoked consent
 [[HyBidUserDataManager sharedInstance] denyConsent];
 ```
+
+### Check if data can be collected
+
+The method **`canCollectData`** from **`HyBidUserDataManager`** can be used to determine if the SDK can collect user data. It will return **`YES`** if the user is outside the European Union or if he gave consent for data collection previously, otherwise it will return **`NO`**.
+
+**Swift:**
+```swift
+HyBidUserDataManager.sharedInstance().canCollectData()
+```
+
+**Objective-C:**
+```objective-c
+[[HyBidUserDataManager sharedInstance] canCollectData];
+```
+
 **Note:**
 > Keep in mind that for the two mechanisms (PubNative Owned & Publisher Owned consents), the user consent is based on their Advertising ID. If the user chooses to reset their IDFA on their phone, then the HyBid SDK will consider it as a new data subject and will need to require consent again.
