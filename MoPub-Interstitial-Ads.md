@@ -103,7 +103,7 @@ extension ViewController : HyBidAdRequestDelegate
     {
         print("Request loaded with ad: \(ad)")
     if (request == interstitialAdRequest) {
-        self.moPubInterstitial.keywords = HyBidPrebidUtils.createPrebidKeywordsString(with: ad, withZoneID: <YOUR AD ZONE ID HERE>)
+        self.moPubInterstitial.keywords = HyBidPrebidUtils.createPrebidKeywordsString(with: ad, with: THREE_DECIMAL_PLACES)
         self.moPubInterstitial.loadAd()
         }
     }
@@ -130,7 +130,7 @@ extension ViewController : HyBidAdRequestDelegate
     NSLog(@"Request loaded with ad: %@",ad);
 
      if (request == self.interstitialAdRequest) {
-    [self.moPubInterstitial setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withZoneID:<YOUR AD ZONE ID HERE>]];
+    [self.moPubInterstitial setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withKeywordMode:THREE_DECIMAL_PLACES]];
     [self.moPubInterstitial loadAd];
     }
 }
