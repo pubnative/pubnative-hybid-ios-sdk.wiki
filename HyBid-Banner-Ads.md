@@ -48,22 +48,22 @@ self.bannerAdView.load(withZoneID: <YOUR AD ZONE ID HERE>, andWith: self)
 ```swift
 extension ViewController : HyBidAdViewDelegate
 {
-    func adViewDidLoad()
+    func adViewDidLoad(_ adView: HyBidAdView!)
     {
         print("Banner Ad View did load:")
     }
     
-    func adViewDidFailWithError(_ error: Error!)
+    func adView(_ adView: HyBidAdView!, didFailWithError error: Error!)
     {
         print("Banner Ad View did fail with error: \(error.localizedDescription)")
     }
     
-    func adViewDidTrackClick()
+    func adViewDidTrackClick(_ adView: HyBidAdView!)
     {
         print("Banner Ad View did track click:")
     }
     
-    func adViewDidTrackImpression() 
+    func adViewDidTrackImpression(_ adView: HyBidAdView!) 
     {
         print("Banner Ad View did load:")
     }
@@ -74,22 +74,22 @@ extension ViewController : HyBidAdViewDelegate
 ```objective-c
 #pragma mark - HyBidAdViewDelegate
 
--(void)adViewDidLoad
+- (void)adViewDidLoad:(HyBidAdView *)adView
 {
     NSLog(@"Banner Ad View did load:");
 }
 
-- (void)adViewDidFailWithError:(NSError *)error
+- (void)adView:(HyBidAdView *)adView didFailWithError:(NSError *)error
 {
     NSLog(@"Banner Ad View did fail with error: %@",error.localizedDescription);
 }
 
-- (void)adViewDidTrackClick
+- (void)adViewDidTrackClick:(HyBidAdView *)adView
 {
     NSLog(@"Banner Ad View did track click:");
 }
 
-- (void)adViewDidTrackImpression
+- (void)adViewDidTrackImpression:(HyBidAdView *)adView
 {
     NSLog(@"Banner Ad View did track impression:");
 }
