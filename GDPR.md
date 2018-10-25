@@ -42,17 +42,51 @@ HyBidUserDataManager.sharedInstance().shouldAskConsent()
 [[HyBidUserDataManager sharedInstance] shouldAskConsent];
 ```
 
-2. Depending on the return value for `shouldAskConsent`, show the consent request screen:
+2. Depending on the return value for `shouldAskConsent`, start loading the consent request screen:
 
 **Swift:**
 ```swift
-HyBidUserDataManager.sharedInstance().showConsentRequestScreen()
+HyBidUserDataManager.sharedInstance().loadConsentPage(completion: { (loadError) in
+           // ...
+        })
 ```
 
 **Objective-C:**
 ```objective-c
-[[HyBidUserDataManager sharedInstance] showConsentRequestScreen];
+[[HyBidUserDataManager sharedInstance] loadConsentPageWithCompletion:^(NSError * _Nullable error) {
+        // ...
+    }];
 ```
+
+3. In **`loadConsentPageWithCompletion`**’s completion block, show the consent dialog that the SDK has prepared for you.
+**Swift:**
+```swift
+HyBidUserDataManager.sharedInstance().loadConsentPage(completion: { (loadError) in
+            if (loadError == nil) {
+                HyBidUserDataManager.sharedInstance()?.showConsentPage({
+                    // Consent Page Did Show Completion Block..
+                }, didDismiss: {
+                    // Consent Page Did Dismiss Completion Block..
+                })
+            }
+        })
+```
+
+**Objective-C:**
+```objective-c
+[[HyBidUserDataManager sharedInstance] loadConsentPageWithCompletion:^(NSError * _Nullable error) {
+        if (error == nil) {
+            [[HyBidUserDataManager sharedInstance] showConsentPage:^{
+                // Consent Page Did Show Completion Block..
+            } didDismiss:^{
+                // Consent Page Did Dismiss Completion Block..
+            }];
+        }
+    }];
+```
+
+> If you choose to show the consent page at some point in the future, check if it is ready via **`isConsentPageLoaded`** before showing it.
+
 ## Publisher Owned Consent
 
 If you implement your own mechanism to collect consent in your app, then you need to user PubNative’s vendor list and privacy policy to obtain consent on their behalf.
