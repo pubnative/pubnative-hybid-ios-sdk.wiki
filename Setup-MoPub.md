@@ -42,10 +42,10 @@ In the **network** type choose **Custom Native Network**
 
 In the **class** field add the full name of the HyBid Adapter class you will use. There's one for each format. In this sample, we'll use the one for 320x50 Banner.
 
+* `HyBidMoPubLeaderboardCustomEvent` (728x90 Leaderboard)
 * `HyBidMoPubBannerCustomEvent` (320x50 Banner)
 * `HyBidMoPubMRectCustomEvent` (300x250 MRect)
 * `HyBidMoPubInterstitialCustomEvent` (Interstitial)
-* `HyBidMoPubLeaderboardCustomEvent` (728x90 Leaderboard)
 
 Finally, on the **Data** field, you need to specify which PubNative Ad Zone ID corresponds to this Line Item. This is needed so the adapter knows how to get the ad from the HyBid SDK Ad Cache. Please add the following JSON to the field:
 
