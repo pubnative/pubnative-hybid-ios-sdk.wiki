@@ -28,6 +28,16 @@ Create a new app in the MoPub Dashboard
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Mediation-Image-1.png)
 
+### Create Leaderboard Ad Unit
+
+Create a new ad unit and set up the format as **Leaderboard (728x90)**
+
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Mediation-Image-16.png)
+
+After this step, you will obtain an **Ad Unit Id**. Use this to request ads for this placement.
+
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Mediation-Image-17.png)
+
 ### Create Banner Ad Unit
 
 Create a new ad unit and set up the format as **Banner (320x50)**
@@ -82,6 +92,7 @@ On the **App and Ad Unit setup** section of the network creation dialog, navigat
 
 Insert for each format the following custom event names and params:
 
+* **Custom event for Leaderboard:** `HyBidMoPubMediationLeaderboardCustomEvent`
 * **Custom event for Banner:** `HyBidMoPubMediationBannerCustomEvent`
 * **Custom event for MRect:** `HyBidMoPubMediationMRectCustomEvent`
 * **Custom event for Interstitial:** `HyBidMoPubMediationInterstitialCustomEvent`
