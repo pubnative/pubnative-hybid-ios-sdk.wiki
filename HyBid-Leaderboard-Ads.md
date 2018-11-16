@@ -50,7 +50,7 @@ extension ViewController : HyBidAdViewDelegate
 {
     func adViewDidLoad(_ adView: HyBidAdView!)
     {
-        print(“Leaderboard Ad View did load:")
+        print("Leaderboard Ad View did load:")
     }
     
     func adView(_ adView: HyBidAdView!, didFailWithError error: Error!)
