@@ -10,6 +10,7 @@
 **Displaying Ads with HyBid** 
 
 * [Native Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Native-Ads)
+* [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)
