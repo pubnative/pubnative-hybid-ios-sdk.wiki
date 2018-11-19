@@ -116,7 +116,7 @@ self.leaderboardAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HER
 
 **Objective-C:**
 ```objective-c
-self.leaderboardAdRequest = [[leaderboardAdRequest alloc] init];
+self.leaderboardAdRequest = [[HyBidLeaderboardAdRequest alloc] init];
 [self.leaderboardAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
 
