@@ -35,6 +35,7 @@ At the moment, this project is supporting the versions down below:
 
 ### Displaying ads with MoPub:
 
+* [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)
