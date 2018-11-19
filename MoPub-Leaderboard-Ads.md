@@ -167,7 +167,7 @@ extension ViewController : HyBidAdRequestDelegate
 {
     NSLog(@"Request loaded with ad: %@",ad);
     
-    if (request == self.moPubLeaderboard) {
+    if (request == self.leaderboardAdRequest) {
         [self.moPubLeaderboard setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withKeywordMode:THREE_DECIMAL_PLACES]];
         [self.moPubLeaderboard loadAd];
     }
@@ -176,7 +176,7 @@ extension ViewController : HyBidAdRequestDelegate
 - (void)request:(HyBidAdRequest *)request didFailWithError:(NSError *)error
 {
     NSLog(@"Request %@ failed with error: %@",request,error.localizedDescription);
-    [self.moPubLeaderboardloadAd];
+    [self.moPubLeaderboard loadAd];
 }
 ```
 
