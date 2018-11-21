@@ -12,7 +12,7 @@ Create a new iOS app on the MoPub Dashboard.
 
 ## Create placements in MoPub Dashboard
 
-Create a new Ad Unit on the MoPub Dashboard. Select the ad format you want to display. For this example, we will select a 320x50 Banner Ad but HyBid also supports 300x250 MRect Ads and Interstitial Ads.
+Create a new Ad Unit on the MoPub Dashboard. Select the ad format you want to display. For this example, we will select a 320x50 Banner Ad but HyBid also supports 300x250 MRect Ads, 728x90 Leaderboard Ads and Interstitial Ads.
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-2.png)
 
