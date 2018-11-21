@@ -146,4 +146,4 @@ For bigger eCPM Line Items it is recommended to have more granularity in the key
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/MoPub-Image-8.png)
 
 ***
-**[<- Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)**
+**[<- Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Leaderboard-Ads)**
