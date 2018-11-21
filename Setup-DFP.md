@@ -209,7 +209,7 @@ In the **Class Name** field add the full name of the HyBid Adapter class you wil
 
 * HyBidDFPLeaderboardCustomEvent (728x90 Banner)
 * HyBidDFPBannerCustomEvent (320x50 Banner)
-* HyBidDFPMRectCustomEvent (300x250 Banner)
+* HyBidDFPMRectCustomEvent (300x250 MRect)
 * HyBidDFPInterstitialCustomEvent (Interstitial)
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/DFP_21.png)
