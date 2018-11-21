@@ -133,6 +133,7 @@ In the **code** field add the name that will be used to identify the ad unit in 
 On the **Sizes** section choose **Fixed size** and check only the exact size of the ad you will be showing. Currently,​ HyBid supports:
 
   * Banner Ads (320x50)
+  * Leaderboard Ads (728x90)
   * Medium rectangle (300x250)
   * Interstitials (Fullscreen) 
 
@@ -206,6 +207,7 @@ After selection **Custom Event**, on the **Parameter** field you need to specify
 
 In the **Class Name** field add the full name of the HyBid Adapter class you will use. There's one for each format. In this sample, we'll use the one for 320x50 Banner.
 
+* HyBidDFPLeaderboardCustomEvent (728x90 Banner)
 * HyBidDFPBannerCustomEvent (320x50 Banner)
 * HyBidDFPMRectCustomEvent (300x250 Banner)
 * HyBidDFPInterstitialCustomEvent (Interstitial)
