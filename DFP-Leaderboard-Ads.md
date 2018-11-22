@@ -142,7 +142,7 @@ extension ViewController : HyBidAdRequestDelegate
 {
     NSLog(@"Request loaded with ad: %@",ad);
     
-    if (request == self.bannerAdRequest) {
+    if (request == self.leaderboardAdRequest) {
         DFPRequest *request = [DFPRequest request];
         request.customTargeting = [HyBidPrebidUtils createPrebidKeywordsDictionaryWithAd:ad withKeywordMode:THREE_DECIMAL_PLACES];
         [self.dfpLeaderboard loadRequest:request];
