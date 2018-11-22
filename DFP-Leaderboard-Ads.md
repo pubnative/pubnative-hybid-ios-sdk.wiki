@@ -57,7 +57,7 @@ self.dfpLeaderboard.rootViewController = self
 self.dfpLeaderboard.rootViewController = self;
 ```
 
-For more information about DFP Banner integration, you can refer to the [DFP Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
+For more information about DFP Leaderboard integration, you can refer to the [DFP Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
 
 ## Create HyBid Ad Request
 
