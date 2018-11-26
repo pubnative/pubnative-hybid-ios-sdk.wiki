@@ -65,7 +65,7 @@ extension ViewController : HyBidAdViewDelegate
     
     func adViewDidTrackImpression(_ adView: HyBidAdView!) 
     {
-        print("MRect Ad View did load:")
+        print("MRect Ad View did track impression:")
     }
 }
 ```
