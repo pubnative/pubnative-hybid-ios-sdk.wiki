@@ -138,7 +138,7 @@ extension ViewController : HyBidAdRequestDelegate
     {
         print("Request loaded with ad: \(ad)")
         if (request == mRectAdRequest) {
-        self.moPubMrect.keywords = HyBidPrebidUtils.createPrebidKeywordsString(with: ad, with: THREE_DECIMAL_PLACES)
+        self.moPubMrect.keywords = HyBidPrebidUtils.createPrebidKeywordsString(with: ad, with: TWO_DECIMAL_PLACES)
         self.moPubMrect.loadAd()
         }
     }
@@ -166,7 +166,7 @@ extension ViewController : HyBidAdRequestDelegate
     NSLog(@"Request loaded with ad: %@",ad);
     
     if (request == self.mRectAdRequest) {
-        [self.moPubMrect setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withKeywordMode:THREE_DECIMAL_PLACES]];
+        [self.moPubMrect setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES]];
         [self.moPubMrect loadAd];
     }
 }
