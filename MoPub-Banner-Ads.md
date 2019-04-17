@@ -140,7 +140,7 @@ extension ViewController : HyBidAdRequestDelegate
         print("Request loaded with ad: \(ad)")
 
     if (request == self.bannerAdRequest) {
-        self.moPubBanner.keywords = HyBidPrebidUtils.createPrebidKeywordsString(with: ad, with: THREE_DECIMAL_PLACES)
+        self.moPubBanner.keywords = HyBidPrebidUtils.createPrebidKeywordsString(with: ad, with: TWO_DECIMAL_PLACES)
         self.moPubBanner.loadAd()
     }
     }
@@ -168,7 +168,7 @@ extension ViewController : HyBidAdRequestDelegate
     NSLog(@"Request loaded with ad: %@",ad);
     
     if (request == self.bannerAdRequest) {
-        [self.moPubBanner setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withKeywordMode:THREE_DECIMAL_PLACES]];
+        [self.moPubBanner setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES]];
         [self.moPubBanner loadAd];
     }
 }
