@@ -67,14 +67,18 @@ In order to initialize a request, you must call **`init()`** before requesting f
 **Swift:**
 ```swift
 HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (success) in
-            print("HyBid initialisation completed")
+            if (success) {
+                print("HyBid Successfully Initialized")
+            }
         }
 ```
 
 **Objective-C:**
 ```objective-c
  [HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
+        if (success) {
             NSLog(@"HyBid initialisation completed");
+        }
     }];
 ```
 
@@ -128,6 +132,38 @@ targeting.age = <AGE>;
 targeting.interests = <ARRAY_OF_THE_INTERESTS>;
 targeting.gender = "<GENDER>";     // "f" for female, "m" for male
 [HyBid setTargeting:targeting];
+```
+
+
+## Logging
+
+You can control the level of log that you want to see in your console. As default **`HyBidLogger`** is set to **`HyBidLogLevelDebug`**. There are 5 HyBidLogLevels;
+- HyBidLogLevelNone
+- HyBidLogLevelError
+- HyBidLogLevelWarning
+- HyBidLogLevelInfo
+- HyBidLogLevelDebug
+
+If you want to set a different HyBidLogLevel in your app, the best place is to do it in the HyBid initialization part.
+
+**Swift:**
+```swift
+HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (success) in
+            if (success) {
+                HyBidLogger.setLogLevel(HyBidLogLevelDebug)
+                print("HyBid Successfully Initialized")
+            }
+        }
+```
+
+**Objective-C:**
+```objective-c
+ [HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
+        if (success) {
+            [HyBidLogger setLogLevel:HyBidLogLevelDebug];
+            NSLog(@"HyBid initialisation completed");
+        }
+    }];
 ```
 
 ***
