@@ -12,7 +12,7 @@ Get access to ***the exchange bidding*** in ***the multimedia super auction*** o
 
 ## Supported Versions
 At the moment, this project is supporting the versions down below:
-* **MoPub:** 5.6.0
+* **MoPub:** 5.7.1
 * **DFP:** 7.42.2
 * **iOS:** 9.0 and up.
 
