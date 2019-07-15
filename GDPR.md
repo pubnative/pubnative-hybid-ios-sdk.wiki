@@ -74,15 +74,23 @@ HyBidUserDataManager.sharedInstance().loadConsentPage(completion: { (loadError) 
 
 **Objective-C:**
 ```objective-c
-[[HyBidUserDataManager sharedInstance] loadConsentPageWithCompletion:^(NSError * _Nullable error) {
-        if (error == nil) {
-            [[HyBidUserDataManager sharedInstance] showConsentPage:^{
-                // Consent Page Did Show Completion Block..
-            } didDismiss:^{
-                // Consent Page Did Dismiss Completion Block..
-            }];
+    if ([[HyBidUserDataManager sharedInstance] shouldAskConsent]) {
+        [[HyBidUserDataManager sharedInstance] loadConsentPageWithCompletion:^(NSError * _Nullable error) {
+            if (!error) {
+                [[HyBidUserDataManager sharedInstance] showConsentPage:^{
+                    // Consent Page Did Show Completion Block..
+                } didDismiss:^{
+                    // Consent Page Did Dismiss Completion Block..
+                }];
+            }
+        }];
+    } else {
+        if (![HyBidSettings sharedInstance].advertisingId) {
+            NSLog(@"Advertising ID (Device ID) is nil. Check for 'Limit Ad Tracking'.");
+        } else {
+            NSLog(@"Either consent has already been answered (If you want to try again please clear your app cache), or you are not in the GDPR zone.");
         }
-    }];
+    }
 ```
 
 > If you choose to show the consent page at some point in the future, check if it is ready via **`isConsentPageLoaded`** before showing it.
