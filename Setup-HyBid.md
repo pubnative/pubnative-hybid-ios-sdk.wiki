@@ -4,13 +4,18 @@ As you might have noticed, we changed our product name from **PubNativeLite** to
 
 ## Install HyBid SDK
 
-* [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) **HyBid.framework** and add it to your app. For this: 
-1. Simply drag and drop the **HyBid.framework** file to **Embedded Binaries** section on project configuration page.
-2. Select your target and navigate to the **Build Phases**. Then, add a **Run Script** step to your build steps.
+* [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) **HyBid.framework** and simply drag and drop the **HyBid.framework** file to **Embedded Binaries** section on project configuration page.
+
+* If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`.
+
+```ruby
+pod 'HyBid'
+```
+1. Select your target and navigate to the **Build Phases**. Then, add a **Run Script** step to your build steps.
 
 ![](https://github.com/pubnative/pubnative-ios-sdk/blob/master/wiki-images/Add-Run-Script.png)
 
-3. Put it after your step to Embed Frameworks, set it to use `/bin/sh` and enter the following script:
+2. Put it after your step to Embed Frameworks, set it to use `/bin/sh` and enter the following script:
 
 ```shell
 APP_PATH="${TARGET_BUILD_DIR}/${WRAPPER_NAME}"
