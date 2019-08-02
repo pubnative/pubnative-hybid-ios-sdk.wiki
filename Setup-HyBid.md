@@ -4,6 +4,8 @@ As you might have noticed, we changed our product name from **PubNativeLite** to
 
 ## Install HyBid SDK
 
+There are 2 ways that you can install HyBid into your application;
+
 * [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) **HyBid.framework** and simply drag and drop the **HyBid.framework** file to **Embedded Binaries** section on project configuration page.
 
 * If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`.
