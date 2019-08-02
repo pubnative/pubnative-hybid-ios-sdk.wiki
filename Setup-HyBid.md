@@ -8,6 +8,8 @@ There are 2 ways that you can install HyBid into your application;
 
 * [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) **HyBid.framework** and simply drag and drop the **HyBid.framework** file to **Embedded Binaries** section on project configuration page.
 
+or
+
 * If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`.
 
 ```ruby
