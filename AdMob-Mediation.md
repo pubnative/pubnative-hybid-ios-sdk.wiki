@@ -22,7 +22,7 @@ To set up the HyBid Adapters in the Admob mediation you need to follow a few ste
 
 If you already have an app and ad units created then you can skip these steps.
 
-### Create app
+### Create an App
 
 Create a new app in the AdMob Dashboard
 
