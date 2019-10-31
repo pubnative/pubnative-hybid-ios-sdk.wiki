@@ -14,6 +14,7 @@ Get access to ***the exchange bidding*** in ***the multimedia super auction*** o
 At the moment, this project is supporting the versions down below:
 * **MoPub:** 5.9.0
 * **DFP:** 7.50.0
+* **AdMob:** 7.50.0
 * **iOS:** 9.0 and up.
 
 ## HyBot - HyBid SDK Integration Helper Bot
