@@ -20,7 +20,7 @@ At the moment, this project is supporting the versions down below:
 ## HyBot - HyBid SDK Integration Helper Bot
 ![HyBot](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/HyBot.png)
 
-If you feel that you need a little extra help during your integration process, you can use out assistant HyBot. HyBot will guide you through the integration steps of HyBid SDK one by one. You can check it [here](https://t.me/HyBid_Integration_Bot).
+If you feel that you need a little extra help during your integration process, you can use our assistant HyBot. HyBot will guide you through the integration steps of HyBid SDK one by one. You can check it [here](https://t.me/HyBid_Integration_Bot).
 
 > _HyBot is available in *[Telegram](https://t.me/HyBid_Integration_Bot)* at the moment but soon it'll be available in more platforms such as Skype and Slack._
 
