@@ -54,6 +54,9 @@ extension ViewController : HyBidInterstitialAdDelegate
     {
         print("Interstitial did load:")
         self.interstitialAd.show()
+
+     // or alternatively you can show the interstitial ad from the specified view controller
+       self.interstitial.show(from: viewController)
     }
 
     func interstitialDidFailWithError(_ error: Error!)
