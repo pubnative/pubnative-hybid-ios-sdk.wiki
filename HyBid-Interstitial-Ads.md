@@ -86,6 +86,9 @@ extension ViewController : HyBidInterstitialAdDelegate
 {
     NSLog(@"Interstitial did load");
     [self.interstitialAd show];
+
+// or alternatively you can show the interstitial ad from the specified view controller
+    [self.interstitialAd showFromViewController:viewController];
 }
 
 - (void)interstitialDidFailWithError:(NSError *)error
