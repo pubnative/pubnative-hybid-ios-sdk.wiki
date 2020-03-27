@@ -118,7 +118,7 @@ self.mRectAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HERE>)
 
 **Objective-C:**
 ```objective-c
-self.mRectAdRequest = [[HyBidMRectAdRequest alloc] init];
+self.mRectAdRequest = [[HyBidAdRequest alloc] init];
 self.mRectAdRequest.adSize = HyBidAdSize.SIZE_300x250;
 [self.mRectAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
