@@ -119,7 +119,7 @@ self.bannerAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HERE>)
 
 **Objective-C:**
 ```objective-c
-self.bannerAdRequest = [[HyBidBannerAdRequest alloc] init];
+self.bannerAdRequest = [[HyBidAdRequest alloc] init];
 self.bannerAdRequest.adSize = HyBidAdSize.SIZE_320x50;
 [self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
