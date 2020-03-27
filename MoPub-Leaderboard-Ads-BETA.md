@@ -119,7 +119,7 @@ self.leaderboardAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HER
 
 **Objective-C:**
 ```objective-c
-self.leaderboardAdRequest = [[HyBidLeaderboardAdRequest alloc] init];
+self.leaderboardAdRequest = [[HyBidAdRequest alloc] init];
 self.leaderboardAdRequest.adSize = HyBidAdSize.SIZE_728x90;
 [self.leaderboardAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
