@@ -37,6 +37,7 @@
 **Advanced Setup**
 
 * [GDPR](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GDPR)
+* [CCPA](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/CCPA-Compliance)
 
 **Misc**
 
