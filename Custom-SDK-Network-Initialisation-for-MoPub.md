@@ -1,4 +1,4 @@
-- HyBid SDK now supports MoPub's **"Custom SDK Network Initialisation"**.
+HyBid SDK now supports MoPub's **"Custom SDK Network Initialisation"**.
 
 ## How to use it?
 
