@@ -1,4 +1,4 @@
-Interstitial Ads will be rendered using **MPInterstitialAdController** through the **`HyBidMoPubInterstitialCustomEvent`** adapter.
+Interstitial Ads will be rendered using **MPInterstitialAdController** through the **`HyBidMoPubHeaderBiddingInterstitialCustomEvent`** adapter.
 
 ## Requirements
 
@@ -88,7 +88,7 @@ self.interstitialAdRequest = [[HyBidInterstitialAdRequest alloc] init];
 
 After the ad is successfully received from PubNative, the request should be made to MoPub with some parameters that will help the ad be chosen properly in the MoPub waterfall.
 
-The **`HyBidPrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
+The **`HyBidHeaderBiddingUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
 **Swift:**
 ```swift
@@ -103,7 +103,7 @@ extension ViewController : HyBidAdRequestDelegate
     {
         print("Request loaded with ad: \(ad)")
     if (request == interstitialAdRequest) {
-        self.moPubInterstitial.keywords = HyBidPrebidUtils.createPrebidKeywordsString(with: ad, with: TWO_DECIMAL_PLACES)
+        self.moPubInterstitial.keywords = HyBidHeaderBiddingUtils.createHeaderBiddingKeywordsString(with: ad, with: TWO_DECIMAL_PLACES)
         self.moPubInterstitial.loadAd()
         }
     }
@@ -130,7 +130,7 @@ extension ViewController : HyBidAdRequestDelegate
     NSLog(@"Request loaded with ad: %@",ad);
 
      if (request == self.interstitialAdRequest) {
-    [self.moPubInterstitial setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES]];
+    [self.moPubInterstitial setKeywords:[HyBidHeaderBiddingUtils createHeaderBiddingKeywordsStringWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES]];
     [self.moPubInterstitial loadAd];
     }
 }
@@ -142,7 +142,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidMoPubInterstitialCustomEvent`** adapter will be called to render the ad.
+After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidMoPubHeaderBiddingInterstitialCustomEvent`** adapter will be called to render the ad.
 
 If the ad is ready to be shown, call **`showFromViewController:`** on the interstitial, passing in your view controller.
 
