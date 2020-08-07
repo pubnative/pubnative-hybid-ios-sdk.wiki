@@ -1,4 +1,4 @@
-Banner Ads will be rendered using **DFPBannerView** through the **`HyBidDFPBannerCustomEvent`** adapter.
+Banner Ads will be rendered using **DFPBannerView** through the **`HyBidDFPHeaderBiddingBannerCustomEvent`** adapter.
 
 ## Requirements
 
@@ -102,7 +102,7 @@ self.bannerAdRequest = [[HyBidBannerAdRequest alloc] init];
 
 After the ad is successfully received from PubNative, the request should be made to DFP with some parameters that will help the ad be chosen properly in the DFP waterfall.
 
-The **`HyBidPrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
+The **`HyBidHeaderBiddingUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
 **Swift:**
 ```swift
@@ -117,7 +117,7 @@ extension ViewController : HyBidAdRequestDelegate
     {
         print("Request loaded with ad: \(ad)")
         let request = DFPRequest()
-        request.customTargeting = HyBidPrebidUtils.createPrebidKeywordsDictionary(with: ad, with: TWO_DECIMAL_PLACES)
+        request.customTargeting = HyBidHeaderBiddingUtils.createHeaderBiddingKeywordsDictionary(with: ad, with: TWO_DECIMAL_PLACES)
         self.dfpBanner.load(request)
     }
     
@@ -144,7 +144,7 @@ extension ViewController : HyBidAdRequestDelegate
     
     if (request == self.bannerAdRequest) {
         DFPRequest *request = [DFPRequest request];
-        request.customTargeting = [HyBidPrebidUtils createPrebidKeywordsDictionaryWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES];
+        request.customTargeting = [HyBidHeaderBiddingUtils createHeaderBiddingKeywordsDictionaryWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES];
         [self.dfpBanner loadRequest:request];
     }
 }
@@ -155,7 +155,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidDFPBannerCustomEvent`** adapter will be called to render the ad.
+After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidDFPHeaderBiddingBannerCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Leaderboard-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-MRect-Ads)**
