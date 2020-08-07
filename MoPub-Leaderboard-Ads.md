@@ -1,4 +1,4 @@
-Leaderboard Ads will be rendered using **MPAdView** through the **`HyBidMoPubLeaderboardCustomEvent`** adapter.
+Leaderboard Ads will be rendered using **MPAdView** through the **`HyBidMoPubHeaderBiddingLeaderboardCustomEvent`** adapter.
 
 ## Requirements
 
@@ -124,7 +124,7 @@ self.leaderboardAdRequest = [[HyBidLeaderboardAdRequest alloc] init];
 
 After the ad is successfully received from PubNative, the request should be made to MoPub with some parameters that will help the ad be chosen properly in the MoPub waterfall.
 
-The **`HyBidPrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
+The **`HyBidHeaderBiddingUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
 **Swift:**
 ```swift
@@ -140,7 +140,7 @@ extension ViewController : HyBidAdRequestDelegate
         print("Request loaded with ad: \(ad)")
 
     if (request == self.leaderboardAdRequest) {
-        self.moPubLeaderboard.keywords = HyBidPrebidUtils.createPrebidKeywordsString(with: ad, with: TWO_DECIMAL_PLACES)
+        self.moPubLeaderboard.keywords = HyBidHeaderBiddingUtils.createHeaderBiddingKeywordsString(with: ad, with: TWO_DECIMAL_PLACES)
         self.moPubLeaderboard.loadAd()
     }
     }
@@ -168,7 +168,7 @@ extension ViewController : HyBidAdRequestDelegate
     NSLog(@"Request loaded with ad: %@",ad);
     
     if (request == self.leaderboardAdRequest) {
-        [self.moPubLeaderboard setKeywords:[HyBidPrebidUtils createPrebidKeywordsStringWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES]];
+        [self.moPubLeaderboard setKeywords:[HyBidHeaderBiddingUtils createHeaderBiddingKeywordsStringWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES]];
         [self.moPubLeaderboard loadAd];
     }
 }
@@ -180,7 +180,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidMoPubLeaderboardCustomEvent`** adapter will be called to render the ad.
+After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidMoPubHeaderBiddingLeaderboardCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Setup MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)**
