@@ -110,10 +110,10 @@ On the parameter section, you should add the JSON you can find below the list of
 
 Insert for each format the following custom event names and params:
 
-* **Custom event for Leaderboard:** `HyBidAdMobLeaderboardCustomEvent`
-* **Custom event for Banner:** `HyBidAdMobBannerCustomEvent`
-* **Custom event for MRect:** `HyBidAdMobMRectCustomEvent`
-* **Custom event for Interstitial:** `HyBidAdMobInterstitialCustomEvent`
+* **Custom event for Leaderboard:** `HyBidAdMobMediationLeaderboardCustomEvent`
+* **Custom event for Banner:** `HyBidAdMobMediationBannerCustomEvent`
+* **Custom event for MRect:** `HyBidAdMobMediationMRectCustomEvent`
+* **Custom event for Interstitial:** `HyBidAdMobMediationInterstitialCustomEvent`
 
 Parameters to set up:
 
