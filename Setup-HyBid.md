@@ -51,7 +51,7 @@ done
 ```
 ## Integrate The Adapters
 
-To use the Adapters in your project, simply import **`PubnativeLite/PubnativeLiteDemo/Adapters`** file and all of its contents to your project.
+To use the Adapters in your project, simply import **`PubnativeLite/PubnativeLiteDemo/Adapters`** folder and all of its content to your project.
 
 ### Swift Integration
 
