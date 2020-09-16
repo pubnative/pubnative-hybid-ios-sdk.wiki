@@ -1,6 +1,4 @@
-## *THIS DOCUMENT IS FOR A FEATURE THAT IS ON ALPHA STAGE. DO NOT USE THIS AS YOUR GUIDE.*
-
-MRect Ads will be rendered using **MPAdView** through the **`HyBidMoPubMRectCustomEvent`** adapter.
+MRect Ads will be rendered using **MPAdView** through the **`HyBidMoPubHeaderBiddingMRectCustomEvent`** adapter.
 
 ## Requirements
 
@@ -182,7 +180,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidMoPubMRectCustomEvent`** adapter will be called to render the ad.
+After making this request to MoPub, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidMoPubHeaderBiddingMRectCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)**
