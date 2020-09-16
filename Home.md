@@ -33,22 +33,20 @@ If you feel that you need a little extra help during your integration process, y
 * [Setup MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
 * [Setup DFP](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
 
-### Displaying Ads with HyBid:
+### Displaying Ads with HyBid
 
 * [Native Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Native-Ads)
-* [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)
 
-### Displaying ads with MoPub:
+### Displaying Ads with Header Bidding for MoPub 
 
 * [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)
 
-### Displaying Ads with DFP: 
+### Displaying Ads with Header Bidding for DFP
 
 * [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)
