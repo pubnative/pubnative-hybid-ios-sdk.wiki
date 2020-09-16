@@ -260,4 +260,4 @@ self.nativeAd.stopTracking()
 ```
 
 ***
-**[<- Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Leaderboard-Ads)**
+**[<- Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)**
