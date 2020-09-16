@@ -1,6 +1,4 @@
-## *THIS DOCUMENT IS FOR A FEATURE THAT IS ON ALPHA STAGE. DO NOT USE THIS AS YOUR GUIDE.*
-
-MRect Ads will be rendered using **DFPBannerView** through the **`HyBidDFPMRectCustomEvent`** adapter.
+MRect Ads will be rendered using **DFPBannerView** through the **`HyBidDFPHeaderBiddingMRectCustomEvent`** adapter.
 
 ## Requirements
 
@@ -159,7 +157,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidDFPMRectCustomEvent`** adapter will be called to render the ad.
+After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidDFPHeaderBiddingMRectCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Interstitial-Ads)**
