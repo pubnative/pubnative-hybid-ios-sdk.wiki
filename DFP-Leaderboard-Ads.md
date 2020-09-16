@@ -1,6 +1,4 @@
-## *THIS DOCUMENT IS FOR A FEATURE THAT IS ON ALPHA STAGE. DO NOT USE THIS AS YOUR GUIDE.*
-
-Leaderboard Ads will be rendered using **DFPBannerView** through the **`HyBidDFPLeaderboardCustomEvent`** adapter.
+Leaderboard Ads will be rendered using **DFPBannerView** through the **`HyBidDFPHeaderBiddingLeaderboardCustomEvent`** adapter.
 
 ## Requirements
 
@@ -159,7 +157,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidDFPLeaderboardCustomEvent`** adapter will be called to render the ad.
+After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidDFPHeaderBiddingLeaderboardCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Setup DFP](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)**
