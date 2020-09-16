@@ -1,5 +1,3 @@
-## *THIS DOCUMENT IS FOR A FEATURE THAT IS ON ALPHA STAGE. DO NOT USE THIS AS YOUR GUIDE.*
-
 Banner Ads will be rendered using the **HyBid SDK**.
 
 ## Requirements
