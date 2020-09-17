@@ -142,7 +142,7 @@ extension ViewController : HyBidAdRequestDelegate
         print("Request loaded with ad: \(ad)")
 
     if (request == self.bannerAdRequest) {
-        self.moPubBanner.keywords = HyBidHeaderBiddingUtils.createHeaderBiddingKeywords(with: ad, with: TWO_DECIMAL_PLACES)
+        self.moPubBanner.keywords = HyBidHeaderBiddingUtils.createHeaderBiddingKeywordsString(with: ad, with: TWO_DECIMAL_PLACES)
         self.moPubBanner.loadAd()
     }
     }
