@@ -104,7 +104,7 @@ self.bannerAdRequest.adSize = HyBidAdSize.SIZE_320x50;
 
 After the ad is successfully received from PubNative, the request should be made to DFP with some parameters that will help the ad be chosen properly in the DFP waterfall.
 
-The **`HyBidPrebidUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
+The **`HyBidHeaderBiddingUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
 **Swift:**
 ```swift
@@ -119,7 +119,7 @@ extension ViewController : HyBidAdRequestDelegate
     {
         print("Request loaded with ad: \(ad)")
         let request = DFPRequest()
-        request.customTargeting = HyBidPrebidUtils.createPrebidKeywordsDictionary(with: ad, with: TWO_DECIMAL_PLACES)
+        request.customTargeting = HyBidHeaderBiddingUtils.createHeaderBiddingKeywordsDictionary(with: ad, with: TWO_DECIMAL_PLACES)
         self.dfpBanner.load(request)
     }
     
@@ -146,7 +146,7 @@ extension ViewController : HyBidAdRequestDelegate
     
     if (request == self.bannerAdRequest) {
         DFPRequest *request = [DFPRequest request];
-        request.customTargeting = [HyBidPrebidUtils createPrebidKeywordsDictionaryWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES];
+        request.customTargeting = [HyBidHeaderBiddingUtils createHeaderBiddingKeywordsDictionaryWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES];
         [self.dfpBanner loadRequest:request];
     }
 }
