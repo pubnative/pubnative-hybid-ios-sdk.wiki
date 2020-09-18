@@ -128,9 +128,9 @@ extension ViewController : HyBidAdViewDelegate
 }
 ```
 
-Once the ad is loaded successfully from the server, the **`HyBidBannerAdView`** will render it and notify when it's ready via the **`adViewDidLoad`** callback. Any error during fetch or rendering will be received via the **`adViewDidFailWithError`** callback.
+Once the ad is loaded successfully from the server, the **`HyBidAdView`** will render it and notify when it's ready via the **`adViewDidLoad`** callback. Any error during fetch or rendering will be received via the **`adViewDidFailWithError`** callback.
 
-**`adViewDidTrackImpression`** and **`adViewDidTrackClick`** just notify of clicks and impressions. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
+**`adViewDidTrackImpression`** and **`adViewDidTrackClick`** just notify for clicks and impressions. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
 
 ***
 **[<- Native Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Native-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)**
