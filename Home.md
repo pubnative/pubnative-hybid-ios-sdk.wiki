@@ -17,6 +17,11 @@ At the moment, this project is supporting the versions down below:
 * **AdMob:** 7.50.0
 * **iOS:** 9.0 and up.
 
+### Important Note: 
+
+Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 due to the breaking changes that Apple introduced with `AppTrackingTransparency` framework
+
+
 ## HyBot - HyBid SDK Integration Helper Bot
 ![HyBot](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/HyBot.png)
 
