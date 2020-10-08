@@ -129,7 +129,7 @@ On HyBid you can set manually a minimum amount of seconds until the video ad can
 
 **Swift:**
 ```swift
-self.interstitialAd.setSkipOffset:10 //10 seconds
+self.interstitialAd.setSkipOffset(10) //10 seconds
 ```
 
 **Objective-C:**
