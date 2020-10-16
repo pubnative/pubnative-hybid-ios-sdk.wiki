@@ -121,6 +121,22 @@ HyBid.setTestMode(Bool)
 [HyBid setTestMode:BOOL];
 ```
 
+### Location updates
+
+The SDK refreshes the user location after every ad request if the user has given permission for location tracking. This is done to keep the best accuracy possible. However if the app will do many requests in a short time it might display location updates very often which can be intrusive for some users. 
+
+You can disable this behaviour by setting the **setLocationUpdatesEnabled** on the HyBid class:
+
+**Swift:**
+```swift
+HyBid.setLocationUpdates(Bool)
+```
+
+**Objective-C:**
+```objective-c
+[HyBid setLocationUpdates:BOOL];
+```
+
 ### Targeting
 
 If you want to improve targeting, first configure the **`HyBidTargetingModel`** object that you want to pass on and then invoke the following method:
