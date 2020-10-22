@@ -191,5 +191,36 @@ HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (success) in
     }];
 ```
 
+## SKAdNetwork
+
+**`SKAdNetwork`** is an attribution solution introduced by Apple. It validates advertiser-driven app installations without disclosing user-level data. With the iOS 14 update, the utilization of **`SKAdNetwork`** framework will become more important since IDFA (Apple’s Identifier for Advertiser) is going to be opted-out by default.
+
+The 'opted-out by default' setup was originally planned to happen with the release of iOS 14, but has been delayed to early next year. To prepare the change in time, we suggest you to already start adding support for **`SKAdNetwork`**.
+
+1. Add each **`SKAdNetwork`** ID with the key **`SKAdNetworkIdentifier`** as a list to your App's **`Info.plist`** under the key **`SKAdNetworkItems`**. 
+
+PubNative's SKAdNetwork ID is: **`TL55SBB4FM.skadnetwork`**
+
+```xml
+<key>SKAdNetworkItems</key>
+<array>
+	<dict>
+		<key>SKAdNetworkIdentifier</key>
+		<string>TL55SBB4FM.skadnetwork</string>
+	</dict>
+</array>
+```
+
+2. Set your AppStore ID
+
+**Swift:**
+```swift
+HyBid.setAppStoreAppID("NUMERIC_APPSTORE_ID_HERE")
+```
+
+**Objective-C:**
+```objective-c
+[HyBid setAppStoreAppID:@"NUMERIC_APPSTORE_ID_HERE"];
+```
 ***
 **[<- Home](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Setup MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)**
