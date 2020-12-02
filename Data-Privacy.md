@@ -1,0 +1,10 @@
+Starting December 8, 2020 the App Store will help users understand an app’s privacy practices before they download the app on any Apple platform. On each app’s product page, users can learn about some of the data types the app may collect, and whether that data is linked to them or used to track them. You’ll need to provide information about your app’s privacy practices, including the practices of HyBid iOS SDK whose code you integrate into your app. You can find a list of data types that HyBid iOS SDK uses, and their usage purposes.
+
+
+| Data Type<br>Category 	|        Data Type       	|                                      Purposes                                      	| Linked to User's<br>Identity 	| Tracking 	| Comment                                 	|
+|:---------------------:	|:----------------------:	|:----------------------------------------------------------------------------------:	|:----------------------------:	|----------	|-----------------------------------------	|
+| **Location**              	| Precise<br>Location    	| - Third-Party Advertising<br>- Developer’s Advertising or Marketing<br>- Analytics 	|                              	|     X    	| Only if user enables location services. 	|
+|                       	| Coarse<br>Location     	| - Third-Party Advertising<br>- Developer’s Advertising or Marketing<br>- Analytics 	|                              	|     X    	| Only if user enables location services. 	|
+| **Identifiers**           	| Device ID              	| - Third-Party Advertising<br>- Developer’s Advertising or Marketing<br>- Analytics 	|                              	|     X    	|                                         	|
+| **Usage Data**            	| Product<br>Interaction 	| - Third-Party Advertising<br>- Developer’s Advertising or Marketing<br>- Analytics 	|                              	|     X    	|                                         	|
+|                       	| Advertising <br>Data   	| - Third-Party Advertising<br>- Developer’s Advertising or Marketing<br>- Analytics 	|                              	|     X    	|                                         	|
