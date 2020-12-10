@@ -1,7 +1,6 @@
 [App privacy details](https://developer.apple.com/app-store/app-privacy-details/) on the App Store _(often nicknamed Apple’s nutritional label)_ is a privacy feature introduced in iOS 14. Starting December 8th, 2020 every app submission will require disclosure of information that your app collects, including what any 3rd party service that you use (such an advertising platform) may collect.
 
-To assist with meeting this requirement, HyBid iOS SDK is providing developers with easy-to-use guidance on its data collection practices in the context of Apple’s new App Store privacy details requirement. Down below, you'll find a list of data types that HyBid iOS SDK uses, and their usage purposes. 
-
+To assist with meeting this requirement, HyBid iOS SDK is providing developers with easy-to-use guidance on its data collection practices in the context of Apple’s new App Store privacy details requirement. You'll find the list down below.
 
 
 | Data Type<br>Category 	|       Data Type      	|                                 Collection Purposes                                	| Relevance to HyBid iOS SDK's Data Collection Policies                                                                                                                                                                                                                                                                                                                                                          	|
