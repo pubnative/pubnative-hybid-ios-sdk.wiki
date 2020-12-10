@@ -40,4 +40,5 @@
 
 **Misc**
 
+* [Apple's App Privacy Details](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Apple's-App-Privacy-Details)
 * [License](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/License)
