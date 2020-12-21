@@ -7,7 +7,7 @@ As you might have noticed, we changed our product name from **PubNativeLite** to
 There are 2 ways that you can install HyBid into your application;
 
 * [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) `HyBid.xcframework` and simply drag and drop the `HyBid.xcframework` file into your project's target.
-* Make sure it is set for Embed & Sign in General, under "Frameworks, Libraries and Embedded Content"
+* Make sure it is set for **Embed & Sign** in General, under "Frameworks, Libraries and Embedded Content"
 
 or
 
