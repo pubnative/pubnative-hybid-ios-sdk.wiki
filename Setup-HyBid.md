@@ -13,7 +13,7 @@ or
 * If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`.
 
 ```ruby
-pod 'HyBid'
+pod 'HyBid', '2.2.1'
 ```
 1. Select your target and navigate to the **Build Phases**. Then, add a **Run Script** step to your build steps.
 
