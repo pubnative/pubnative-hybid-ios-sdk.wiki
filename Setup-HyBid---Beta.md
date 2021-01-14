@@ -7,7 +7,7 @@ As you might have noticed, we changed our product name from **PubNativeLite** to
 There are 2 ways that you can install HyBid into your application;
 
 * [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) `HyBid.xcframework` and simply drag and drop the `HyBid.xcframework` file into your project's target.
-* Make sure it is set for **Embed & Sign** in General, under "Frameworks, Libraries and Embedded Content"
+* **IMPORTANT NOTE:** Make sure it is set for **Embed & Sign** in General, under "Frameworks, Libraries and Embedded Content"
 
 or
 
@@ -16,6 +16,8 @@ or
 ```ruby
 pod 'HyBid'
 ```
+
+**NOTE:** _If you already have the previous versions of HyBid iOS SDK in your project and you are updating to the `HyBid.xcframework`, you need to remove the **Run Script** under **Build Phases**. You don't need that anymore._
 
 ## Integrate The Adapters
 
