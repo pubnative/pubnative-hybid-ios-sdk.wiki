@@ -96,6 +96,7 @@ Insert for each format the following custom event names and params:
 * **Custom event for Banner:** `HyBidMoPubMediationBannerCustomEvent`
 * **Custom event for MRect:** `HyBidMoPubMediationMRectCustomEvent`
 * **Custom event for Interstitial:** `HyBidMoPubMediationInterstitialCustomEvent`
+* **Custom event for Rewarded:** `HyBidMoPubMediationRewardedAdCustomEvent`
 * **Custom event for Native:** `HyBidMoPubMediationNativeAdCustomEvent`
 
 Parameters to set up:
