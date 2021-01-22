@@ -91,6 +91,21 @@ HyBid.setTestMode(Bool)
 [HyBid setTestMode:BOOL];
 ```
 
+### Location tracking
+
+If the user has given location permissions, HyBid SDK will use the available user location to provide better targeted ads. 
+This feature is enabled by default, but can be disabled by setting the **setLocationTrackingEnabled** on the HyBid class:
+
+**Swift:**
+```swift
+HyBid.setLocationTracking(Bool)
+```
+
+**Objective-C:**
+```objective-c
+[HyBid setLocationTracking:BOOL];
+```
+
 ### Location updates
 
 The SDK refreshes the user location after every ad request if the user has given permission for location tracking. This is done to keep the best accuracy possible. However if the app will do many requests in a short time it might display location updates very often which can be intrusive for some users. 
@@ -106,6 +121,8 @@ HyBid.setLocationUpdates(Bool)
 ```objective-c
 [HyBid setLocationUpdates:BOOL];
 ```
+
+Keep in mind that if location tracking is disabled, anything you set in here will have no effect since location tracking will be disabled globally for HyBid SDK
 
 ### Targeting
 
