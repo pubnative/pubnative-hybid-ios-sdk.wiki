@@ -14,7 +14,7 @@ or
 * If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`.
 
 ```ruby
-pod 'HyBid', '2.3.1'
+pod 'HyBid', '2.3.2'
 ```
 
 **NOTE:** _If you already have the previous versions of HyBid iOS SDK in your project and you are updating to the `HyBid.xcframework`, you need to remove the **Run Script** under **Build Phases**. You don't need that anymore._
