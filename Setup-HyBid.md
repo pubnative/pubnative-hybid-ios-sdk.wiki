@@ -6,15 +6,36 @@ As you might have noticed, we changed our product name from **PubNativeLite** to
 
 There are 2 ways that you can install HyBid into your application;
 
+### 1. Drag & Drop `HyBid.xcframework`
+
 * [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) `HyBid.xcframework` and simply drag and drop the `HyBid.xcframework` file into your project's target.
 * **IMPORTANT NOTE:** Make sure it is set for **Embed & Sign** in General, under "Frameworks, Libraries and Embedded Content"
 
-or
+### 2. Cocoapods
 
-* If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`.
+* If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`. **This will get you the full featured HyBid iOS SDK.**
 
 ```ruby
-pod 'HyBid', '2.3.3'
+pod 'HyBid', '2.4.0'
+```
+
+* However, if you want a specific feature / some features from the HyBid iOS SDK, now you can get them by installing the desired module(s). Down below you'll find a list to the available modules. You can install as little as one module, or multiple modules based on your application's need by adding them to your `Podfile`.
+
+**For Banner Ads** 
+```ruby
+pod `HyBid/Banner`, '2.4.0'
+```
+**For Fullscreen / Interstitial Ads**
+```ruby
+pod `HyBid/FullScreen`, '2.4.0'
+```
+**For Rewarded Video Ads** 
+```ruby
+pod `HyBid/RewardedVideo`, '2.4.0'
+```
+**For Native Ads** 
+```ruby
+pod `HyBid/Native`, '2.4.0'
 ```
 
 **NOTE:** _If you already have the previous versions of HyBid iOS SDK in your project and you are updating to the `HyBid.xcframework`, you need to remove the **Run Script** under **Build Phases**. You don't need that anymore._
