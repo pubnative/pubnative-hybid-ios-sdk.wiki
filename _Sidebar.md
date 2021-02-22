@@ -41,4 +41,5 @@
 **Misc**
 
 * [Apple's App Privacy Details](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Apple's-App-Privacy-Details)
+* [SKAdNetwork IDs](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/SKAdNetwork-IDs)
 * [License](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/License)
