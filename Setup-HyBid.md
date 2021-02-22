@@ -207,14 +207,14 @@ The 'opted-out by default' setup was originally planned to happen with the relea
 
 1. To comply with SKAdNetwork standards, add PubNative’s network ID and the additional IDs from [this list]() with the key **`SKAdNetworkIdentifier`** as a list to your App's **`Info.plist`** under the key **`SKAdNetworkItems`**.
 
-PubNative's SKAdNetwork ID is: **`TL55SBB4FM.skadnetwork`**
+PubNative's SKAdNetwork ID is: **`tl55sbb4fm.skadnetwork`**
 
 ```xml
 <key>SKAdNetworkItems</key>
 <array>
 	<dict>
 		<key>SKAdNetworkIdentifier</key>
-		<string>TL55SBB4FM.skadnetwork</string>
+		<string>tl55sbb4fm.skadnetwork</string>
 	</dict>
 </array>
 ```
