@@ -16,7 +16,7 @@ There are 2 ways that you can install HyBid into your application;
 * If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`. **This will get you the full featured HyBid iOS SDK.**
 
 ```ruby
-pod 'HyBid', '2.4.0'
+pod 'HyBid', '2.4.1'
 ```
 
 * However, if you want a specific feature / some features from the HyBid iOS SDK, now you can get them by installing the desired module(s). Down below you'll find a list to the available modules. You can install as little as one module, or multiple modules based on your application's need by adding them to your `Podfile`.
