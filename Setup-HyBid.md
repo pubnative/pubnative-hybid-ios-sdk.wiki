@@ -145,6 +145,20 @@ HyBid.setLocationUpdates(Bool)
 
 Keep in mind that if location tracking is disabled, anything you set in here will have no effect since location tracking will be disabled globally for HyBid SDK
 
+### Skip Offset
+
+You can define manually a global minimum amount of seconds until the ad can be skipped for HTML and Video Interstitials. If the time defined by the advertiser is higher that the one defined by the developer, then the advertiser one will be used to respect the measurement criteria.
+
+**Swift:**
+```swift
+HyBid. setInterstitialSkipOffset:(10) //10 seconds
+```
+
+**Objective-C:**
+```objective-c
+[HyBid setInterstitialSkipOffset:10]; //10 seconds
+```
+
 ### Targeting
 
 If you want to improve targeting, first configure the **`HyBidTargetingModel`** object that you want to pass on and then invoke the following method:
