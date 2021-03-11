@@ -151,7 +151,7 @@ You can define manually a global minimum amount of seconds until the ad can be s
 
 **Swift:**
 ```swift
-HyBid.setInterstitialSkipOffset:(10) //10 seconds
+HyBid.setInterstitialSkipOffset(10) //10 seconds
 ```
 
 **Objective-C:**
