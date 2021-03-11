@@ -121,11 +121,11 @@ Once the ad is loaded successfully from the server, the **`HyBidInterstitialAd`*
 
 **`interstitialDidTrackClick`**, **`interstitialDidTrackImpression`** **`interstitialDidDismiss`** and just notify of clicks, impressions and dismissal of the Interstitial. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
 
-## Video Skip Offset
+## Skip Offset
 
-The Interstitial can display two kinds of ads: HTML and Video. All video ads are considered not skippable unless the advertiser defines a position from which the ad can be skipped.
+The Interstitial can display two kinds of ads: HTML and Video. All ads are considered not skippable unless the advertiser defines a position from which the ad can be skipped.
 
-On HyBid you can set manually a minimum amount of seconds until the video ad can be skipped. If the time defined by the advertiser is higher that the one defined by the developer, then the advertiser one will be used to respect the measurement criteria.
+On HyBid you can set manually a minimum amount of seconds until the ad can be skipped. If the time defined by the advertiser is higher that the one defined by the developer, then the advertiser one will be used to respect the measurement criteria.
 
 **Swift:**
 ```swift
@@ -136,8 +136,6 @@ self.interstitialAd.setSkipOffset(10) //10 seconds
 ```objective-c
 [self.interstitialAd setSkipOffset:10]; //10 seconds
 ```
-
-Keep in mind that this only applies to Video Ads.
 
 ***
 **[<- Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Rewarded Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Rewarded-Ads)**
