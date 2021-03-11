@@ -21,14 +21,6 @@ At the moment, this project is supporting the versions down below:
 
 Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 due to the breaking changes that Apple introduced with `AppTrackingTransparency` framework.
 
-
-## HyBot - HyBid SDK Integration Helper Bot
-![HyBot](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/HyBot.png)
-
-If you feel that you need a little extra help during your integration process, you can use our assistant HyBot. HyBot will guide you through the integration steps of HyBid SDK one by one. You can check it [here](https://t.me/HyBid_Integration_Bot).
-
-> _HyBot is available in *[Telegram](https://t.me/HyBid_Integration_Bot)* at the moment but soon it'll be available in more platforms such as Skype and Slack._
-
 ## Getting started
 
 ### Installations & Configurations:
