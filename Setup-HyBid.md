@@ -147,7 +147,7 @@ Keep in mind that if location tracking is disabled, anything you set in here wil
 
 ### Skip Offset
 
-You can define manually a global minimum amount of seconds until the ad can be skipped for HTML and Video Interstitials. If the time defined by the advertiser is higher that the one defined by the developer, then the advertiser one will be used to respect the measurement criteria.
+You can define manually a global minimum amount of seconds until the ad can be skipped for HTML and Video Interstitials.
 
 **Swift:**
 ```swift
