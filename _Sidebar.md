@@ -4,8 +4,8 @@
 
 * [Migration to HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework)
 * [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
-* [Setup MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
-* [Setup DFP](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
+* [Setup MoPub Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
+* [Setup DFP Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
 
 **Displaying Ads with HyBid** 
 
