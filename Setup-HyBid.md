@@ -42,11 +42,20 @@ pod `HyBid/Native`, '2.4.2'
 
 ## Integrate The Adapters
 
+There are 2 ways that you can install HyBid into your application;
+
+### 1. Drag & Drop Adapter Files
+
 To use the Adapters in your project, simply import **`PubnativeLite/PubnativeLiteDemo/Adapters`** folder and all of its content to your project.
 
 ### Swift Integration
 
 To use the Adapters in your Swift project, ensure that you've imported **`PubnativeLite/PubnativeLiteDemo/Adapters/HyBid-Bridging-Header.h`** to your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
+
+### 2. Cocoapods
+
+* If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repositories for a detailed integration guide for [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) and GoogleAdManager adapters.
+
 
 ## Initialise SDK
 
