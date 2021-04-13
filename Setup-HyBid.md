@@ -42,7 +42,7 @@ pod `HyBid/Native`, '2.4.2'
 
 ## Integrate The Adapters
 
-There are 2 ways that you can install HyBid into your application;
+There are 2 ways that you can install Adapters into your application;
 
 ### 1. Drag & Drop Adapter Files
 
