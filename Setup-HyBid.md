@@ -50,7 +50,7 @@ To use the Adapters in your project, head over to either [MoPub](https://github.
 
 ### Swift Integration
 
-To use the Adapters in your Swift project, ensure that you've imported **`PubnativeLite/PubnativeLiteDemo/Adapters/HyBid-Bridging-Header.h`** to your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
+To use the Adapters in your Swift project, ensure that you have a Bridging Header file in your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
 
 ### 2. Cocoapods
 
