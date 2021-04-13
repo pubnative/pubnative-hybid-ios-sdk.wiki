@@ -10,7 +10,7 @@ To integrate the HyBid SDK follow the instruction in the [integration](https://g
 
 ## Integrate The MoPub Adapter
 
-There are 2 ways that you can install HyBid into your application;
+There are 2 ways that you can install MoPub Adapters into your application;
 
 ### 1. Drag & Drop Adapter Files
 
@@ -22,9 +22,7 @@ To use the MoPub Adapter in your Swift project, ensure that you've imported **`P
 
 ### 2. Cocoapods
 
-* If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repository for a detailed integration guide for [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) adapters.
-
-
+* If you're using [CocoaPods](https://cocoapods.org), you can add the MoPub adapters to your project using `Podfile`. Check the listed repository for a detailed integration guide for [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) adapters.
 
 ## Set Up Network on MoPub Dashboard
 
