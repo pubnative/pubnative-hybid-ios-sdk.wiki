@@ -46,7 +46,7 @@ There are 2 ways that you can install Adapters into your application;
 
 ### 1. Drag & Drop Adapter Files
 
-To use the Adapters in your project, head over to either [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) and/or [Google Mobile Ads](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) repository and import all the adapter files to your project.
+To use the Adapters in your project, head over to either [MoPub HyBid Adapters](https://github.com/pubnative/mopub-hybid-adapters-ios) and/or [Google Mobile Ads HyBid Adapters](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) repository and import all the adapter files to your project.
 
 ### Swift Integration
 
@@ -54,7 +54,7 @@ To use the Adapters in your Swift project, ensure that you have a Bridging Heade
 
 ### 2. Cocoapods
 
-* If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repositories for a detailed integration guide for [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) and [Google Mobile Ads](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) adapters.
+* If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repositories for a detailed integration guide for [MoPub HyBid](https://github.com/pubnative/mopub-hybid-adapters-ios) and [Google Mobile Ads HyBid](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) adapters.
 
 
 ## Initialise SDK
