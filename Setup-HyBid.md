@@ -54,7 +54,7 @@ To use the Adapters in your Swift project, ensure that you've imported **`Pubnat
 
 ### 2. Cocoapods
 
-* If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repositories for a detailed integration guide for [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) and GoogleAdManager adapters.
+* If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repositories for a detailed integration guide for [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) and [Google Mobile Ads](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) adapters.
 
 
 ## Initialise SDK
