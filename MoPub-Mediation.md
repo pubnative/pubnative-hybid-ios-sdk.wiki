@@ -14,7 +14,7 @@ There are 2 ways that you can install MoPub Adapters into your application;
 
 ### 1. Drag & Drop Adapter Files
 
-To use the MoPub Adapter in your project, head over to [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) repository and import all the adapter files to your project.
+To use the MoPub Adapter in your project, head over to [MoPub HyBid Adapters](https://github.com/pubnative/mopub-hybid-adapters-ios) repository and import all the adapter files to your project.
 
 ### Swift Integration
 
@@ -22,7 +22,7 @@ To use the MoPub Adapter in your Swift project, ensure that you have a Bridging 
 
 ### 2. Cocoapods
 
-* If you're using [CocoaPods](https://cocoapods.org), you can add the MoPub adapters to your project using `Podfile`. Check the listed repository for a detailed integration guide for [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) adapters.
+* If you're using [CocoaPods](https://cocoapods.org), you can add the MoPub adapters to your project using `Podfile`. Check the listed repository for a detailed integration guide for [MoPub HyBid](https://github.com/pubnative/mopub-hybid-adapters-ios) adapters.
 
 ## Set Up Network on MoPub Dashboard
 
