@@ -46,7 +46,7 @@ There are 2 ways that you can install Adapters into your application;
 
 ### 1. Drag & Drop Adapter Files
 
-To use the Adapters in your project, simply import **`PubnativeLite/PubnativeLiteDemo/Adapters`** folder and all of its content to your project.
+To use the Adapters in your project, head over to either [MoPub](https://github.com/pubnative/mopub-hybid-adapters-ios) and/or [Google Mobile Ads](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) repository and import all the adapter files to your project.
 
 ### Swift Integration
 
