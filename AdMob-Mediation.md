@@ -10,11 +10,19 @@ To integrate the HyBid SDK follow the instruction in the [integration](https://g
 
 ## Integrate The AdMob Adapter
 
+There are 2 ways that you can install HyBid into your application;
+
+### 1. Drag & Drop Adapter Files
+
 To use the AdMob Adapter in your project, simply import **`PubnativeLite/PubnativeLiteDemo/Adapters/AdMobAdapter`** file and all of its contents to your project.
 
 ### Swift Integration
 
 To use the AdMob Adapter in your Swift project, ensure that you've imported **`PubnativeLite/PubnativeLiteDemo/Adapters/HyBid-Bridging-Header.h`** to your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
+
+### 2. Cocoapods
+
+* If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repository for a detailed integration guide for [Google Mobile Ads](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) adapters.
 
 ## Set up the placements on AdMob Dashboard
 
