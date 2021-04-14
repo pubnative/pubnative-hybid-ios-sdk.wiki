@@ -34,17 +34,17 @@ If you already have an app and ad units created then you can skip these steps.
 
 Create a new app in the AdMob Dashboard
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-1.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-1.png)
 
 If your app is published you can look it up using the package name from the App Store.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-2.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-2.png)
 
 Otherwise just enter the basic information on the dialog.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-3.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-3.png)
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-4.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-4.png)
 
 ### Create Banner Ad Unit
 
@@ -52,43 +52,43 @@ Create a new ad unit and set up the format as **Banner**
 
 In AdMob, *Banner*, *Medium Rectangle* and *Leaderboard* are all considered Banners. Therefore you use the same type of ad unit for all of them and you specify the size on the app following the AdMob documentation instructions.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-5.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-5.png)
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-6.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-6.png)
 
 After this step, you will obtain an **Ad Unit ID**. Use this to request ads for this placement.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-7.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-7.png)
 
 ### Create Interstitial Ad Unit
 
 Create a new ad unit and set up the format as **Interstitial**
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-8.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-8.png)
 
 After this step, you will obtain an **Ad Unit ID**. Use this to request ads for this placement.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-9.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-9.png)
 
 ## Set up Mediation for the app
 
 Head over to the mediation section to set up the adapters for HyBid SDK.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-10.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-10.png)
 
 ### Create Mediation Group
 
 Create a mediation group for each placement format you want to use *PubNative AdMob adapter* in.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-11.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-11.png)
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-12.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-12.png)
 
 ### Select Ad Units
 
 On the Ad units section of the mediation group, click on the *Add ad units* button to start choosing which placements you want to include this mediation group.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-13.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-13.png)
 
 ### Remove automatic eCPM (optional)
 
@@ -96,9 +96,9 @@ If you want to guarantee that your adapters are going to be called before the Ad
 
 ***This is not recommended since AdMob Network might have higher eCPMs in some cases***
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-14.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-14.png)
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-15.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-15.png)
 
 ### Create Custom Event
 
@@ -106,7 +106,7 @@ To create the custom events for the adapters in the mediation group, head over t
 
 Choose a name for the custom event that easily identifies that it's a PubNative adapter.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-16.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-16.png)
 
 On the class name, enter the full name of the adapter you want to use, including the package name.
 
@@ -114,7 +114,7 @@ In this example we are setting up the banner adapter. You can see below the full
 
 On the parameter section, you should add the JSON you can find below the list of adapters. Make sure to use the proper App Token and Zone ID that will serve the specific ad size you will be requesting.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-17.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-17.png)
 
 Insert for each format the following custom event names and params:
 
@@ -135,7 +135,7 @@ Parameters to set up:
 
 After setting up your ad sources, you should be able to see the waterfall order for the selected ad units
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/AdMob-Mediation-18.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-18.png)
 
 ## Request Ads
 
