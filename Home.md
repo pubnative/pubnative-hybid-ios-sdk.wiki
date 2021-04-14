@@ -6,7 +6,7 @@ Through PubNative, publishers can request over 20 parameters to enrich their ads
 
 **HyBid** leverages first-look prebid technology to maximize yield for the publishers across their current monetization suit. Access to the unique demand across different formats allows publishers to immediately benefit with additional revenues on top of their current yield. Prebid technology allows getting a competitive bid before executing your regular waterfall logic, and then participate in the relevant auctions in the cascade.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/HyBid-Overview.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/HyBid-Overview.png)
 
 Get access to ***the exchange bidding*** in ***the multimedia super auction*** or leverage ***a first-look prebid technology*** with a few clicks and lines of code.
 
