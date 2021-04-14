@@ -71,24 +71,38 @@ import HyBid
 #import <HyBid/HyBid.h>
 ```
 
-In order to initialize a request, you must call **`init()`** before requesting for ads.
+Before making any requests, you must initialise HyBid iOS SDK by calling **`init()`** method **and wait for its completion.** Ideally, you should call this **`init()`** method in your app's AppDelegate.
 
 **Swift:**
 ```swift
-HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (success) in
-            if (success) {
-                print("HyBid Successfully Initialized")
+func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+//...
+//....
+    HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (success) in
+                if (success) {
+                    print("HyBid Successfully Initialized")
+                }
             }
-        }
+//...
+//....      
+    return true
+}
 ```
 
 **Objective-C:**
 ```objective-c
- [HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
-        if (success) {
-            NSLog(@"HyBid initialisation completed");
-        }
-    }];
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+//...
+//....
+    [HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
+           if (success) {
+               NSLog(@"HyBid initialisation completed");
+           }
+       }];
+//...
+//....
+    return YES;
+}
 ```
 
 ## Advanced Configurations
