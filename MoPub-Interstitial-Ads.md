@@ -23,12 +23,12 @@ var moPubInterstitial = MPInterstitialAdController()
 
 **Swift:**
 ```swift
-self.moPubInterstitial = MPInterstitialAdController.init(forAdUnitId: <YOUR MoPUB AD UNIT ID HERE>)
+self.moPubInterstitial = MPInterstitialAdController.init(forAdUnitId: "<YOUR MoPUB AD UNIT ID HERE>")
 ```
 
 **Objective-C:**
 ```objective-c
-self.moPubInterstitial = [MPInterstitialAdController interstitialAdControllerForAdUnitId:<YOUR MoPUB AD UNIT ID HERE>];
+self.moPubInterstitial = [MPInterstitialAdController interstitialAdControllerForAdUnitId:@"<YOUR MoPUB AD UNIT ID HERE>"];
 ```
 
 3. Register your view controller as the **`moPubInterstitial`**'s delegate (**`MPInterstitialAdControllerDelegate`**).
