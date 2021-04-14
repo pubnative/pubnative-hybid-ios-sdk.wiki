@@ -23,13 +23,14 @@ var moPubLeaderboard = MPAdView()
 
 **Swift:**
 ```swift
-self.moPubLeaderboard = MPAdView (adUnitId: <YOUR MoPUB AD UNIT ID HERE>, size: MOPUB_LEADERBOARD_SIZE)
+self.moPubLeaderboard = MPAdView(adUnitId: "<YOUR MoPUB AD UNIT ID HERE>")
+self.moPubLeaderboard.frame = CGRect(x: 0, y: 0, width: 728, height: 90)
 ```
 
 **Objective-C:**
 ```objective-c
-self.moPubLeaderboard= [[MPAdView alloc] initWithAdUnitId:<YOUR MoPUB AD UNIT ID HERE>
-                                                 size:MOPUB_LEADERBOARD_SIZE];
+self.moPubLeaderboard = [[MPAdView alloc] initWithAdUnitId:@"<YOUR MoPUB AD UNIT ID HERE>"];
+[self.moPubLeaderboard setFrame:CGRectMake(0, 0, 728, 90)];
 ```
 
 3. Register your view controller as the **`moPubLeaderboard`**'s delegate (**`MPAdViewDelegate`**).
