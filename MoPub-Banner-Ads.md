@@ -23,13 +23,14 @@ var moPubBanner = MPAdView()
 
 **Swift:**
 ```swift
-self.moPubBanner = MPAdView (adUnitId: <YOUR MoPUB AD UNIT ID HERE>, size: MOPUB_BANNER_SIZE)
+self.moPubBanner = MPAdView(adUnitId: "<YOUR MoPUB AD UNIT ID HERE>")
+self.moPubBanner.frame = CGRect(x: 0, y: 0, width: 320, height: 50)
 ```
 
 **Objective-C:**
 ```objective-c
-self.moPubBanner = [[MPAdView alloc] initWithAdUnitId:<YOUR MoPUB AD UNIT ID HERE>
-                                                 size:MOPUB_BANNER_SIZE];
+self.moPubBanner = [[MPAdView alloc] initWithAdUnitId:@"<YOUR MoPUB AD UNIT ID HERE>"];
+[self.moPubBanner setFrame:CGRectMake(0, 0, 320, 50)];
 ```
 
 3. Register your view controller as the **`moPubBanner`**'s delegate (**`MPAdViewDelegate`**).
