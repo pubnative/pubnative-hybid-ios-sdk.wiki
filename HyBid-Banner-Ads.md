@@ -38,7 +38,12 @@ self.bannerAdView.adSize = HyBidAdSize.size_320x50
 
 // Programmatically
 
-var bannerAdView = HyBidAdView(size: HyBidAdSize.size_320x50)
+var bannerAdView : HyBidAdView!
+//....
+//...
+self.bannerAdView = HyBidAdView(size: HyBidAdSize.size_320x50)
+//...
+//....
 ```
 
 **Objective-C:**
