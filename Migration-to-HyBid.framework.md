@@ -4,11 +4,11 @@ As you might have noticed, we changed our product name from **PubNativeLite** to
 
 1. Locate the **`PubnativeLite.framework`** in your Project Navigator and delete it.
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/Framework_Project_Navigator.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/Framework_Project_Navigator.png)
 
 _(Choose **`Move to Trash`** when Xcode shows you the prompt screen.)_
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/Framework_Deletion_Prompt.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/Framework_Deletion_Prompt.png)
 
 2. [**Download**](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) the latest release of **`HyBid.framework`** and simply drag and drop it to **Embedded Binaries** section on project configuration page.
 
@@ -92,7 +92,7 @@ to
 
 Well... That's it! After this step, just try to build your project and Xcode will inform you where the code needs to be updated. _(In order to help you, we have even added some warnings to **`HyBid.framework`** to show you those classes and/or protocols etc.)_
 
-![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/development/wiki-images/Framework_Deprecation_Warnings.png)
+![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/Framework_Deprecation_Warnings.png)
 
 **We highly encourage you to take those warnings into consideration and update any class/protocol names.**
 
