@@ -189,5 +189,13 @@
     <key>SKAdNetworkIdentifier</key>
     <string>pwa73g5rt2.skadnetwork</string>
   </dict>
+  <dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>32z4fx6l9h.skadnetwork</string>
+  </dict>
+  <dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>79pbpufp6p.skadnetwork</string>
+  </dict>
 </array>
 ```
