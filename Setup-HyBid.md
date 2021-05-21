@@ -182,6 +182,20 @@ HyBid.setInterstitialSkipOffset(10) //10 seconds
 [HyBid setInterstitialSkipOffset:10]; //10 seconds
 ```
 
+### Automatically close Video Interstitial
+
+You can choose whether to close Video Interstitials automatically after video ends. The default value is `NO`.
+
+**Swift:**
+```swift
+HyBid.ssetInterstitialCloseOnFinish(Bool)
+```
+
+**Objective-C:**
+```objective-c
+[HyBid setInterstitialCloseOnFinish:BOOL];
+```
+
 ### Targeting
 
 If you want to improve targeting, first configure the **`HyBidTargetingModel`** object that you want to pass on and then invoke the following method:
