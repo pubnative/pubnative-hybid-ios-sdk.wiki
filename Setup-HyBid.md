@@ -188,7 +188,7 @@ You can choose whether to close Video Interstitials automatically after video en
 
 **Swift:**
 ```swift
-HyBid.ssetInterstitialCloseOnFinish(Bool)
+HyBid.setInterstitialCloseOnFinish(Bool)
 ```
 
 **Objective-C:**
