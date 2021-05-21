@@ -109,7 +109,9 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 There are certain parameters that should be configured in the SDK before doing any type of interaction with it. Ensure to configure these parameters only 1 per session.
 
-### If your app is COPPA compliant:
+### COPPA compliance
+
+If your app is intended for children you should set [COPPA](https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act) as `true` in order to protect the privacy of the information in their devices. It is disabled by default.
 
 **Swift:**
 ```swift
