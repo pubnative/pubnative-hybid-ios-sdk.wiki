@@ -140,7 +140,7 @@ HyBid.setTestMode(Bool)
 ### Location tracking
 
 If the user has given location permissions, HyBid SDK will use the available user location to provide better targeted ads. 
-This feature is enabled by default, but can be disabled by setting the ** HyBid.setLocationTracking** on the HyBid class:
+This feature is enabled by default, but can be disabled by setting the **HyBid.setLocationTracking** on the HyBid class:
 
 **Swift:**
 ```swift
