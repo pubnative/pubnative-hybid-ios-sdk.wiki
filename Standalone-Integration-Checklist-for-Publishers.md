@@ -1,7 +1,7 @@
 All the following points must have been checked out to confirm a successful integration:
 
 ## SDK Integration and Initialisation
-- [ ] If you are integrating an earlier version of the SDK _(i.e: [`v:2.3.0`](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid-(Pre-v:2.3.0)#install-hybid-sdk) or older)_, make sure the necessary [Run Script](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid-(Pre-v:2.3.0)#install-hybid-sdk) is added properly.
+- [ ] If you are integrating an earlier version of the SDK _(i.e: [`v:2.3.0`](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid-(Pre-v:2.3.0)#install-hybid-sdk) or earlier)_, make sure the necessary [Run Script](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid-(Pre-v:2.3.0)#install-hybid-sdk) is added properly to the project.
 - [ ] [Initialise the SDK](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid#initialise-sdk) and make sure it finishes before making any ad requests.
 - [ ] Use the app token provided for the iOS integration. Note that **an iOS app token won't work on Android**.
 - [ ] Disable [test mode](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid#test-mode) once the app will go to production.
