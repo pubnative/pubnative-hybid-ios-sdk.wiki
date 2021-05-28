@@ -19,6 +19,6 @@ All the following points must have been checked out to confirm a successful inte
 ## Integration Troubleshooting
 - [ ] No ad requests are made before the HyBid SDK has finished initialising.
 - [ ] Use different [log levels](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid#logging) on the app to see any error messages in the Xcode debug console.
-- [ ] Check on Charles Proxy that the MoPub SDK responses for the ad unit contain the custom event names for HyBid adapters.
+- [ ] Check on Charles Proxy that the MoPub SDK responses for the ad unit **contain the custom event names** for HyBid adapters.
 - [ ] Check in Xcode debug console that there are no error messages indicating that HyBid custom event classes can't be found.
 - [ ] Check on Charles Proxy that the SDK requests are going out without errors. The URL looks like **api.pubnative.net**.
