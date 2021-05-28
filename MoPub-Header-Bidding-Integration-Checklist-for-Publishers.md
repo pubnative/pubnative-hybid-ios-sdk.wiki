@@ -2,7 +2,7 @@ All the following points must have been checked out to confirm a successful inte
 
 ## SDK Integration and Initialisation
 - [ ] If you are integrating an earlier version of the SDK _(i.e: [`v:2.3.0`](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid-(Pre-v:2.3.0)) or earlier)_, make sure the necessary [Run Script](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid-(Pre-v:2.3.0)#install-hybid-sdk) is added properly to the project.
-- [ ] Add [MoPub adapter](https://github.com/pubnative/mopub-hybid-adapters-ios) dependencies for HyBid SDK.
+- [ ] Add [MoPub adapter](https://github.com/pubnative/mopub-hybid-adapters-ios#installation) dependencies for HyBid SDK.
 - [ ] Check in the [release notes](https://github.com/pubnative/mopub-hybid-adapters-ios/releases) that the MoPub adapter version **is compatible** with your app's MoPub SDK version.
 - [ ] [Initialise the SDK](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid#initialise-sdk) and make sure **it finishes before making any ad requests**.
 - [ ] Use the app token provided for the iOS integration. Note that **an iOS app token won't work on Android**.
