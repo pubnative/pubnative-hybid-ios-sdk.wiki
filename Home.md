@@ -23,41 +23,56 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 
 ## Getting started
 
-### Installations & Configurations:
+**Installations & Configurations**
 
 * [Migration to HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework)
 * [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
-* [Setup MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
-* [Setup DFP](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
+* [Setup MoPub Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
+* [Setup DFP Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
 
-### Displaying Ads with HyBid
+**Displaying Ads with HyBid** 
 
 * [Native Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Native-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)
 * [Rewarded Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Rewarded-Ads)
 
-### Displaying Ads with Header Bidding for MoPub 
+**Displaying Ads with Header Bidding with MoPub** 
 
 * [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)
 
-### Displaying Ads with Header Bidding for DFP
+**Displaying Ads with Header Bidding with DFP** 
 
 * [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Interstitial-Ads)
 
-### Mediation:
+**Mediation**
 
 * [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
 * [AdMob](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation)
 
-### Advanced Setup:
+**Advanced Setup**
 
 * [GDPR](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GDPR)
+* [CCPA](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/CCPA-Compliance)
+
+**Integration Checklists for Publishers**
+
+* [Standalone](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Standalone-Integration-Checklist-for-Publishers)
+* [MoPub Header Bidding](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Header-Bidding-Integration-Checklist-for-Publishers)
+* [MoPub Mediation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation-Integration-Checklist-for-Publishers)
+* [GAM (DFP)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Header-Bidding-Checklist-for-Publishers)
+* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation-Integration-Checklist-for-Publishers)
+
+**Misc**
+
+* [Apple's App Privacy Details](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Apple's-App-Privacy-Details)
+* [SKAdNetwork IDs](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/SKAdNetwork-IDs)
+* [License](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/License)
 ***
 **[-> Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)**
