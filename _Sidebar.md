@@ -38,6 +38,14 @@
 * [GDPR](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GDPR)
 * [CCPA](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/CCPA-Compliance)
 
+**Integration Checklists for Publishers**
+
+* [Standalone](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Standalone-Integration-Checklist-for-Publishers)
+* [MoPub Header Bidding](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Header-Bidding-Integration-Checklist-for-Publishers)
+* [MoPub Mediation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation-Integration-Checklist-for-Publishers)
+* [GAM (DFP)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Header-Bidding-Checklist-for-Publishers)
+* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation-Integration-Checklist-for-Publishers)
+
 **Misc**
 
 * [Apple's App Privacy Details](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Apple's-App-Privacy-Details)
