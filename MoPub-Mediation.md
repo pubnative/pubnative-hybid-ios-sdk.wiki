@@ -24,6 +24,9 @@ To use the MoPub Adapter in your Swift project, ensure that you have a Bridging 
 
 * If you're using [CocoaPods](https://cocoapods.org), you can add the MoPub adapters to your project using `Podfile`. Check the listed repository for a detailed integration guide for [MoPub HyBid](https://github.com/pubnative/mopub-hybid-adapters-ios) adapters.
 
+## Demo App
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-mopub-mediation-demo).
+
 ## Set Up Network on MoPub Dashboard
 
 To set up the HyBid Adapters in the MoPub mediation you need to follow a few steps. 
