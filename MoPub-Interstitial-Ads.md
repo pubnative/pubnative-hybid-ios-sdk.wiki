@@ -5,6 +5,9 @@ Interstitial Ads will be rendered using **MPInterstitialAdController** through t
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
 * **`MoPub Ad Unit ID`** for the **Ad Placement** that you want to request.
 
+## Demo App
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-mopub-header-bidding-demo).
+
 ## Create MoPub Interstitial
 
 1. Declare a **`MPInterstitialAdController *moPubInterstitial`** property.
