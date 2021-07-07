@@ -4,6 +4,9 @@ Rewarded Ads will be rendered using the **HyBid SDK**.
 
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
 
+## Code sample
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-standalone-demo).
+
 ## Create and initialize a HyBidRewardedAd
 
 1. Import **`HyBid`** into your class.
