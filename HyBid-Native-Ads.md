@@ -3,6 +3,9 @@ Native Ads will be fetched using the **HyBid SDK**.
 Requirements:
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
 
+## Code sample
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-standalone-demo).
+
 ## Create Native Ad Layout
 
 Create all the UI elements in your user interface that will hold the native ad elements. _(For the sake of simplicity, we use Interface Builder & `IBOutlet`s to create our UI elements. You can also create them programmatically.)_
