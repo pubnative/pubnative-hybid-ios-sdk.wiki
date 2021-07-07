@@ -24,6 +24,9 @@ To use the AdMob Adapter in your Swift project, ensure that you have a Bridging 
 
 * If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repository for a detailed integration guide for [Google Mobile Ads HyBid](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) adapters.
 
+## Demo App
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-gad-mediation-demo).
+
 ## Set up the placements on AdMob Dashboard
 
 To set up the HyBid Adapters in the Admob mediation you need to follow a few steps. 
