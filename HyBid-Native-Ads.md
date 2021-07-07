@@ -1,6 +1,6 @@
 Native Ads will be fetched using the **HyBid SDK**.
 
-Requirements:
+## Requirements:
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
 
 ## Code sample
