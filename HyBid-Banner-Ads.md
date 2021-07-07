@@ -4,7 +4,7 @@ Banner Ads will be rendered using the **HyBid SDK**.
 
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
 
-## Code sample
+## Code Sample
 You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-standalone-demo).
 
 ## Create a HyBidAdView
