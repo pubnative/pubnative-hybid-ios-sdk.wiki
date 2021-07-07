@@ -5,6 +5,9 @@ Leaderboard Ads will be rendered using **DFPBannerView** through the **`HyBidDFP
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
 * **`DFP Ad Unit ID`** for the **Ad Placement** that you want to request.
 
+## Demo App
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-gam-header-bidding-demo).
+
 ## Create a DFPBannerView
 
 1. Declare a **`DFPBannerView *dfpLeaderboard`** property.
