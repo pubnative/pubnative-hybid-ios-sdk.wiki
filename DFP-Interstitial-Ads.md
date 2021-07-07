@@ -5,6 +5,9 @@ Interstitial Ads will be rendered using **DFPInterstitial** through the **`HyBid
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
 * **`DFP Ad Unit ID`** for the **Ad Placement** that you want to request.
 
+## Demo App
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-gam-header-bidding-demo).
+
 ## Create a DFPInterstitial
 
 1. Declare a **`DFPInterstitial *dfpInterstitial`** property.
