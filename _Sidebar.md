@@ -5,7 +5,7 @@
 * [Migration to HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework)
 * [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
 * [Setup MoPub Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
-* [Setup DFP Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
+* [Setup GAM (DFP) Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
 
 **Displaying Ads with HyBid** 
 
@@ -21,7 +21,7 @@
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)
 
-**Displaying Ads with Header Bidding with DFP** 
+**Displaying Ads with Header Bidding with GAM (DFP)** 
 
 * [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)
@@ -31,7 +31,7 @@
 **Mediation**
 
 * [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
-* [AdMob](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation)
+* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation)
 
 **Advanced Setup**
 
