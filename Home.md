@@ -13,8 +13,7 @@ Get access to ***the exchange bidding*** in ***the multimedia super auction*** o
 ## Supported Versions
 At the moment, this project is supporting the versions down below:
 * **MoPub:** ~> 5.17.0
-* **DFP:** ~> 8.0
-* **AdMob:** ~> 8.0
+* **Google Mobile Ads:** ~> 8.0
 * **iOS:** 9.0 and up.
 
 ### Important Note: 
@@ -28,7 +27,7 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 * [Migration to HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework)
 * [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
 * [Setup MoPub Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
-* [Setup DFP Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
+* [Setup GAM (DFP) Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
 
 **Displaying Ads with HyBid** 
 
@@ -44,7 +43,7 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)
 
-**Displaying Ads with Header Bidding with DFP** 
+**Displaying Ads with Header Bidding with GAM (DFP)** 
 
 * [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)
@@ -54,7 +53,7 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 **Mediation**
 
 * [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
-* [AdMob](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation)
+* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation)
 
 **Advanced Setup**
 
