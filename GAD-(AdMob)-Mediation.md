@@ -1,24 +1,24 @@
-To use **HyBid SDK** directly in AdMob Mediation you will need to integrate the Google Ads SDK and the HyBid SDK into your app.
+To use **HyBid SDK** directly in GAD (AdMob) Mediation you will need to integrate the Google Ads SDK and the HyBid SDK into your app.
 
-## Integrate AdMob SDK
+## Integrate GAD (AdMob) SDK
 
-To integrate AdMob SDK into your app you should follow the instructions in their [website](https://developers.google.com/admob/ios/quick-start).
+To integrate GAD (AdMob) SDK into your app you should follow the instructions in their [website](https://developers.google.com/admob/ios/quick-start).
 
 ## Integrate HyBid SDK
 
 To integrate the HyBid SDK follow the instruction in the [integration](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid) page.
 
-## Integrate The AdMob Adapter
+## Integrate The GAD (AdMob) Adapter
 
 There are 2 ways that you can install HyBid into your application;
 
 ### 1. Drag & Drop Adapter Files
 
-To use the AdMob Adapter in your project, head over to [Google Mobile Ads HyBid Adapters](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) repository and import all the adapter files to your project.
+To use the GAD (AdMob) Adapter in your project, head over to [Google Mobile Ads HyBid Adapters](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) repository and import all the adapter files to your project.
 
 ### Swift Integration
 
-To use the AdMob Adapter in your Swift project, ensure that you have a Bridging Header file in your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
+To use the GAD (AdMob) Adapter in your Swift project, ensure that you have a Bridging Header file in your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
 
 ### 2. Cocoapods
 
@@ -27,15 +27,15 @@ To use the AdMob Adapter in your Swift project, ensure that you have a Bridging 
 ## Demo App
 You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-gad-mediation-demo).
 
-## Set up the placements on AdMob Dashboard
+## Set up the placements on GAD (AdMob) Dashboard
 
-To set up the HyBid Adapters in the Admob mediation you need to follow a few steps. 
+To set up the HyBid Adapters in the GAD (AdMob) mediation you need to follow a few steps. 
 
 If you already have an app and ad units created then you can skip these steps.
 
 ### Create an App
 
-Create a new app in the AdMob Dashboard
+Create a new app in the GAD (AdMob) Dashboard
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-1.png)
 
@@ -53,7 +53,7 @@ Otherwise just enter the basic information on the dialog.
 
 Create a new ad unit and set up the format as **Banner**
 
-In AdMob, *Banner*, *Medium Rectangle* and *Leaderboard* are all considered Banners. Therefore you use the same type of ad unit for all of them and you specify the size on the app following the AdMob documentation instructions.
+In GAD (AdMob), *Banner*, *Medium Rectangle* and *Leaderboard* are all considered Banners. Therefore you use the same type of ad unit for all of them and you specify the size on the app following the GAD (AdMob) documentation instructions.
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-5.png)
 
@@ -81,7 +81,7 @@ Head over to the mediation section to set up the adapters for HyBid SDK.
 
 ### Create Mediation Group
 
-Create a mediation group for each placement format you want to use *PubNative AdMob adapter* in.
+Create a mediation group for each placement format you want to use *PubNative GAD (AdMob) adapter* in.
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-11.png)
 
@@ -95,9 +95,9 @@ On the Ad units section of the mediation group, click on the *Add ad units* butt
 
 ### Remove automatic eCPM (optional)
 
-If you want to guarantee that your adapters are going to be called before the AdMob network, you should remove the Real Time eCPM and set a price lower than the floor price of your adapters.
+If you want to guarantee that your adapters are going to be called before the GAD (AdMob) network, you should remove the Real Time eCPM and set a price lower than the floor price of your adapters.
 
-***This is not recommended since AdMob Network might have higher eCPMs in some cases***
+***This is not recommended since GAD (AdMob) Network might have higher eCPMs in some cases***
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-14.png)
 
@@ -121,11 +121,11 @@ On the parameter section, you should add the JSON you can find below the list of
 
 Insert for each format the following custom event names and params:
 
-* **Custom event for Leaderboard:** `HyBidAdMobMediationLeaderboardCustomEvent`
-* **Custom event for Banner:** `HyBidAdMobMediationBannerCustomEvent`
-* **Custom event for MRect:** `HyBidAdMobMediationMRectCustomEvent`
-* **Custom event for Interstitial:** `HyBidAdMobMediationInterstitialCustomEvent`
-* **Custom event for Rewarded:** `HyBidAdMobMediationRewardedCustomEvent`
+* **Custom event for Leaderboard:** `HyBidGADMediationLeaderboardCustomEvent`
+* **Custom event for Banner:** `HyBidGADMediationBannerCustomEvent`
+* **Custom event for MRect:** `HyBidGADMediationMRectCustomEvent`
+* **Custom event for Interstitial:** `HyBidGADMediationInterstitialCustomEvent`
+* **Custom event for Rewarded:** `HyBidGADMediationRewardedCustomEvent`
 
 Parameters to set up:
 
@@ -142,4 +142,4 @@ After setting up your ad sources, you should be able to see the waterfall order 
 
 ## Request Ads
 
-Ads should be requested using the regular AdMob process using the generated **Ad Unit IDs**. You can find the instructions in the AdMob [developers page](https://developers.google.com/admob/ios/banner).
+Ads should be requested using the regular GAD (AdMob) process using the generated **Ad Unit IDs**. You can find the instructions in the GAD (AdMob) [developers page](https://developers.google.com/admob/ios/banner).
