@@ -137,7 +137,7 @@ From the ad unit groups include the one that corresponds to the **Targeting Pres
 
 A **Targeting Preset** must be created for every **Ad unit** matching every *Key-Value** pairs you want to target from that unit.
 
-## Create Ad Creatives (setup Custom Events)
+## Create Ad Creatives (Setup Custom Events)
 
 The **Creatives** will be the items that define which adapter to use in the GAM (DFP) mediation to serve ads through **HyBid**. In the **Delivery** section of the si​de menu go to the Creatives section.
 
