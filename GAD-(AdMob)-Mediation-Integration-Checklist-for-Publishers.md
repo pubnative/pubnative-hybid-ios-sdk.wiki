@@ -8,8 +8,8 @@ All the following points must have been checked out to confirm a successful inte
 - [ ] Use the app token provided for the iOS integration. Note that **an iOS app token won't work on Android**.
 - [ ] Disable [test mode](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid#test-mode) once the app **is ready to go to production**.
 - [ ] Add [SKAdNetwork](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid#skadnetwork) support for apps that use **iOS 14 and above**.
-- [ ] Setup the line items in GAD (AdMob)'s waterfall according to the [documentation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation).
-- [ ] Check that the **custom event names and params match** the ones in the [mediation documentation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation#create-custom-event).
+- [ ] Setup the line items in GAD (AdMob)'s waterfall according to the [documentation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation).
+- [ ] Check that the **custom event names and params match** the ones in the [mediation documentation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation#create-custom-event).
 - [ ] Make sure that the **line items for HyBid adapter custom events are enabled**.
 
 ## Targeting (Has an impact on fill rate and bid prices)
