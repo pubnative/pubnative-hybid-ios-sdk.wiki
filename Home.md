@@ -53,7 +53,7 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 **Mediation**
 
 * [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
-* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation)
+* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
 
 **Advanced Setup**
 
