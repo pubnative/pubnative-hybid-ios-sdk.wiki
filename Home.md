@@ -27,7 +27,7 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 * [Migration to HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework)
 * [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
 * [Setup MoPub Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
-* [Setup GAM (DFP) Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)
+* [Setup GAM (DFP) Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-GAM-(DFP))
 
 **Displaying Ads with HyBid** 
 
