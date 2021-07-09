@@ -81,7 +81,7 @@ Head over to the mediation section to set up the adapters for HyBid SDK.
 
 ### Create Mediation Group
 
-Create a mediation group for each placement format you want to use *PubNative GAD (AdMob) adapter* in.
+Create a mediation group for each placement format you want to use *HyBid GAD (AdMob) adapter* in.
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-11.png)
 
@@ -107,7 +107,7 @@ If you want to guarantee that your adapters are going to be called before the GA
 
 To create the custom events for the adapters in the mediation group, head over to the *Ad Sources* section and click on the *Add Custom Event* button
 
-Choose a name for the custom event that easily identifies that it's a PubNative adapter.
+Choose a name for the custom event that easily identifies that it's a HyBid adapter.
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/AdMob-Mediation-16.png)
 
