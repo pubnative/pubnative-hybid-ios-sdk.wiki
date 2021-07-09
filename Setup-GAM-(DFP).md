@@ -169,6 +169,15 @@ After selection **Custom Event**, on the **Parameter** field you need to specify
 
 In the **Class Name** field add the full name of the HyBid Adapter class you will use. There's one for each format. In this sample, we'll use the one for 320x50 Banner.
 
+**For Google Mobile Ads SDK Pre `v:8.0.0`;**
+
+* HyBidDFPHeaderBiddingLeaderboardCustomEvent (728x90 Leaderboard)
+* HyBidDFPHeaderBiddingBannerCustomEvent (320x50 Banner)
+* HyBidDFPHeaderBiddingMRectCustomEvent (300x250 MRect)
+* HyBidDFPHeaderBiddingInterstitialCustomEvent (Interstitial)
+
+**For Google Mobile Ads SDK `v:8.0.0` and above;**
+
 * HyBidGAMHeaderBiddingLeaderboardCustomEvent (728x90 Leaderboard)
 * HyBidGAMHeaderBiddingBannerCustomEvent (320x50 Banner)
 * HyBidGAMHeaderBiddingMRectCustomEvent (300x250 MRect)
