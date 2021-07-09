@@ -31,7 +31,7 @@
 **Mediation**
 
 * [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
-* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation)
+* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
 
 **Advanced Setup**
 
