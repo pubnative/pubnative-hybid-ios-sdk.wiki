@@ -1,4 +1,4 @@
-In HyBid iOS SDK v:1.4.9 we have renamed Custom Event Adapters (MoPub Header Bidding, DFP Header Bidding and AdMob Mediation) in order to eliminate confusion and provide a clearer approach.
+In HyBid iOS SDK v:1.4.9 we have renamed Custom Event Adapters (MoPub Header Bidding, GAM (DFP) Header Bidding and GAD (AdMob) Mediation) in order to eliminate confusion and provide a clearer approach.
 
 ## What does it mean to you as a Publisher?
 
@@ -35,4 +35,4 @@ class HyBidMoPubBannerCustomEvent: HyBidMoPubHeaderBiddingBannerCustomEvent {
 @end
 ```
 
-2. Or you can edit all of your line items and rename the **class** information to use the newly named custom event adapters. You can refresh your memory on how to do that for the desired network: [MoPub Header Bidding](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub#create-order-and-line-items-in-mopub-dashboard), [DFP Header Bidding](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP#create-ad-creatives-setup-custom-events), [AdMob Mediation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AdMob-Mediation#create-custom-event)
+2. Or you can edit all of your line items and rename the **class** information to use the newly named custom event adapters. You can refresh your memory on how to do that for the desired network: [MoPub Header Bidding](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub#create-order-and-line-items-in-mopub-dashboard), [GAM (DFP) Header Bidding](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-GAM-(DFP)#create-ad-creatives-setup-custom-events), [GAD (AdMob) Mediation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation#create-custom-event)
