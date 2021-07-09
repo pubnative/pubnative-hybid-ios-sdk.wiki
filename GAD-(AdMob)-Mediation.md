@@ -121,6 +121,16 @@ On the parameter section, you should add the JSON you can find below the list of
 
 Insert for each format the following custom event names and params:
 
+**For Google Mobile Ads SDK Pre `v:8.0.0`;**
+
+* **Custom event for Leaderboard:** `HyBidAdMobMediationLeaderboardCustomEvent`
+* **Custom event for Banner:** `HyBidAdMobMediationBannerCustomEvent`
+* **Custom event for MRect:** `HyBidAdMobMediationMRectCustomEvent`
+* **Custom event for Interstitial:** `HyBidAdMobMediationInterstitialCustomEvent`
+* **Custom event for Rewarded:** `HyBidAdMobMediationRewardedCustomEvent`
+
+**For Google Mobile Ads SDK `v:8.0.0` and above;**
+
 * **Custom event for Leaderboard:** `HyBidGADMediationLeaderboardCustomEvent`
 * **Custom event for Banner:** `HyBidGADMediationBannerCustomEvent`
 * **Custom event for MRect:** `HyBidGADMediationMRectCustomEvent`
