@@ -1,66 +1,66 @@
-Leaderboard Ads will be rendered using **DFPBannerView** through the **`HyBidDFPHeaderBiddingLeaderboardCustomEvent`** adapter.
+Leaderboard Ads will be rendered using **GAMBannerView** through the **`HyBidGAMHeaderBiddingLeaderboardCustomEvent`** adapter.
 
 ## Requirements
 
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
-* **`DFP Ad Unit ID`** for the **Ad Placement** that you want to request.
+* **`GAM (DFP) Ad Unit ID`** for the **Ad Placement** that you want to request.
 
 ## Demo App
 You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-gam-header-bidding-demo).
 
-## Create a DFPBannerView
+## Create a GAMBannerView
 
-1. Declare a **`DFPBannerView *dfpLeaderboard`** property.
+1. Declare a **`GAMBannerView *gamLeaderboard`** property.
 
 **Swift:**
 ```swift
-var dfpLeaderboard: DFPBannerView!
+var gamLeaderboard: GAMBannerView!
 ```
 
 **Objective-C:**
 ```objective-c
-@property (nonatomic, strong) DFPBannerView *dfpLeaderboard;
+@property (nonatomic, strong) GAMBannerView *gamLeaderboard;
 ```
 
-2. Instantiate the property that you have declared, and also set your **`DFP Ad Unit ID`**.
+2. Instantiate the property that you have declared, and also set your **`GAM (DFP) Ad Unit ID`**.
 
 **Swift:**
 ```swift
-self.dfpLeaderboard = DFPBannerView(adSize: kGADAdSizeLeaderboard)
-self.dfpLeaderboard.adUnitID = <YOUR DFP AD UNIT ID HERE>
+self.gamLeaderboard = GAMBannerView(adSize: kGADAdSizeLeaderboard)
+self.gamLeaderboard.adUnitID = <YOUR GAM (DFP) AD UNIT ID HERE>
 ```
 
 **Objective-C:**
 ```objective-c
-self.dfpLeaderboard = [[DFPBannerView alloc] initWithAdSize:kGADAdSizeLeaderboard];
-self.dfpLeaderboard.adUnitID = <YOUR DFP AD UNIT ID HERE>;
+self.gamLeaderboard = [[GAMBannerView alloc] initWithAdSize:kGADAdSizeLeaderboard];
+self.gamLeaderboard.adUnitID = <YOUR GAM (DFP) AD UNIT ID HERE>;
 ```
 
-3. Register your view controller as the **`dfpLeaderboard`**'s delegate (**`GADBannerViewDelegate`**).
+3. Register your view controller as the **`gamLeaderboard`**'s delegate (**`GADBannerViewDelegate`**).
 
 **Swift:**
 ```swift
-self.dfpLeaderboard.delegate = self
+self.gamLeaderboard.delegate = self
 ```
 
 **Objective-C:**
 ```objective-c
-self.dfpLeaderboard.delegate = self;
+self.gamLeaderboard.delegate = self;
 ```
 
-4. Register your view controller as the **`dfpLeaderboard`**'s `rootViewController`.
+4. Register your view controller as the **`gamLeaderboard`**'s `rootViewController`.
 
 **Swift:**
 ```swift
-self.dfpLeaderboard.rootViewController = self
+self.gamLeaderboard.rootViewController = self
 ```
 
 **Objective-C:**
 ```objective-c
-self.dfpLeaderboard.rootViewController = self;
+self.gamLeaderboard.rootViewController = self;
 ```
 
-For more information about DFP Leaderboard integration, you can refer to the [DFP Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
+For more information about GAM (DFP) Leaderboard integration, you can refer to the [GAM (DFP) Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
 
 ## Create HyBid Ad Request
 
@@ -103,9 +103,9 @@ self.leaderboardAdRequest.adSize = HyBidAdSize.SIZE_728x90;
 [self.leaderboardAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
 
-## Request Ad from DFP
+## Request Ad from GAM (DFP)
 
-After the ad is successfully received from PubNative, the request should be made to DFP with some parameters that will help the ad be chosen properly in the DFP waterfall.
+After the ad is successfully received from PubNative, the request should be made to GAM (DFP) with some parameters that will help the ad be chosen properly in the GAM (DFP) waterfall.
 
 The **`HyBidHeaderBiddingUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
@@ -121,9 +121,9 @@ extension ViewController : HyBidAdRequestDelegate
     func request(_ request: HyBidAdRequest!, didLoadWith ad: HyBidAd!)
     {
         print("Request loaded with ad: \(ad)")
-        let request = DFPRequest()
+        let request = GAMRequest()
         request.customTargeting = HyBidHeaderBiddingUtils.createHeaderBiddingKeywordsDictionary(with: ad, with: TWO_DECIMAL_PLACES)
-        self.dfpLeaderboard.load(request)
+        self.gamLeaderboard.load(request)
     }
     
     func request(_ request: HyBidAdRequest!, didFailWithError error: Error!)
@@ -148,9 +148,9 @@ extension ViewController : HyBidAdRequestDelegate
     NSLog(@"Request loaded with ad: %@",ad);
     
     if (request == self.leaderboardAdRequest) {
-        DFPRequest *request = [DFPRequest request];
+        GAMRequest *request = [GAMRequest request];
         request.customTargeting = [HyBidHeaderBiddingUtils createHeaderBiddingKeywordsDictionaryWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES];
-        [self.dfpLeaderboard loadRequest:request];
+        [self.gamLeaderboard loadRequest:request];
     }
 }
 
@@ -160,7 +160,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to DFP, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidDFPHeaderBiddingLeaderboardCustomEvent`** adapter will be called to render the ad.
+After making this request to GAM (DFP), it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidGAMHeaderBiddingLeaderboardCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Setup DFP](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-DFP)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)**
