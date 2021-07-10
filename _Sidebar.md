@@ -23,7 +23,7 @@
 
 **Displaying Ads with Header Bidding with GAM (DFP)** 
 
-* [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Leaderboard-Ads)
+* [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Interstitial-Ads)
