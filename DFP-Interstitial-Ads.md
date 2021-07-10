@@ -178,4 +178,4 @@ extension ViewController : GADInterstitialDelegate
 }
 ```
 ***
-**[<- MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-MRect-Ads)**
+**[<- MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-MRect-Ads)**
