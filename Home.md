@@ -46,7 +46,7 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 **Displaying Ads with Header Bidding with GAM (DFP)** 
 
 * [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Leaderboard-Ads)
-* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Banner-Ads)
+* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Banner-Ads)
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/DFP-Interstitial-Ads)
 
