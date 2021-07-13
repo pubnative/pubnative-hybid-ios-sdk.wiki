@@ -178,10 +178,10 @@ In the **Class Name** field add the full name of the HyBid Adapter class you wil
 
 **For Google Mobile Ads SDK `v:8.0.0` and above;**
 
-* HyBidGAMHeaderBiddingLeaderboardCustomEvent (728x90 Leaderboard)
-* HyBidGAMHeaderBiddingBannerCustomEvent (320x50 Banner)
-* HyBidGAMHeaderBiddingMRectCustomEvent (300x250 MRect)
-* HyBidGAMHeaderBiddingInterstitialCustomEvent (Interstitial)
+* HyBidGAMLeaderboardCustomEvent (728x90 Leaderboard)
+* HyBidGAMBannerCustomEvent (320x50 Banner)
+* HyBidGAMMRectCustomEvent (300x250 MRect)
+* HyBidGAMInterstitialCustomEvent (Interstitial)
 
 ![](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/DFP_21.png)
 
