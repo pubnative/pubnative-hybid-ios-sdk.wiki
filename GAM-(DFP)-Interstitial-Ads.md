@@ -114,7 +114,6 @@ extension ViewController : HyBidAdRequestDelegate
 
 **Objective-C:**
 ```objective-c
-
 #pragma mark - HyBidAdRequestDelegate
 
 - (void)requestDidStart:(HyBidAdRequest *)request {
