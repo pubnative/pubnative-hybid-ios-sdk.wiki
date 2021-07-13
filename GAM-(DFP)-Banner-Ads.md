@@ -1,4 +1,4 @@
-Banner Ads will be rendered using **GAMBannerView** through the **`HyBidGAMHeaderBiddingBannerCustomEvent`** adapter.
+Banner Ads will be rendered using **GAMBannerView** through the **`HyBidGAMBannerCustomEvent`** adapter.
 
 ## Requirements
 
@@ -160,7 +160,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to GAM (DFP), it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidGAMHeaderBiddingBannerCustomEvent`** adapter will be called to render the ad.
+After making this request to GAM (DFP), it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidGAMBannerCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Leaderboard-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-MRect-Ads)**
