@@ -131,11 +131,11 @@ Insert for each format the following custom event names and params:
 
 **For Google Mobile Ads SDK `v:8.0.0` and above;**
 
-* **Custom event for Leaderboard:** `HyBidGADMediationLeaderboardCustomEvent`
-* **Custom event for Banner:** `HyBidGADMediationBannerCustomEvent`
-* **Custom event for MRect:** `HyBidGADMediationMRectCustomEvent`
-* **Custom event for Interstitial:** `HyBidGADMediationInterstitialCustomEvent`
-* **Custom event for Rewarded:** `HyBidGADMediationRewardedCustomEvent`
+* **Custom event for Leaderboard:** `HyBidGADLeaderboardCustomEvent`
+* **Custom event for Banner:** `HyBidGADBannerCustomEvent`
+* **Custom event for MRect:** `HyBidGADMRectCustomEvent`
+* **Custom event for Interstitial:** `HyBidGADInterstitialCustomEvent`
+* **Custom event for Rewarded:** `HyBidGADRewardedCustomEvent`
 
 Parameters to set up:
 
