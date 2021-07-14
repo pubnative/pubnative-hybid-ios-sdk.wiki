@@ -152,9 +152,9 @@ If the ad is ready to be shown, call **`presentFromRootViewController:`** on the
 **Swift:**
 ```swift
 do {
-     try interstitialAd?.canPresent(fromRootViewController: self)
-     if interstitialAd != nil {
-      	interstitialAd?.present(fromRootViewController: self)
+     try gamInterstitial?.canPresent(fromRootViewController: self)
+     if gamInterstitial != nil {
+      	gamInterstitial?.present(fromRootViewController: self)
      } else {
          print("Ad wasn't ready")
      }
