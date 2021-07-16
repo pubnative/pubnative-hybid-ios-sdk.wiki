@@ -78,11 +78,7 @@ Before making any requests, you must initialise HyBid iOS SDK by calling **`init
 func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
 //...
 //....
-    HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (success) in
-                if (success) {
-                    print("HyBid Successfully Initialized")
-                }
-            }
+    HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>", completion: nil)
 //...
 //....      
     return true
@@ -94,11 +90,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
 //...
 //....
-    [HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
-           if (success) {
-               NSLog(@"HyBid initialisation completed");
-           }
-       }];
+    [HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:nil];
 //...
 //....
     return YES;
@@ -234,22 +226,12 @@ If you want to set a different HyBidLogLevel in your app, the best place is to d
 
 **Swift:**
 ```swift
-HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (success) in
-            if (success) {
-                HyBidLogger.setLogLevel(HyBidLogLevelDebug)
-                print("HyBid Successfully Initialized")
-            }
-        }
+HyBidLogger.setLogLevel(HyBidLogLevelDebug)
 ```
 
 **Objective-C:**
 ```objective-c
- [HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
-        if (success) {
-            [HyBidLogger setLogLevel:HyBidLogLevelDebug];
-            NSLog(@"HyBid initialisation completed");
-        }
-    }];
+HyBidLogger setLogLevel:HyBidLogLevelDebug];
 ```
 
 ## SKAdNetwork
