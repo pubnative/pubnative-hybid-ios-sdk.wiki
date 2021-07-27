@@ -46,6 +46,7 @@ In the **class** field add the full name of the HyBid Adapter class you will use
 * `HyBidMoPubHeaderBiddingBannerCustomEvent` (320x50 Banner)
 * `HyBidMoPubHeaderBiddingMRectCustomEvent` (300x250 MRect)
 * `HyBidMoPubHeaderBiddingInterstitialCustomEvent` (Interstitial)
+* `HyBidMoPubHeaderBiddingRewardedCustomEvent` (Rewarded)
 
 Finally, on the **Data** field, you need to specify which PubNative Ad Zone ID corresponds to this Line Item. This is needed so the adapter knows how to get the ad from the HyBid SDK Ad Cache. Please add the following JSON to the field:
 
