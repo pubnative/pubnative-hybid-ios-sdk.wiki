@@ -215,23 +215,23 @@ targeting.gender = "<GENDER>";     // "f" for female, "m" for male
 
 ## Logging
 
-You can control the level of log that you want to see in your console. As default **`HyBidLogger`** is set to **`HyBidLogLevelDebug`**. There are 5 HyBidLogLevels;
+You can control the level of log that you want to see in your console. As default **`HyBidLogger`** is set to **`HyBidLogLevelInfo`**. There are 5 HyBidLogLevels;
 - HyBidLogLevelNone
 - HyBidLogLevelError
 - HyBidLogLevelWarning
 - HyBidLogLevelInfo
 - HyBidLogLevelDebug
 
-If you want to set a different HyBidLogLevel in your app, the best place is to do it in the HyBid initialization part.
+If you want to set a different HyBidLogLevel in your app, the best place is to do before the HyBid initialization part.
 
 **Swift:**
 ```swift
-HyBidLogger.setLogLevel(HyBidLogLevelDebug)
+HyBidLogger.setLogLevel(HyBidLogLevelInfo)
 ```
 
 **Objective-C:**
 ```objective-c
-HyBidLogger setLogLevel:HyBidLogLevelDebug];
+HyBidLogger setLogLevel:HyBidLogLevelInfo];
 ```
 
 ## SKAdNetwork
