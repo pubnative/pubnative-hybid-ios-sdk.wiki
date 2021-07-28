@@ -222,7 +222,7 @@ You can control the level of log that you want to see in your console. As defaul
 - HyBidLogLevelInfo
 - HyBidLogLevelDebug
 
-If you want to set a different HyBidLogLevel in your app, the best place is to do before the HyBid initialization part.
+If you want to set a different `HyBidLogLevel` in your app, the best place to do it, is before the HyBid initialization part.
 
 **Swift:**
 ```swift
