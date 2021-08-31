@@ -15,20 +15,20 @@ import HyBid
 ```
 
 ### Setting the consent
-To set the U.S. Privacy String use `setIABUSPrivacyString` method, e.g.
+To set the U.S. Privacy String use `setIABUSPrivacyString` method,
 
 **Swift:**
 ```swift
-HyBidUserDataManager.sharedInstance().setIABUSPrivacyString("1YYN")
+HyBidUserDataManager.sharedInstance().setIABUSPrivacyString("<US_PRIVACY_STRING>")
 ```
 
 **Objective-C:**
 ```objective-c
-[[HyBidUserDataManager sharedInstance] setIABUSPrivacyString:@"1YYN"];
+[[HyBidUserDataManager sharedInstance] setIABUSPrivacyString:@"<US_PRIVACY_STRING>"];
 ```
 
 ### Getting the consent
-To read the stored value, use `getIABUSPrivacyString` method, e.g.
+To read the stored value, use `getIABUSPrivacyString` method,
 
 **Swift:**
 ```swift
@@ -53,7 +53,7 @@ HyBidUserDataManager.sharedInstance().isCCPAOptOut()
 ```
 
 ### Clearing consent value
-To remove the stored value, use `removeIABUSPrivacyString` method, e.g.
+To remove the stored value, use `removeIABUSPrivacyString` method,
 
 **Swift:**
 ```swift
