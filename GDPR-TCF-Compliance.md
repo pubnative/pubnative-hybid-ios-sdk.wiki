@@ -47,7 +47,7 @@ let storedGDPRConsentString = HyBidUserDataManager.sharedInstance().getIABGDPRCo
 
 **Objective-C:**
 ```objective-c
-NSString * storedGDPRConsentString = [[HyBidUserDataManager sharedInstance] getIABGDPRConsentString];
+NSString *storedGDPRConsentString = [[HyBidUserDataManager sharedInstance] getIABGDPRConsentString];
 ```
 
 ### Clearing consent value
