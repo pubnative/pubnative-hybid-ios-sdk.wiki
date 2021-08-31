@@ -57,7 +57,8 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 
 **Advanced Setup**
 
-* [GDPR](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GDPR)
+* [GDPR TCF](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GDPR-TCF-Compliance)
+* [GDPR (Deprecated)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GDPR-(Deprecated))
 * [CCPA](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/CCPA-Compliance)
 
 **Integration Checklists for Publishers**
