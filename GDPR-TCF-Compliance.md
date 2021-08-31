@@ -29,7 +29,7 @@ To set the GDPR consent string use `setIABGDPRConsentString` method:
 
 **Swift:**
 ```swift
-HyBidUserDataManager.sharedInstance(). setIABGDPRConsentString("<GDPR_CONSENT_STRING>")
+HyBidUserDataManager.sharedInstance().setIABGDPRConsentString("<GDPR_CONSENT_STRING>")
 ```
 
 **Objective-C:**
