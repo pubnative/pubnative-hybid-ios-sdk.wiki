@@ -96,7 +96,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 //....
     [[HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
            if (success) {
-               NSLog(@"yBid iOS SDK successfully initialized!");
+               NSLog(@"HyBid iOS SDK successfully initialized!");
            }
        }];
 //...
