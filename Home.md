@@ -12,7 +12,7 @@ Get access to ***the exchange bidding*** in ***the multimedia super auction*** o
 
 ## Supported Versions
 At the moment, this project is supporting the versions down below:
-* **MoPub:** ~> 5.17.0
+* **MoPub:** ~> 5.18.0
 * **Google Mobile Ads:** ~> 8.0
 * **iOS:** 9.0 and up.
 
