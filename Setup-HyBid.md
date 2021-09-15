@@ -16,26 +16,26 @@ There are 2 ways that you can install HyBid into your application;
 * If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`. **This will get you the full featured HyBid iOS SDK.**
 
 ```ruby
-pod 'HyBid', '2.6.2'
+pod 'HyBid', '2.6.3'
 ```
 
 * However, if you want a specific feature / some features from the HyBid iOS SDK, now you can get them by installing the desired module(s). Down below you'll find a list to the available modules. You can install as little as one module, or multiple modules based on your application's need by adding them to your `Podfile`.
 
 **For Banner Ads** 
 ```ruby
-pod `HyBid/Banner`, '2.6.2'
+pod `HyBid/Banner`, '2.6.3'
 ```
 **For Fullscreen / Interstitial Ads**
 ```ruby
-pod `HyBid/FullScreen`, '2.6.2'
+pod `HyBid/FullScreen`, '2.6.3'
 ```
 **For Rewarded Video Ads** 
 ```ruby
-pod `HyBid/RewardedVideo`, '2.6.2'
+pod `HyBid/RewardedVideo`, '2.6.3'
 ```
 **For Native Ads** 
 ```ruby
-pod `HyBid/Native`, '2.6.2'
+pod `HyBid/Native`, '2.6.3'
 ```
 
 **NOTE:** _If you already have the previous versions of HyBid iOS SDK in your project and you are updating to the `HyBid.xcframework`, you need to remove the **Run Script** under **Build Phases**. You don't need that anymore._
@@ -78,11 +78,7 @@ Before making any requests, you must initialise HyBid iOS SDK by calling **`init
 func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
 //...
 //....
-    HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>") { (success) in
-                if (success) {
-                    print("HyBid iOS SDK successfully initialized!")
-                }
-            }
+    HyBid.initWithAppToken("<YOUR_APP_TOKEN_HERE>", completion: nil)
 //...
 //....      
     return true
@@ -94,11 +90,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
 //...
 //....
-    [[HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:^(BOOL success) {
-           if (success) {
-               NSLog(@"HyBid iOS SDK successfully initialized!");
-           }
-       }];
+    [HyBid initWithAppToken:@"<YOUR_APP_TOKEN_HERE>" completion:nil];
 //...
 //....
     return YES;
