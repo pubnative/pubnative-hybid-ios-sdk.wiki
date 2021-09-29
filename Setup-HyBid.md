@@ -238,8 +238,6 @@ HyBidLogger setLogLevel:HyBidLogLevelInfo];
 
 **`SKAdNetwork`** is an attribution solution introduced by Apple. It validates advertiser-driven app installations without disclosing user-level data. With the iOS 14 update, the utilization of **`SKAdNetwork`** framework will become more important since IDFA (Apple’s Identifier for Advertiser) is going to be opted-out by default.
 
-The 'opted-out by default' setup was originally planned to happen with the release of iOS 14, but has been delayed to early next year. To prepare the change in time, we suggest you to already start adding support for **`SKAdNetwork`**.
-
 To comply with SKAdNetwork standards, add PubNative’s network ID and the additional IDs from [this list](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/SKAdNetwork-IDs) with the key **`SKAdNetworkIdentifier`** as a list to your App's **`Info.plist`** under the key **`SKAdNetworkItems`**.
 
 PubNative's SKAdNetwork ID is: **`tl55sbb4fm.skadnetwork`**
