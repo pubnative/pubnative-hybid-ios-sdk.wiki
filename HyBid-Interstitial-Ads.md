@@ -129,6 +129,7 @@ Once the ad is loaded successfully from the server, the **`HyBidInterstitialAd`*
 The Interstitial can display two kinds of ads: HTML and Video. All ads are considered not skippable unless the advertiser defines a position from which the ad can be skipped.
 
 On HyBid you can set manually a minimum amount of seconds until the ad can be skipped.
+
 **Swift:**
 ```swift
 self.interstitialAd.setSkipOffset(10) //10 seconds
