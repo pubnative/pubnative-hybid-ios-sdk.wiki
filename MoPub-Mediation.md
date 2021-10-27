@@ -132,3 +132,6 @@ Set up the proper floor eCPM and make sure the network is enabled for all the re
 ## Request ads
 
 Ads should be requested using the regular MoPub process using the generated **Ad Unit Ids**. You can find the instructions in the MoPub [developers page](https://developers.mopub.com/docs/ios/banner/).
+
+## Initialization
+**Please note**: to complete implementation, the HyBid SDK needs to be initialized. Follow the HyBid integration guide and complete [this step](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#sdk-initialisation). 
