@@ -153,3 +153,6 @@ After setting up your ad sources, you should be able to see the waterfall order 
 ## Request Ads
 
 Ads should be requested using the regular GAD (AdMob) process using the generated **Ad Unit IDs**. You can find the instructions in the GAD (AdMob) [developers page](https://developers.google.com/admob/ios/banner).
+
+## Initialization
+**Please note**: to complete implementation, the HyBid SDK needs to be initialized. Follow the HyBid integration guide and complete [this step](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid#initialise-sdk). 
