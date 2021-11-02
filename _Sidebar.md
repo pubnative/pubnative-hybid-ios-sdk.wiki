@@ -32,7 +32,7 @@
 
 * [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
 * [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
-* [Google Ads Manager](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Google-Ads-Manager-Mediation)
+* [Google Ads Manager](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Google-Ads-Manager-(GAM)-Mediation)
 
 **Advanced Setup**
 
