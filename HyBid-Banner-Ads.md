@@ -156,7 +156,7 @@ func isAutoCacheOnLoad(_ isAutoCacheOnLoad: Bool)
 - (void)setIsAutoCacheOnLoad:(BOOL)isAutoCacheOnLoad;
 ```
 
-in the `HyBidAdView` can be used. When an ad request happens 
+in the `HyBidAdView` can be used. It is enabled by default. 
 
 **Swift:**
 ```swift
