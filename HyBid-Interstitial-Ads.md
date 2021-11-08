@@ -170,7 +170,7 @@ HyBidInterstitialAd *interstitialAd = [[HyBidInterstitialAd alloc] initWithZoneI
 [interstitialAd setIsAutoCacheOnLoad: NO];
 ```
 
-Once the ad has finished loading, the prepare function can be used to force a creative cache. This will ensure that the interstitial renders faster, thus creating a smoother user experience.
+Once the ad has finished loading, the `prepare` function can be used to force a creative cache. This will ensure that the interstitial renders faster, thus creating a smoother user experience.
 
 **Swift:**
 ```swift
@@ -186,7 +186,7 @@ func interstitialDidLoad() {
 }
 ```
 
-You can use the `show` function as usual to render the ad. Even if prepare is not called, the rendering will work as well but the user might notice a small delay for video ads.
+You can use the `show` function as usual to render the ad. Even if `prepare` is not called, the rendering will work as well but the user might notice a small delay for video ads.
 
 ***
 **[<- Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Rewarded Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Rewarded-Ads)**
