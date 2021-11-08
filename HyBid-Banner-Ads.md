@@ -144,7 +144,7 @@ Once the ad is loaded successfully from the server, the **`HyBidAdView`** will r
 
 In some integration scenarios like in-app bidding, pre-caching the ad assets is not needed since there’s no guarantee that the ad will end up being displayed. For this reason the HyBid SDK provides controls to disable ad caching. This will allow you to access properties like the bid price right after the ad server has responded with a creative.
 
-To disable the ad caching, the function
+To disable the ad caching, the function:
 
 **Swift:**
 ```swift
@@ -170,7 +170,7 @@ HyBidAdView *bannerAdView = [[HyBidAdView alloc] initWithSize:HyBidAdSize.SIZE_3
 [bannerAdView setIsAutoCacheOnLoad:NO];
 ```
 
-Once the ad has finished loading, the prepare function can be used to force a creative cache. This will ensure that the interstitial renders faster, thus creating a smoother user experience.
+Once the ad has finished loading, the `prepare` function can be used to force a creative cache. This will ensure that the interstitial renders faster, thus creating a smoother user experience.
 
 **Swift:**
 ```swift
@@ -186,7 +186,7 @@ func adViewDidLoad(_ adView: HyBidAdView!) {
 }
 ```
 
-You can use the show function as usual to render the ad. Even if prepare is not called, the rendering will work as well but the user might notice a small delay for video ads.
+You can use the `show` function as usual to render the ad. Even if `prepare` is not called, the rendering will work as well but the user might notice a small delay for video ads.
 
 ***
 **[<- Native Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Native-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)**
