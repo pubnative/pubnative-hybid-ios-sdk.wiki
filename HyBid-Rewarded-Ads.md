@@ -134,5 +134,55 @@ Once the ad is loaded successfully from the server, the **`HyBidRewardedAd`** wi
 
 **`rewardedDidTrackClick`**, **`rewardedDidTrackImpression`** **`rewardedDidDismiss`** and just notify of clicks, impressions and dismissal of the Rewarded Ad. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
 
+## Disable asset caching
+
+In some integration scenarios like in-app bidding, pre-caching the ad assets is not needed since there’s no guarantee that the ad will end up being displayed. For this reason the HyBid SDK provides controls to disable ad caching. This will allow you to access properties like the bid price right after the ad server has responded with a creative.
+
+To disable the ad caching, the function
+
+**Swift:**
+```swift
+func isAutoCacheOnLoad(_ isAutoCacheOnLoad: Bool)
+```
+
+**Objective-C:**
+```objective-c
+- (void)setIsAutoCacheOnLoad:(BOOL)isAutoCacheOnLoad;
+```
+
+in the `HyBidRewardedAd` can be used. It is enabled by default.
+
+**Swift:**
+```swift
+var rewardedAd = HyBidRewardedAd(zoneID: "<YOUR AD ZONE ID HERE>
+", andWith: self)
+self.rewardedAd?.isAutoCacheOnLoad = false
+```
+
+**Objective-C:**
+```objective-c
+HyBidRewardedAd *rewardedAd = [[HyBidRewardedAd alloc] initWithZoneID:@”<YOUR AD ZONE ID HERE>” andWithDelegate:self];
+[rewardedAd setIsAutoCacheOnLoad: NO];
+```
+
+Once the ad has finished loading, the prepare function can be used to force a creative cache. This will ensure that the rewarded renders faster, thus creating a smoother user experience.
+
+**Swift:**
+```swift
+func rewardedDidLoad() {
+    self.rewardedAd.prepare()
+}
+```
+
+**Objective-C:**
+```objective-c
+- (void)rewardedDidLoad {
+    [self.rewardedAd prepare];
+}
+```
+
+You can use the show function as usual to render the ad. Even if prepare is not called, the rendering will work as well but the user might notice a small delay for video ads.
+
+
 ***
 **[<- Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)**
