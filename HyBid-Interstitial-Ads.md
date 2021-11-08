@@ -130,12 +130,14 @@ The Interstitial can display two kinds of ads: HTML and Video. On `HyBidIntersti
 
 **Swift:**
 ```swift
-self.interstitialAd.setSkipOffset(10) //10 seconds
+self.interstitialAd.setHTMLSkipOffset(2) //2 seconds
+self.interstitialAd.setVideoSkipOffset(5) //5 seconds
 ```
 
 **Objective-C:**
 ```objective-c
-[self.interstitialAd setSkipOffset:10]; //10 seconds
+[self.interstitialAd setHTMLSkipOffset:2]; //2 seconds
+[self.interstitialAd setVideoSkipOffset:5]; //5 seconds
 ```
 
 ***
