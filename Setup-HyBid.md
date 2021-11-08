@@ -166,14 +166,27 @@ Keep in mind that if location tracking is disabled, anything you set in here wil
 
 You can define manually a global minimum amount of seconds until the ad can be skipped for HTML and Video Interstitials.
 
+**For HTML Interstitials;**
+
 **Swift:**
 ```swift
-HyBid.setInterstitialSkipOffset(10) //10 seconds
+HyBid.setHTMLInterstitialSkipOffset(2) //2 seconds
 ```
 
 **Objective-C:**
 ```objective-c
-[HyBid setInterstitialSkipOffset:10]; //10 seconds
+[HyBid setHTMLInterstitialSkipOffset:2]; //2 seconds
+```
+**For Video Interstitials;**
+
+**Swift:**
+```swift
+HyBid.setVideoInterstitialSkipOffset(5) //5 seconds
+```
+
+**Objective-C:**
+```objective-c
+[HyBid setVideoInterstitialSkipOffset:5]; //5 seconds
 ```
 
 ### Automatically close Video Interstitial
