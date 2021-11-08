@@ -140,9 +140,6 @@ self.interstitialAd.setVideoSkipOffset(5) //5 seconds
 [self.interstitialAd setVideoSkipOffset:5]; //5 seconds
 ```
 
-***
-**[<- Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Rewarded Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Rewarded-Ads)**
-
 ## Disable Asset Caching
 
 In some integration scenarios like in-app bidding, pre-caching the ad assets is not needed since there’s no guarantee that the ad will end up being displayed. For this reason the HyBid SDK provides controls to disable ad caching. This will allow you to access properties like the bid price right after the ad server has responded with a creative.
@@ -159,7 +156,7 @@ func isAutoCacheOnLoad(_ isAutoCacheOnLoad: Bool)
 - (void)setIsAutoCacheOnLoad:(BOOL)isAutoCacheOnLoad;
 ```
 
-in the HyBidInterstitialAd can be used. It is enabled by default.
+in the `HyBidInterstitialAd` can be used. It is enabled by default.
 
 **Swift:**
 ```swift
@@ -190,3 +187,6 @@ func interstitialDidLoad() {
 ```
 
 You can use the show function as usual to render the ad. Even if prepare is not called, the rendering will work as well but the user might notice a small delay for video ads.
+
+***
+**[<- Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Rewarded Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Rewarded-Ads)**
