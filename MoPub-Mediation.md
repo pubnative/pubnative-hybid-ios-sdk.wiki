@@ -114,8 +114,8 @@ Parameters to set up:
 
 ``` Json
 {
-    "pn_app_token": "<YOUR PUBNATIVE APP TOKEN>",
-    "pn_zone_id": "<YOUR PLACEMENT ZONE ID>"
+    "pn_app_token": "YOUR PUBNATIVE APP TOKEN",
+    "pn_zone_id": "YOUR PLACEMENT ZONE ID"
 }
 ```
 
