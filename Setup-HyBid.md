@@ -188,6 +188,23 @@ HyBid.setVideoInterstitialSkipOffset(5) //5 seconds
 ```objective-c
 [HyBid setVideoInterstitialSkipOffset:5]; //5 seconds
 ```
+### Custom Click Behavior
+
+As a publisher, you have the option to set the click behavior in fullscreen ads. There are 2 options:
+
+- **`HB_CREATIVE`:** The entire creative is clickable
+
+- **`HB_ACTION_BUTTON`:** The creative is not clickable. Only the action button in bottom right is right is clickable
+
+**Swift:**
+```swift
+HyBid.setInterstitialActionBehaviour(HB_CREATIVE)
+```
+
+**Objective-C:**
+```objective-c
+[HyBid setInterstitialActionBehaviour:HB_CREATIVE];
+```
 
 ### Automatically close Video Interstitial
 
