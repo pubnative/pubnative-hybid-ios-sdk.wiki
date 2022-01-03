@@ -56,6 +56,15 @@ To use the Adapters in your Swift project, ensure that you have a Bridging Heade
 
 * If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repositories for a detailed integration guide for [MoPub HyBid](https://github.com/pubnative/mopub-hybid-adapters-ios) and [Google Mobile Ads HyBid](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) adapters.
 
+## SKAdNetwork Support
+
+**`SKAdNetwork`** is an attribution solution introduced by Apple. It validates advertiser-driven app installations without disclosing user-level data. Starting with the iOS 14, the utilization of **`SKAdNetwork`** framework will become more important since IDFA (Apple’s Identifier for Advertiser) is going to be opted-out by default.
+
+To comply with SKAdNetwork standards, 
+
+1. Control-click or Right-click a property list (Info.plist) in the Project navigator, then choose Open As > Source Code from the pop-up menu
+2. Add a **`SKAdNetworkItems`** key with **`SKAdNetworkIdentifier`** values to your `Info.plist`, by using [this code](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/SKAdNetwork-IDs).
+
 
 ## Initialise SDK
 
@@ -262,24 +271,6 @@ HyBidLogger.setLogLevel(HyBidLogLevelInfo)
 **Objective-C:**
 ```objective-c
 HyBidLogger setLogLevel:HyBidLogLevelInfo];
-```
-
-## SKAdNetwork
-
-**`SKAdNetwork`** is an attribution solution introduced by Apple. It validates advertiser-driven app installations without disclosing user-level data. With the iOS 14 update, the utilization of **`SKAdNetwork`** framework will become more important since IDFA (Apple’s Identifier for Advertiser) is going to be opted-out by default.
-
-To comply with SKAdNetwork standards, add PubNative’s network ID and the additional IDs from [this list](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/SKAdNetwork-IDs) with the key **`SKAdNetworkIdentifier`** as a list to your App's **`Info.plist`** under the key **`SKAdNetworkItems`**.
-
-PubNative's SKAdNetwork ID is: **`tl55sbb4fm.skadnetwork`**
-
-```xml
-<key>SKAdNetworkItems</key>
-<array>
-	<dict>
-		<key>SKAdNetworkIdentifier</key>
-		<string>tl55sbb4fm.skadnetwork</string>
-	</dict>
-</array>
 ```
 
 ***
