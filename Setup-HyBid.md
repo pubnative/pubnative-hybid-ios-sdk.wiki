@@ -273,5 +273,19 @@ HyBidLogger.setLogLevel(HyBidLogLevelInfo)
 HyBidLogger setLogLevel:HyBidLogLevelInfo];
 ```
 
+## Set AppStore ID
+
+This is required if your app supports iOS 14+.
+
+**Swift:**
+```swift
+ HyBid.setAppStoreAppID("NUMERIC_APPSTORE_ID_HERE")
+```
+
+**Objective-C:**
+```objective-c
+[HyBid setAppStoreAppID:@"NUMERIC_APPSTORE_ID_HERE"];
+```
+
 ***
 **[<- Home](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Setup MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Setup GAM (DFP)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-GAM-(DFP))**
