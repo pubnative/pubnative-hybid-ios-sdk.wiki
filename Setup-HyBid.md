@@ -62,7 +62,7 @@ To use the Adapters in your Swift project, ensure that you have a Bridging Heade
 
 To comply with `SKAdNetwork` standards, 
 
-1. Control-click or Right-click a property list (Info.plist) in the Project navigator, then choose Open As > Source Code from the pop-up menu
+1. Control-click or Right-click a property list (`Info.plist`) in the Project navigator, then choose Open As > Source Code from the pop-up menu
 2. Add a **`SKAdNetworkItems`** key with **`SKAdNetworkIdentifier`** values to your `Info.plist`, by using [this code](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/SKAdNetwork-IDs).
 
 
