@@ -60,7 +60,7 @@ To use the Adapters in your Swift project, ensure that you have a Bridging Heade
 
 **`SKAdNetwork`** is an attribution solution introduced by Apple. It validates advertiser-driven app installations without disclosing user-level data. Starting with the iOS 14, the utilization of **`SKAdNetwork`** framework will become more important since IDFA (Apple’s Identifier for Advertiser) is going to be opted-out by default.
 
-To comply with SKAdNetwork standards, 
+To comply with `SKAdNetwork` standards, 
 
 1. Control-click or Right-click a property list (Info.plist) in the Project navigator, then choose Open As > Source Code from the pop-up menu
 2. Add a **`SKAdNetworkItems`** key with **`SKAdNetworkIdentifier`** values to your `Info.plist`, by using [this code](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/SKAdNetwork-IDs).
