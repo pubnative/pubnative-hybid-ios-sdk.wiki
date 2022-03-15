@@ -7,6 +7,7 @@ Currently the following ad formats are supported:
 * Fullscreen Rewarded Video
 
 Native ad format will be supported in a future release.
+This is the iOS integration guide. For Android please follow our [Android AppLovin MAX Mediation integration guide](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/AppLovin-MAX-Mediation)
 
 # Bidding
 For bidding, please follow the official AppLovin documentation.
