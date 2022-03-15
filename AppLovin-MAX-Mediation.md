@@ -1,4 +1,3 @@
-# AppLovinMediationVerveCustomNetworkAdapter
 AppLovin MAX supports both bidding and waterfall mediation with Verve HyBid SDK.
 Currently the following ad formats are supported:
 * Banner
