@@ -70,8 +70,8 @@ Please continue with the following steps to setup or change any ad units.
 This page gives you step-by-step instructions for how you set Verve live as an ad network on the MAX Mediation platform.
 
 ### Step 1: Obtain Application Token and Zone ID from PubNative Publisher Dashboard
-* Login to your [PubNative Publisher Dashboard](https://dashboard.pubnative.net/)
-* Create or locate AppToken and Zone ID for the Ad Unit you wish to configure
+
+* Ask your dedicated Verve Group Account Manager for the AppToken and Zone ID of the Ad Unit you wish to configure  
 
 ### Step 2: Enable Verve SDK network in your MAX Account
 
