@@ -4,7 +4,6 @@
 
 * [Migration to HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework)
 * [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
-* [Setup MoPub Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
 * [Setup GAM (DFP) Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-GAM-(DFP))
 
 **Displaying Ads with HyBid** 
@@ -13,13 +12,6 @@
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)
 * [Rewarded Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Rewarded-Ads)
-
-**Displaying Ads with Header Bidding with MoPub** 
-
-* [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Leaderboard-Ads)
-* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)
 
 **Displaying Ads with Header Bidding with GAM (DFP)** 
 
@@ -30,7 +22,6 @@
 
 **Mediation**
 
-* [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
 * [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
 * [Google Ads Manager](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Google-Ads-Manager-(GAM)-Mediation)
 * [AppLovin MAX](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AppLovin-MAX-Mediation)
@@ -44,8 +35,6 @@
 **Integration Checklists for Publishers**
 
 * [Standalone](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Standalone-Integration-Checklist-for-Publishers)
-* [MoPub Header Bidding](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Header-Bidding-Integration-Checklist-for-Publishers)
-* [MoPub Mediation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation-Integration-Checklist-for-Publishers)
 * [GAM (DFP)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Header-Bidding-Checklist-for-Publishers)
 * [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation-Integration-Checklist-for-Publishers)
 
