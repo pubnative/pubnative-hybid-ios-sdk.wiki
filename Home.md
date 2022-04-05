@@ -42,10 +42,15 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 * [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-MRect-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Interstitial-Ads)
 
+**AppLovin MAX In-app Bidding** 
+
+* [Follow these steps](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AppLovin-MAX-Mediation#bidding)
+
 **Mediation**
 
 * [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
 * [Google Ads Manager](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Google-Ads-Manager-Mediation)
+* [AppLovin MAX](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AppLovin-MAX-Mediation) 
 
 **Advanced Setup**
 
