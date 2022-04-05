@@ -12,7 +12,7 @@ Get access to ***the exchange bidding*** in ***the multimedia super auction*** o
 
 ## Supported Versions
 At the moment, this project is supporting the versions down below:
-* **MoPub:** ~> 5.18.0
+* **Applovin:** ~> 11.3.2
 * **Google Mobile Ads:** ~> 8.0
 * **iOS:** 9.0 and up.
 
@@ -26,7 +26,6 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 
 * [Migration to HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework)
 * [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
-* [Setup MoPub Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-MoPub)
 * [Setup GAM (DFP) Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-GAM-(DFP))
 
 **Displaying Ads with HyBid** 
@@ -35,13 +34,6 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Banner-Ads)
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)
 * [Rewarded Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Rewarded-Ads)
-
-**Displaying Ads with Header Bidding with MoPub** 
-
-* [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Leaderboard-Ads)
-* [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Banner-Ads)
-* [MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-MRect-Ads)
-* [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Interstitial-Ads)
 
 **Displaying Ads with Header Bidding with GAM (DFP)** 
 
@@ -52,7 +44,6 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 
 **Mediation**
 
-* [MoPub](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation)
 * [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
 * [Google Ads Manager](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Google-Ads-Manager-Mediation)
 
@@ -65,8 +56,6 @@ Apps that are using HyBid iOS SDK v: 2.0.0, _**must be built**_ with Xcode 12 du
 **Integration Checklists for Publishers**
 
 * [Standalone](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Standalone-Integration-Checklist-for-Publishers)
-* [MoPub Header Bidding](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Header-Bidding-Integration-Checklist-for-Publishers)
-* [MoPub Mediation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/MoPub-Mediation-Integration-Checklist-for-Publishers)
 * [GAM (DFP)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Header-Bidding-Checklist-for-Publishers)
 * [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation-Integration-Checklist-for-Publishers)
 
