@@ -17,7 +17,7 @@ For bidding, please follow the official AppLovin documentation.
 The most recent SDK versions supported by AppLoving MAX bidding mediation are:
 * AppLovin SDK: [11.3.2](https://github.com/AppLovin/AppLovin-MAX-SDK-iOS/releases)
 * AppLovin Verve bidding adapter: [2.12.1.0](https://github.com/AppLovin/AppLovin-MAX-SDK-iOS/blob/master/Verve/CHANGELOG.md)
-* Verve HyBid SDK: [2.12.1](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases)
+* Verve HyBid SDK: [2.13.0](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases)
 
 # Waterfall
 Waterfall mediation is only supported via AppLovin MAX's custom network adapters.
