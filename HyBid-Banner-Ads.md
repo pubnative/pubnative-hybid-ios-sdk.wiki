@@ -71,6 +71,7 @@ self.bannerAdView = [[HyBidAdView alloc] initWithSize:HyBidAdSize.SIZE_320x50];
 //....
 ```
 
+Alternatively, you can create and initialize a **`HyBidAdView`** property using **`initWithFrame`** method and give the desired size.
 ## Requesting and displaying the ad
 
 Use the **`load`** method to request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`bannerAdView`**'s delegate (**`HyBidAdViewDelegate`**).
