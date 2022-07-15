@@ -14,10 +14,10 @@ For bidding, please follow the official AppLovin documentation.
 2. [Preparing Verve MAX mediation adapter](https://dash.applovin.com/documentation/mediation/ios/mediation-adapters?network=VERVE_NETWORK)
 3. [Verve Integration Guide](https://dash.applovin.com/documentation/mediation/ios/mediation-setup/verve#verve-integration-guide)
 
-The most recent SDK versions supported by AppLoving MAX bidding mediation are:
-* AppLovin SDK: [11.3.2](https://github.com/AppLovin/AppLovin-MAX-SDK-iOS/releases)
-* AppLovin Verve bidding adapter: [2.13.0.0](https://github.com/AppLovin/AppLovin-MAX-SDK-iOS/blob/master/Verve/CHANGELOG.md)
-* Verve HyBid SDK: [2.13.1](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases)
+Always use the most recent SDK versions available from AppLoving MAX and verve Group:
+* [AppLovin SDK](https://github.com/AppLovin/AppLovin-MAX-SDK-iOS/releases)
+* [AppLovin Verve bidding adapter](https://github.com/AppLovin/AppLovin-MAX-SDK-iOS/blob/master/Verve/CHANGELOG.md)
+* [Verve HyBid SDK](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases)
 
 # Waterfall
 Waterfall mediation is only supported via AppLovin MAX's custom network adapters.
