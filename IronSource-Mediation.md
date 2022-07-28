@@ -82,6 +82,3 @@ After creating your placements, you can use the names to request ads.
 ## Request Ads
 
 Ads should be requested using the regular IronSource process using the generated **Placement name**. You can find the instructions in the IronSource [developers page](https://developers.is.com/ironsource-mobile/ios/interstitial-integration-ios/).
-
-***
-**[<- GAD (AdMob) Mediation](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)**
