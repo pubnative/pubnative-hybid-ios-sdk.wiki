@@ -215,6 +215,25 @@ HyBid.setInterstitialActionBehaviour(HB_CREATIVE)
 [HyBid setInterstitialActionBehaviour:HB_CREATIVE];
 ```
 
+### Video ads audio
+
+By default all video ads will start muted. Alternatively you can define the default behaviour for all videos in delivered via HyBid SDK.
+
+**Swift:**
+```swift
+[HyBid setVideoAudioStatus:HyBidAudioStatusDefault];
+```
+
+**Objective-C:**
+```objective-c
+[HyBid setVideoAudioStatus:HyBidAudioStatusDefault];
+```
+
+The audio can have the following three states:
+* HyBidAudioStatusDefault (Video start muted or not depending of the current audio settings of the device)
+* HyBidAudioStatusON (Video always starts with audio)
+* HyBidAudioStatusMuted (Video always starts muted)
+
 ### Automatically close Video Interstitial
 
 You can choose whether to close Video Interstitials automatically after video ends. The default value is `NO`.
