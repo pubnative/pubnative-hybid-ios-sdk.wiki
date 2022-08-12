@@ -8,7 +8,7 @@ There are 2 ways that you can install HyBid into your application;
 
 ### 1. Drag & Drop `HyBid.xcframework`
 
-* [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) `HyBid.xcframework` and simply drag and drop the `HyBid.xcframework` file and everything inside `OMSDK_Pubnativenet` folder into your project's target.
+* [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) `HyBid.xcframework` and simply drag and drop the `HyBid.xcframework` file and the content of `OMSDK_Pubnativenet` folder into your project's target.
 * **IMPORTANT NOTE:** Make sure for both `HyBid.xcframework` and `OMSDK_Pubnativenet.xcframework` are set for **Embed & Sign** in General, under "Frameworks, Libraries and Embedded Content"
 
 ### 2. Cocoapods
