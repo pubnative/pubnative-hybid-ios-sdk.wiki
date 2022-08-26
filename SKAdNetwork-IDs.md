@@ -221,5 +221,25 @@
     <key>SKAdNetworkIdentifier</key>
     <string>294l99pt4k.skadnetwork</string>
   </dict>
+  <dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>e5fvkxwrpn.skadnetwork</string>
+  </dict>
+  <dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>x5l83yy675.skadnetwork</string>
+  </dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>22mmun2rn5.skadnetwork</string>
+  </dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>74b6s63p6l.skadnetwork</string>
+  </dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>ln5gz23vtd.skadnetwork</string>
+  </dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>m8dbw4sv7c.skadnetwork</string>
+  </dict>
 </array>
 ```
