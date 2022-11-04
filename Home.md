@@ -11,7 +11,7 @@ Get access to ***the exchange bidding*** in ***the multimedia super auction*** o
 At the moment, this project is supporting the versions down below:
 * **Applovin:** ~> 11.3.2
 * **Google Mobile Ads:** ~> 9.0
-* **iOS:** 9.0 and up.
+* **iOS:** 10.0 and up.
 
 ### Important Note: 
 
