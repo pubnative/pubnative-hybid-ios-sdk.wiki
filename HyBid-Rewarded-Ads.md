@@ -19,6 +19,11 @@ import HyBid
 **Objective-C:**
 ```objective-c
 #import <HyBid/HyBid.h>
+#if __has_include(<HyBid/HyBid-Swift.h>)
+    #import <HyBid/HyBid-Swift.h>
+#else
+    #import "HyBid-Swift.h"
+#endif
 ```
 
 2. Create a **`HyBidRewardedAd `** property and initialize it by passing your **`Ad Zone ID`** and also your registered view controller as the **`rewardedAd`**'s delegate (**`HyBidRewardedAdDelegate`**).
