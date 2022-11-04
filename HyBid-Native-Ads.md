@@ -50,6 +50,11 @@ import HyBid
 **Objective-C:**
 ```objective-c
 #import <HyBid/HyBid.h>
+#if __has_include(<HyBid/HyBid-Swift.h>)
+    #import <HyBid/HyBid-Swift.h>
+#else
+    #import "HyBid-Swift.h"
+#endif
 ```
 
 2. Create a **`HyBidNativeAdLoader *nativeAdLoader`** property:
