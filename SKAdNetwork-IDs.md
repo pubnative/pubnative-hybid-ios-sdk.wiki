@@ -249,5 +249,9 @@
     <key>SKAdNetworkIdentifier</key>
     <string>6v7lgmsu45.skadnetwork</string>
   </dict>
+  <dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>z959bm4gru.skadnetwork</string>
+  </dict>
 </array>
 ```
