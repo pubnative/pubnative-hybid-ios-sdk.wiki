@@ -8,15 +8,20 @@ To integrate IronSource SDK into your app you should follow the instructions in 
 
 To integrate the HyBid SDK follow the instruction in the [integration](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid) page.
 
-**Important Note:** Due to the fact that **IronSource SDK is currently not supporting M1 Apple Silicon**, in order to avoid any discrepancy, we encourage you to **integrate HyBid via Drag & Drop**. _(If you decide to integrate IronSource SDK via Cocoapods)_
-
 ## Integrate The IronSource Adapters
+There are 2 ways that you can install HyBid into your application;
+
+### 1. Drag & Drop Adapter Files
 
 To use the IronSource Adapters in your project, head over to [IronSource HyBid Adapters](https://github.com/pubnative/ironSource-hybid-adapters-ios) repository and import all the adapter files to your project.
 
 ### Swift Integration
 
 To use the IronSource Adapters in your Swift project, ensure that you have a Bridging Header file in your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
+
+### 2. Cocoapods
+
+* If you're using [CocoaPods](https://cocoapods.org), you can add the adapters to your project using `Podfile`. Check the listed repository for a detailed integration guide for [IronSource](https://github.com/pubnative/ironSource-hybid-adapters-ios) adapters.
 
 ## Demo App
 You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-ironSource-mediation-demo).
