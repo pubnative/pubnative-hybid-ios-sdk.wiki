@@ -47,6 +47,12 @@ pod `HyBid/Native`, '2.17.0'
 
 **NOTE:** _If you already have the previous versions of HyBid iOS SDK in your project and you are updating to the `HyBid.xcframework`, you need to remove the **Run Script** under **Build Phases**. You don't need that anymore._
 
+**NOTE:** Make sure you add the following to your app's `info.plist`:
+```ruby
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>A simple text that describes why your app needs the location</string>
+```
+
 ## Integrate The Adapters
 
 There are 2 ways that you can install Adapters into your application;
