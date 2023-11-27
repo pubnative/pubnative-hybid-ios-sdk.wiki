@@ -235,7 +235,7 @@ HyBid.setInterstitialActionBehaviour(HB_CREATIVE)
 
 ### Video ads audio
 
-By default all video ads will start muted. Alternatively you can define the default behaviour for all videos in delivered via HyBid SDK.
+By default all video ads will start on. Alternatively you can define the default behaviour for all videos in delivered via HyBid SDK.
 
 **Swift:**
 ```swift
