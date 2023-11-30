@@ -3,7 +3,7 @@ Banner Ads will be rendered using **GAMBannerView** through the **`HyBidGAMBanne
 ## Requirements
 
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
-* **`GAM (DFP) Ad Unit ID`** for the **Ad Placement** that you want to request.
+* **`GAM Ad Unit ID`** for the **Ad Placement** that you want to request.
 
 ## Demo App
 You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-gam-header-bidding-demo).
@@ -22,18 +22,18 @@ var gamBanner: GAMBannerView!
 @property (nonatomic, strong) GAMBannerView *gamBanner;
 ```
 
-2. Instantiate the property that you have declared, and also set your **`GAM (DFP) Ad Unit ID`**.
+2. Instantiate the property that you have declared, and also set your **`GAM Ad Unit ID`**.
 
 **Swift:**
 ```swift
-self.gamBanner = GAMBannerView(adSize: kGADAdSizeBanner)
-self.gamBanner.adUnitID = <YOUR GAM (DFP) AD UNIT ID HERE>
+self.gamBanner = GAMBannerView(adSize: GADAdSizeBanner)
+self.gamBanner.adUnitID = <YOUR GAM AD UNIT ID HERE>
 ```
 
 **Objective-C:**
 ```objective-c
-self.gamBanner = [[GAMBannerView alloc] initWithAdSize:kGADAdSizeBanner];
-self.gamBanner.adUnitID = <YOUR GAM (DFP) AD UNIT ID HERE>;
+self.gamBanner = [[GAMBannerView alloc] initWithAdSize:GADAdSizeBanner];
+self.gamBanner.adUnitID = <YOUR GAM AD UNIT ID HERE>;
 ```
 
 3. Register your view controller as the **`gamBanner`**'s delegate (**`GADBannerViewDelegate`**).
@@ -60,7 +60,7 @@ self.gamBanner.rootViewController = self
 self.gamBanner.rootViewController = self;
 ```
 
-For more information about GAM (DFP) Banner integration, you can refer to the [GAM (DFP) Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
+For more information about GAM Banner integration, you can refer to the [GAM Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
 
 ## Create HyBid Ad Request
 
@@ -108,9 +108,9 @@ self.bannerAdRequest.adSize = HyBidAdSize.SIZE_320x50;
 [self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
 
-## Request Ad from GAM (DFP)
+## Request Ad from GAM
 
-After the ad is successfully received from PubNative, the request should be made to GAM (DFP) with some parameters that will help the ad be chosen properly in the GAM (DFP) waterfall.
+After the ad is successfully received from PubNative, the request should be made to GAM with some parameters that will help the ad be chosen properly in the GAM waterfall.
 
 The **`HyBidHeaderBiddingUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
@@ -165,7 +165,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to GAM (DFP), it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidGAMBannerCustomEvent`** adapter will be called to render the ad.
+After making this request to GAM, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidGAMBannerCustomEvent`** adapter will be called to render the ad.
 
 ***
 **[<- Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Leaderboard-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-MRect-Ads)**
