@@ -4,7 +4,7 @@
 
 * [Migration to HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework)
 * [Setup HyBid](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid)
-* [Setup GAM (DFP) Header Bidding ](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-GAM-(DFP))
+* [Setup GAM Header Bidding](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-GAM-(DFP))
 
 **Displaying Ads with HyBid** 
 
@@ -13,7 +13,7 @@
 * [Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Interstitial-Ads)
 * [Rewarded Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/HyBid-Rewarded-Ads)
 
-**Displaying Ads with Header Bidding with GAM (DFP)** 
+**Displaying Ads with Header Bidding with GAM** 
 
 * [Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Leaderboard-Ads)
 * [Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Banner-Ads)
@@ -22,7 +22,7 @@
 
 **Mediation**
 
-* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
+* [GAD](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
 * [Google Ads Manager](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Google-Ads-Manager-(GAM)-Mediation)
 * [AppLovin MAX](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AppLovin-MAX-Mediation)
 
@@ -35,8 +35,8 @@
 **Integration Checklists for Publishers**
 
 * [Standalone](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Standalone-Integration-Checklist-for-Publishers)
-* [GAM (DFP)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Header-Bidding-Checklist-for-Publishers)
-* [GAD (AdMob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation-Integration-Checklist-for-Publishers)
+* [GAM](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Header-Bidding-Checklist-for-Publishers)
+* [GAD](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation-Integration-Checklist-for-Publishers)
 
 **Misc**
 
