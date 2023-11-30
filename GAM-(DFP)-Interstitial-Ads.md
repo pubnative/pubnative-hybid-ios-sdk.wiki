@@ -3,7 +3,7 @@ Interstitial Ads will be rendered using **GAMInterstitialAd** through the **`HyB
 ## Requirements
 
 * **`Ad Zone ID`** from the PubNative Publisher Dashboard
-* **`GAM (DFP) Ad Unit ID`** for the **Ad Placement** that you want to request.
+* **`GAM Ad Unit ID`** for the **Ad Placement** that you want to request.
 
 ## Demo App
 You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-ios-gam-header-bidding-demo).
@@ -22,7 +22,7 @@ var gamInterstitial: GAMInterstitialAd?
 @property (nonatomic, strong) GAMInterstitialAd *gamInterstitial;
 ```
 
-For more information about GAM (DFP) Interstitial integration, you can refer to the [GAM (DFP) Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/interstitial) as well.
+For more information about GAM Interstitial integration, you can refer to the [GAM Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/interstitial) as well.
 
 ## Create HyBid Ad Request
 
@@ -68,9 +68,9 @@ self.interstitialAdRequest = [[HyBidInterstitialAdRequest alloc] init];
 [self.interstitialAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
 
-## Request Ad from GAM (DFP)
+## Request Ad from GAM
 
-After the ad is successfully received from PubNative, the request should be made to GAM (DFP) with some parameters that will help the ad be chosen properly in the GAM (DFP) waterfall.
+After the ad is successfully received from PubNative, the request should be made to GAM with some parameters that will help the ad be chosen properly in the GAM waterfall.
 
 The **`HyBidHeaderBiddingUtils`** must be used so that the SDK can generate the proper keywords for the received ad.
 
@@ -150,7 +150,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to GAM (DFP), it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidGAMInterstitialCustomEvent `** adapter will be called to render the ad.
+After making this request to GAM, it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidGAMInterstitialCustomEvent `** adapter will be called to render the ad.
 
 If the ad is ready to be shown, call **`presentFromRootViewController:`** on the interstitial, passing in your view controller.
 
