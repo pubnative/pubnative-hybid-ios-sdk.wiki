@@ -8,17 +8,17 @@ To integrate Google Ads Manager SDK into your app you should follow the instruct
 
 To integrate the HyBid SDK follow the instruction in the [integration](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Setup-HyBid) page.
 
-## Integrate The GAD (AdMob) Adapter
+## Integrate The GAD Adapter
 
 There are 2 ways that you can install HyBid into your application;
 
 ### 1. Drag & Drop Adapter Files
 
-To use the GAD (AdMob) Adapter in your project, head over to [Google Mobile Ads HyBid Adapters](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) repository and import all the adapter files to your project.
+To use the GAD Adapter in your project, head over to [Google Mobile Ads HyBid Adapters](https://github.com/pubnative/googleMobileAds-hybid-adapters-ios) repository and import all the adapter files to your project.
 
 ### Swift Integration
 
-To use the GAD (AdMob) Adapter in your Swift project, ensure that you have a Bridging Header file in your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
+To use the GAD Adapter in your Swift project, ensure that you have a Bridging Header file in your project and the Objective-C Bridging Header build setting under Swift Compiler - Code Generation has a path to the header
 
 ### 2. Cocoapods
 
@@ -81,14 +81,6 @@ Choose:
 ```
 
 ### Custom Events
-
-**For Google Mobile Ads SDK Pre `v:8.0.0`;**
-
-* **Custom event for Tablet Banner (Leaderboard):** `HyBidAdMobMediationLeaderboardCustomEvent`
-* **Custom event for Banner:** `HyBidAdMobMediationBannerCustomEvent`
-* **Custom event for MRect:** `HyBidAdMobMediationMRectCustomEvent`
-* **Custom event for Interstitial:** `HyBidAdMobMediationInterstitialCustomEvent`
-* **Custom event for Rewarded:** `HyBidAdMobMediationRewardedCustomEvent`
 
 **For Google Mobile Ads SDK `v:8.0.0` and above;**
 
