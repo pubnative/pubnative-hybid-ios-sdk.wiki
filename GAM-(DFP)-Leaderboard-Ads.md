@@ -1,4 +1,4 @@
-Banner Ads will be rendered using **GAMBannerView** through the **`HyBidGAMBannerCustomEvent`** adapter.
+Leaderboard Ads will be rendered using **GAMBannerView** through the **`HyBidGAMLeaderboardCustomEvent`** adapter.
 
 ## Requirements
 
@@ -10,57 +10,57 @@ You can find a demo app with code samples for this type of integration [here](ht
 
 ## Create a GAMBannerView
 
-1. Declare a **`GAMBannerView *gamBanner`** property.
+1. Declare a **`GAMBannerView *gamLeaderboard`** property.
 
 **Swift:**
 ```swift
-var gamBanner: GAMBannerView!
+var gamLeaderboard: GAMBannerView!
 ```
 
 **Objective-C:**
 ```objective-c
-@property (nonatomic, strong) GAMBannerView *gamBanner;
+@property (nonatomic, strong) GAMBannerView *gamLeaderboard;
 ```
 
 2. Instantiate the property that you have declared, and also set your **`GAM (DFP) Ad Unit ID`**.
 
 **Swift:**
 ```swift
-self.gamBanner = GAMBannerView(adSize: kGADAdSizeBanner)
-self.gamBanner.adUnitID = <YOUR GAM (DFP) AD UNIT ID HERE>
+self.gamLeaderboard = GAMBannerView(adSize: kGADAdSizeLeaderboard)
+self.gamLeaderboard.adUnitID = <YOUR GAM (DFP) AD UNIT ID HERE>
 ```
 
 **Objective-C:**
 ```objective-c
-self.gamBanner = [[GAMBannerView alloc] initWithAdSize:kGADAdSizeBanner];
-self.gamBanner.adUnitID = <YOUR GAM (DFP) AD UNIT ID HERE>;
+self.gamLeaderboard = [[GAMBannerView alloc] initWithAdSize:kGADAdSizeLeaderboard];
+self.gamLeaderboard.adUnitID = <YOUR GAM (DFP) AD UNIT ID HERE>;
 ```
 
-3. Register your view controller as the **`gamBanner`**'s delegate (**`GADBannerViewDelegate`**).
+3. Register your view controller as the **`gamLeaderboard`**'s delegate (**`GADBannerViewDelegate`**).
 
 **Swift:**
 ```swift
-self.gamBanner.delegate = self
+self.gamLeaderboard.delegate = self
 ```
 
 **Objective-C:**
 ```objective-c
-self.gamBanner.delegate = self;
+self.gamLeaderboard.delegate = self;
 ```
 
-4. Register your view controller as the **`gamBanner`**'s `rootViewController`.
+4. Register your view controller as the **`gamLeaderboard`**'s `rootViewController`.
 
 **Swift:**
 ```swift
-self.gamBanner.rootViewController = self
+self.gamLeaderboard.rootViewController = self
 ```
 
 **Objective-C:**
 ```objective-c
-self.gamBanner.rootViewController = self;
+self.gamLeaderboard.rootViewController = self;
 ```
 
-For more information about GAM (DFP) Banner integration, you can refer to the [GAM (DFP) Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
+For more information about GAM (DFP) Leaderboard integration, you can refer to the [GAM (DFP) Guide](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) as well.
 
 ## Create HyBid Ad Request
 
@@ -81,31 +81,31 @@ import HyBid
 #endif
 ```
 
-2. Declare a **`HyBidAdRequest *bannerAdRequest`** property.
+2. Declare a **`HyBidAdRequest *leaderboardAdRequest`** property.
 
 **Swift:**
 ```swift
-var bannerAdRequest =  HyBidAdRequest()
+var leaderboardAdRequest =  HyBidAdRequest()
 ```
 
 **Objective-C:**
 ```objective-c
-@property (nonatomic, strong) HyBidAdRequest *bannerAdRequest;
+@property (nonatomic, strong) HyBidAdRequest *leaderboardAdRequest;
 ```
 
-3. Instantiate the property that you have declared. Before making a request, set its **`adSize`** property. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`bannerAdRequest`**'s delegate (**`HyBidAdRequestDelegate`**).
+3. Instantiate the property that you have declared. Before making a request, set its **`adSize`** property. After this, you can request an Ad by, passing your **`Ad Zone ID`** and also your registered view controller as the **`leaderboardAdRequest`**'s delegate (**`HyBidAdRequestDelegate`**).
 
 **Swift:**
 ```swift
-self.bannerAdRequest.adSize = HyBidAdSize.size_320x50
-self.bannerAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HERE>)
+self.leaderboardAdRequest.adSize = HyBidAdSize.size_728x90
+self.leaderboardAdRequest.requestAd(with: self, withZoneID: <YOUR AD ZONE ID HERE>)
 ```
 
 **Objective-C:**
 ```objective-c
-self.bannerAdRequest = [[HyBidAdRequest alloc] init];
-self.bannerAdRequest.adSize = HyBidAdSize.SIZE_320x50;
-[self.bannerAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
+self.leaderboardAdRequest = [[HyBidAdRequest alloc] init];
+self.leaderboardAdRequest.adSize = HyBidAdSize.SIZE_728x90;
+[self.leaderboardAdRequest requestAdWithDelegate:self withZoneID:<YOUR AD ZONE ID HERE>];
 ```
 
 ## Request Ad from GAM (DFP)
@@ -128,7 +128,7 @@ extension ViewController : HyBidAdRequestDelegate
         print("Request loaded with ad: \(ad)")
         let request = GAMRequest()
         request.customTargeting = HyBidHeaderBiddingUtils.createHeaderBiddingKeywordsDictionary(with: ad, with: TWO_DECIMAL_PLACES)
-        self.gamBanner.load(request)
+        self.leaderboardAdRequest.load(request)
     }
     
     func request(_ request: HyBidAdRequest!, didFailWithError error: Error!)
@@ -152,10 +152,10 @@ extension ViewController : HyBidAdRequestDelegate
 {
     NSLog(@"Request loaded with ad: %@",ad);
     
-    if (request == self.bannerAdRequest) {
+    if (request == self.leaderboardAdRequest) {
         GAMRequest *request = [GAMRequest request];
         request.customTargeting = [HyBidHeaderBiddingUtils createHeaderBiddingKeywordsDictionaryWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES];
-        [self.gamBanner loadRequest:request];
+        [self.leaderboardAdRequest loadRequest:request];
     }
 }
 
@@ -165,7 +165,7 @@ extension ViewController : HyBidAdRequestDelegate
 }
 ```
 
-After making this request to GAM (DFP), it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidGAMBannerCustomEvent`** adapter will be called to render the ad.
+After making this request to GAM (DFP), it will run its waterfall and if the line item targeted by our keywords gets chosen, the **`HyBidGAMLeaderboardCustomEvent`** adapter will be called to render the ad.
 
 ***
-**[<- Leaderboard Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Leaderboard-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> MRect Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-MRect-Ads)**
+**[<- Banner Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Banner-Ads)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Interstitial Ads](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAM-(DFP)-Interstitial-Ads)**
