@@ -26,13 +26,13 @@ var gamLeaderboard: GAMBannerView!
 
 **Swift:**
 ```swift
-self.gamLeaderboard = GAMBannerView(adSize: kGADAdSizeLeaderboard)
+self.gamLeaderboard = GAMBannerView(adSize: GADAdSizeLeaderboard)
 self.gamLeaderboard.adUnitID = <YOUR GAM AD UNIT ID HERE>
 ```
 
 **Objective-C:**
 ```objective-c
-self.gamLeaderboard = [[GAMBannerView alloc] initWithAdSize:kGADAdSizeLeaderboard];
+self.gamLeaderboard = [[GAMBannerView alloc] initWithAdSize:GADAdSizeLeaderboard];
 self.gamLeaderboard.adUnitID = <YOUR GAM AD UNIT ID HERE>;
 ```
 
@@ -128,7 +128,7 @@ extension ViewController : HyBidAdRequestDelegate
         print("Request loaded with ad: \(ad)")
         let request = GAMRequest()
         request.customTargeting = HyBidHeaderBiddingUtils.createHeaderBiddingKeywordsDictionary(with: ad, with: TWO_DECIMAL_PLACES)
-        self.leaderboardAdRequest.load(request)
+        self.gamLeaderboard.load(request)
     }
     
     func request(_ request: HyBidAdRequest!, didFailWithError error: Error!)
@@ -155,7 +155,7 @@ extension ViewController : HyBidAdRequestDelegate
     if (request == self.leaderboardAdRequest) {
         GAMRequest *request = [GAMRequest request];
         request.customTargeting = [HyBidHeaderBiddingUtils createHeaderBiddingKeywordsDictionaryWithAd:ad withKeywordMode:TWO_DECIMAL_PLACES];
-        [self.leaderboardAdRequest loadRequest:request];
+        [self.gamLeaderboard loadRequest:request];
     }
 }
 
