@@ -216,11 +216,11 @@ targeting.gender = "<GENDER>";     // "f" for female, "m" for male
 ## Logging
 
 You can control the level of log that you want to see in your console. As default **`HyBidLogger`** is set to **`HyBidLogLevelInfo`**. There are 5 HyBidLogLevels;
-- HyBidLogLevelNone
-- HyBidLogLevelError
-- HyBidLogLevelWarning
-- HyBidLogLevelInfo
-- HyBidLogLevelDebug
+- `HyBidLogLevelNone`
+- `HyBidLogLevelError`
+- `HyBidLogLevelWarning`
+- `HyBidLogLevelInfo`
+- `HyBidLogLevelDebug`
 
 If you want to set a different `HyBidLogLevel` in your app, the best place to do it, is before the HyBid initialization part.
 
