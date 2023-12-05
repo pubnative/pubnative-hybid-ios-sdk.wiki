@@ -255,7 +255,7 @@
   </dict>
 <dict>
     <key>SKAdNetworkIdentifier</key>
-    <string>238da6jt44.skadnetwork/string>
+    <string>238da6jt44.skadnetwork</string>
   </dict>
 </array>
 ```
