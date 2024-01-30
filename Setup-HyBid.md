@@ -1,6 +1,6 @@
-## Migration from the PubNativeLite SDK to the HyBid SDK
+## Migration from older versions to the HyBid SDK v: 2.21.0
 
-As you might have noticed, we changed our product name from **PubNativeLite** to **HyBid**. What that means is that if your project uses the old PubNativeLite SDK, we encourage you to check out the **Migration to HyBid.framework** document [here](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid.framework) for a smooth migration.
+As you might have noticed, there are some breaking changes and deprecations that are introduced with v: 2.21.0. What that means is that if your project uses the older version of the HyBid SDK, we encourage you to check out the **Migration to HyBid iOS SDK v: 2.21.0** document [here](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid-iOS-SDK-v:-2.21.0) for a smoother migration.
 
 ## Install HyBid SDK
 
@@ -189,82 +189,6 @@ HyBid.setLocationUpdates(Bool)
 
 Keep in mind that if location tracking is disabled, anything you set in here will have no effect since location tracking will be disabled globally for HyBid SDK
 
-### Skip Offset
-
-You can define manually a global minimum amount of seconds until the ad can be skipped for HTML and Video Interstitials.
-
-**For HTML Interstitials;**
-
-**Swift:**
-```swift
-HyBid.setHTMLInterstitialSkipOffset(2) //2 seconds
-```
-
-**Objective-C:**
-```objective-c
-[HyBid setHTMLInterstitialSkipOffset:2]; //2 seconds
-```
-**For Video Interstitials;**
-
-**Swift:**
-```swift
-HyBid.setVideoInterstitialSkipOffset(5) //5 seconds
-```
-
-**Objective-C:**
-```objective-c
-[HyBid setVideoInterstitialSkipOffset:5]; //5 seconds
-```
-### Custom Click Behavior
-
-As a publisher, you have the option to set the click behavior in fullscreen ads. There are 2 options:
-
-- **`HB_CREATIVE`:** The entire creative is clickable
-
-- **`HB_ACTION_BUTTON`:** The creative is not clickable. Only the action button in bottom right is right is clickable
-
-**Swift:**
-```swift
-HyBid.setInterstitialActionBehaviour(HB_CREATIVE)
-```
-
-**Objective-C:**
-```objective-c
-[HyBid setInterstitialActionBehaviour:HB_CREATIVE];
-```
-
-### Video ads audio
-
-By default all video ads will start on. Alternatively you can define the default behaviour for all videos in delivered via HyBid SDK.
-
-**Swift:**
-```swift
-[HyBid setVideoAudioStatus:HyBidAudioStatusDefault];
-```
-
-**Objective-C:**
-```objective-c
-[HyBid setVideoAudioStatus:HyBidAudioStatusDefault];
-```
-
-The audio can have the following three states:
-* HyBidAudioStatusDefault (Video start muted or not depending of the current audio settings of the device)
-* HyBidAudioStatusON (Video always starts with audio)
-* HyBidAudioStatusMuted (Video always starts muted)
-
-### Automatically close Video Interstitial
-
-You can choose whether to close Video Interstitials automatically after video ends. The default value is `NO`.
-
-**Swift:**
-```swift
-HyBid.setInterstitialCloseOnFinish(Bool)
-```
-
-**Objective-C:**
-```objective-c
-[HyBid setInterstitialCloseOnFinish:BOOL];
-```
 
 ### Targeting
 
@@ -292,11 +216,11 @@ targeting.gender = "<GENDER>";     // "f" for female, "m" for male
 ## Logging
 
 You can control the level of log that you want to see in your console. As default **`HyBidLogger`** is set to **`HyBidLogLevelInfo`**. There are 5 HyBidLogLevels;
-- HyBidLogLevelNone
-- HyBidLogLevelError
-- HyBidLogLevelWarning
-- HyBidLogLevelInfo
-- HyBidLogLevelDebug
+- `HyBidLogLevelNone`
+- `HyBidLogLevelError`
+- `HyBidLogLevelWarning`
+- `HyBidLogLevelInfo`
+- `HyBidLogLevelDebug`
 
 If you want to set a different `HyBidLogLevel` in your app, the best place to do it, is before the HyBid initialization part.
 
@@ -308,20 +232,6 @@ HyBidLogger.setLogLevel(HyBidLogLevelInfo)
 **Objective-C:**
 ```objective-c
 HyBidLogger setLogLevel:HyBidLogLevelInfo];
-```
-
-## Set AppStore ID
-
-This is required if your app supports iOS 14+.
-
-**Swift:**
-```swift
- HyBid.setAppStoreAppID("NUMERIC_APPSTORE_ID_HERE")
-```
-
-**Objective-C:**
-```objective-c
-[HyBid setAppStoreAppID:@"NUMERIC_APPSTORE_ID_HERE"];
 ```
 
 ***
