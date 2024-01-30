@@ -1,6 +1,6 @@
 ## Migration from older versions to the HyBid SDK v: 2.21.0
 
-As you might have noticed, there are some breaking changes and deprecations that are introduced with v: 2.21.0. What that means is that if your project uses the older version of the HyBid SDK, we encourage you to check out the **Migration to HyBid iOS SDK v: 2.21.0** document [here](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid-iOS-SDK-v:-2.21.0) for a smoother migration.
+As you might have noticed, there are some breaking changes and deprecations that are introduced with v: 2.21.0. What that means is that if your project uses the older version of the HyBid SDK, we encourage you to check out the **Migration to HyBid iOS SDK v: 2.21.0** document [here](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Migration-to-HyBid-SDK-v:-2.21.0) for a smoother migration.
 
 ## Install HyBid SDK
 
