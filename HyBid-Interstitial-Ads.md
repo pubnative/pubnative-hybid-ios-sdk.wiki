@@ -129,22 +129,6 @@ Once the ad is loaded successfully from the server, the **`HyBidInterstitialAd`*
 
 **`interstitialDidTrackClick`**, **`interstitialDidTrackImpression`** **`interstitialDidDismiss`** and just notify of clicks, impressions and dismissal of the Interstitial. No code needs to be added there. Use those callbacks in case you want to hide the ad after click or some similar use case.
 
-## Skip Offset
-
-The Interstitial can display two kinds of ads: HTML and Video. On `HyBidInterstitialAd` you can set manually a minimum amount of seconds until the ad can be skipped.
-
-**Swift:**
-```swift
-self.interstitialAd.setHTMLSkipOffset(2) //2 seconds
-self.interstitialAd.setVideoSkipOffset(5) //5 seconds
-```
-
-**Objective-C:**
-```objective-c
-[self.interstitialAd setHTMLSkipOffset:2]; //2 seconds
-[self.interstitialAd setVideoSkipOffset:5]; //5 seconds
-```
-
 ## Disable Asset Caching
 
 In some integration scenarios like in-app bidding, pre-caching the ad assets is not needed since there’s no guarantee that the ad will end up being displayed. For this reason the HyBid SDK provides controls to disable ad caching. This will allow you to access properties like the bid price right after the ad server has responded with a creative.
