@@ -30,19 +30,19 @@ pod 'HyBid', '3.0.2'
 
 **For Banner Ads** 
 ```ruby
-pod `HyBid/Banner`, '3.0.2'
+pod `HyBid/Banner`, '3.1.0'
 ```
 **For Fullscreen / Interstitial Ads**
 ```ruby
-pod `HyBid/FullScreen`, '3.0.2'
+pod `HyBid/FullScreen`, '3.1.0'
 ```
 **For Rewarded Video Ads** 
 ```ruby
-pod `HyBid/RewardedVideo`, '3.0.2'
+pod `HyBid/RewardedVideo`, '3.1.0'
 ```
 **For Native Ads** 
 ```ruby
-pod `HyBid/Native`, '3.0.2'
+pod `HyBid/Native`, '3.1.0'
 ```
 
 **NOTE:** _If you already have the previous versions of HyBid iOS SDK in your project and you are updating to the `HyBid.xcframework`, you need to remove the **Run Script** under **Build Phases**. You don't need that anymore._
