@@ -21,7 +21,7 @@
 
 **Mediation**
 
-* [GAD](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
+* [GAD (Admob)](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/GAD-(AdMob)-Mediation)
 * [Google Ads Manager](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/Google-Ads-Manager-(GAM)-Mediation)
 * [AppLovin MAX](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AppLovin-MAX-Mediation)
 * [Ironsource](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/IronSource-Mediation)
