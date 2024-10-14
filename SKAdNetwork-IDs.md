@@ -257,5 +257,17 @@
     <key>SKAdNetworkIdentifier</key>
     <string>238da6jt44.skadnetwork</string>
   </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>k674qkevps.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>cp8zw746q7.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>klf5c3l5u5.skadnetwork</string>
+  </dict>
 </array>
 ```
