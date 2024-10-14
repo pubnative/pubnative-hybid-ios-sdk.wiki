@@ -269,5 +269,53 @@
     <key>SKAdNetworkIdentifier</key>
     <string>klf5c3l5u5.skadnetwork</string>
   </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>mtkv5xtk9e.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>cg4yq2srnc.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>578prtvx9j.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>2fnua5tdw4.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>n6fk4nfna4.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>r45fhb6rf7.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>c3frkrj4fj.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>mqn7fxpca7.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>g6gcrrvk4p.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>xga6mpmplv.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>qu637u8glc.skadnetwork</string>
+  </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>44jx6755aq.skadnetwork</string>
+  </dict>
 </array>
 ```
