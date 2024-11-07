@@ -23,26 +23,26 @@ make sure to remove/comment out the `*.dSYM` line from your project's `.gitignor
 * If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`. **This will get you the full featured HyBid iOS SDK.**
 
 ```ruby
-pod 'HyBid', '3.1.1'
+pod 'HyBid', '3.1.3'
 ```
 
 * However, if you want a specific feature / some features from the HyBid iOS SDK, now you can get them by installing the desired module(s). Down below you'll find a list to the available modules. You can install as little as one module, or multiple modules based on your application's need by adding them to your `Podfile`.
 
 **For Banner Ads** 
 ```ruby
-pod `HyBid/Banner`, '3.1.1'
+pod `HyBid/Banner`, '3.1.3'
 ```
 **For Fullscreen / Interstitial Ads**
 ```ruby
-pod `HyBid/FullScreen`, '3.1.1'
+pod `HyBid/FullScreen`, '3.1.3'
 ```
 **For Rewarded Video Ads** 
 ```ruby
-pod `HyBid/RewardedVideo`, '3.1.1'
+pod `HyBid/RewardedVideo`, '3.1.3'
 ```
 **For Native Ads** 
 ```ruby
-pod `HyBid/Native`, '3.1.1'
+pod `HyBid/Native`, '3.1.3'
 ```
 
 **NOTE:** _If you already have the previous versions of HyBid iOS SDK in your project and you are updating to the `HyBid.xcframework`, you need to remove the **Run Script** under **Build Phases**. You don't need that anymore._
