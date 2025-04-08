@@ -1,4 +1,10 @@
 ```xml
+<key>AdNetworkIdentifiers</key>
+<array>
+  <string>m2jqnlggk3.adattributionkit</string>
+  <string>raa6f494kr.adattributionkit</string>
+  <string>6lz2ygh3q6.adattributionkit</string>
+</array>
 <key>SKAdNetworkItems</key>
 <array>
   <dict>
