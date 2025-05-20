@@ -323,5 +323,9 @@
     <key>SKAdNetworkIdentifier</key>
     <string>44jx6755aq.skadnetwork</string>
   </dict>
+<dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>nu4557a4je.skadnetwork</string>
+  </dict>
 </array>
 ```
