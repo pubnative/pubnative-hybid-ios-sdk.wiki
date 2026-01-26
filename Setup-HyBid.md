@@ -6,19 +6,7 @@ As you might have noticed, there are some breaking changes and deprecations that
 
 There are 2 ways that you can install HyBid into your application;
 
-### 1. Drag & Drop `HyBid.xcframework`
-
-* [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) `HyBid.xcframework` and simply drag and drop the `HyBid.xcframework` file and the content of `OMSDK_Pubnativenet` folder into your project's target.
-
-**IMPORTANT NOTES:**
-1. Make sure for both `HyBid.xcframework` and `OMSDK_Pubnativenet.xcframework` are set for **Embed & Sign** in General, under "Frameworks, Libraries and Embedded Content".
-2. If you face an error similar to:
-```
-Missing path from XCFramework 'HyBid.xcframework' as defined by 'DebugSymbolsPath' in its Info.plist file
-```
-make sure to remove/comment out the `*.dSYM` line from your project's `.gitignore` file.
-
-### 2. Cocoapods
+### 1. Cocoapods
 
 * If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`. **This will get you the full featured HyBid iOS SDK.**
 
@@ -44,6 +32,52 @@ pod `HyBid/RewardedVideo`, '3.7.1'
 ```ruby
 pod `HyBid/Native`, '3.7.1'
 ```
+
+### 2. Install via Swift Package Manager (SPM)`
+
+You can use **Swift Package Manager** to integrate HyBid directly into your Xcode project  
+(supported from **HyBid v3.7.1+**).
+
+### Add the HyBid SPM package
+
+1. In Xcode, open your project and go to:
+
+   **File → Add Packages…**
+
+2. Enter the HyBid SPM repository URL:
+
+`https://github.com/vervegroup/hybid-ios-spm-sdk`
+
+3. Set the **Dependency Rule** to:
+
+**Up to Next Major Version**
+
+and use:
+
+`3.7.1 < 4.0.0`
+
+*(or the latest available version)*
+
+4. When **“Choose Package Products for HyBid”** appears, select **HyBid** and click **Add Package**.
+
+The HyBid SDK will now appear under **Package Dependencies** in your project.
+
+### Requirements
+
+- Xcode 15+ (Swift Package Manager with Swift 5.9+)
+- iOS 12+
+
+### 3. Drag & Drop `HyBid.xcframework`
+
+* [Download](https://github.com/pubnative/pubnative-hybid-ios-sdk/releases) `HyBid.xcframework` and simply drag and drop the `HyBid.xcframework` file and the content of `OMSDK_Pubnativenet` folder into your project's target.
+
+**IMPORTANT NOTES:**
+1. Make sure for both `HyBid.xcframework` and `OMSDK_Pubnativenet.xcframework` are set for **Embed & Sign** in General, under "Frameworks, Libraries and Embedded Content".
+2. If you face an error similar to:
+```
+Missing path from XCFramework 'HyBid.xcframework' as defined by 'DebugSymbolsPath' in its Info.plist file
+```
+make sure to remove/comment out the `*.dSYM` line from your project's `.gitignore` file.
 
 **NOTE:** _If you already have the previous versions of HyBid iOS SDK in your project and you are updating to the `HyBid.xcframework`, you need to remove the **Run Script** under **Build Phases**. You don't need that anymore._
 
