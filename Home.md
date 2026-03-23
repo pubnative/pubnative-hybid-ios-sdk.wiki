@@ -1,9 +1,15 @@
-![](https://7233653.fs1.hubspotusercontent-na1.net/hubfs/7233653/Media%20Kit/Verve%20Group%20Logo.png)
+
+
+<img width="896" height="212" alt="Verve Logo - CORE" src="https://github.com/user-attachments/assets/4545e407-2258-4964-8f73-85daa3b532fd" />
+
+
 
 Verve Group's HyBid SDK offers a modular, open-source, function-rich toolbox.
 **HyBid** leverages first-look prebid technology to maximize yield for the publishers across their current monetization suit. Access to the unique demand across different formats allows publishers to immediately benefit with additional revenues on top of their current yield. Prebid technology allows getting a competitive bid before executing your regular waterfall logic, and then participate in the relevant auctions in the cascade.
 
-![](https://7233653.fs1.hubspotusercontent-na1.net/hubfs/7233653/Ad%20formats-1.png)
+
+<img width="1200" height="431" alt="GitHub Ad Formats" src="https://github.com/user-attachments/assets/1a93c8bf-9cf8-4396-9df9-9539abd9ce5f" />
+
 
 Get access to ***the exchange bidding*** in ***the multimedia super auction*** or leverage ***a first-look prebid technology*** with a few clicks and lines of code.
 
