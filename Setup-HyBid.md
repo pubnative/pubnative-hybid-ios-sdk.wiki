@@ -11,26 +11,26 @@ There are 2 ways that you can install HyBid into your application;
 * If you're using [CocoaPods](https://cocoapods.org), you can add the following line to your `Podfile`. **This will get you the full featured HyBid iOS SDK.**
 
 ```ruby
-pod 'HyBid', '3.9.0'
+pod 'HyBid', '3.9.1'
 ```
 
 * However, if you want a specific feature / some features from the HyBid iOS SDK, now you can get them by installing the desired module(s). Down below you'll find a list to the available modules. You can install as little as one module, or multiple modules based on your application's need by adding them to your `Podfile`.
 
 **For Banner Ads** 
 ```ruby
-pod `HyBid/Banner`, '3.9.0'
+pod `HyBid/Banner`, '3.9.1'
 ```
 **For Fullscreen / Interstitial Ads**
 ```ruby
-pod `HyBid/FullScreen`, '3.9.0'
+pod `HyBid/FullScreen`, '3.9.1'
 ```
 **For Rewarded Video Ads** 
 ```ruby
-pod `HyBid/RewardedVideo`, '3.9.0'
+pod `HyBid/RewardedVideo`, '3.9.1'
 ```
 **For Native Ads** 
 ```ruby
-pod `HyBid/Native`, '3.9.0'
+pod `HyBid/Native`, '3.9.1'
 ```
 
 ### 2. Install via Swift Package Manager (SPM)`
@@ -54,7 +54,7 @@ You can use **Swift Package Manager** to integrate HyBid directly into your Xcod
 
 and use:
 
-`3.9.0 < 4.0.0`
+`3.9.1 < 4.0.0`
 
 *(or the latest available version)*
 
