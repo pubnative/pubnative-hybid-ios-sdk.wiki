@@ -4,6 +4,8 @@
   <string>m2jqnlggk3.adattributionkit</string>
   <string>raa6f494kr.adattributionkit</string>
   <string>6lz2ygh3q6.adattributionkit</string>
+  <string>lpz29hm2ju.adattributionkit</string>
+  <string>77y3x8wds4.adattributionkit</string>
 </array>
 <key>SKAdNetworkItems</key>
 <array>
