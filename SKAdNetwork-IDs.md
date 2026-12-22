@@ -659,10 +659,6 @@
   </dict>
   <dict>
     <key>SKAdNetworkIdentifier</key>
-    <string>gta8lk7p23.skadnetwork</string>
-  </dict>
-  <dict>
-    <key>SKAdNetworkIdentifier</key>
     <string>gvmwg8q7h5.skadnetwork</string>
   </dict>
   <dict>
@@ -732,10 +728,6 @@
   <dict>
     <key>SKAdNetworkIdentifier</key>
     <string>h65wbv5k3f.skadnetwork</string>
-  </dict>
-  <dict>
-    <key>SKAdNetworkIdentifier</key>
-    <string>k6y4y55b64.skadnetwork</string>
   </dict>
   <dict>
     <key>SKAdNetworkIdentifier</key>
@@ -952,14 +944,6 @@
   <dict>
     <key>SKAdNetworkIdentifier</key>
     <string>ns5j362hk7.skadnetwork</string>
-  </dict>
-  <dict>
-    <key>SKAdNetworkIdentifier</key>
-    <string>1clnxrl5pm.skadnetwork</string>
-  </dict>
-  <dict>
-    <key>SKAdNetworkIdentifier</key>
-    <string>v72q1ch5uu.skadnetwork</string>
   </dict>
 </array>
 ```
